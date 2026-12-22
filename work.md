@@ -1,65 +1,41 @@
-# Four worked decisions
+# A field guide to my GTM engineering work
 
-[Profile](README.md) · [Interactive example](Review.html) · [Additional scenarios](practice.md)
+[Profile](README.md) · [Systems design](systems.md) · [Agent execution](agent-runtime.md) · [Scheduling](morning.md)
 
-Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.
+These are the failure modes I look for when a revenue workflow changes hands. Each project gives you an implementation, an input contract and an example of the decision that should reach a human. The specific records and amounts are fictional.
 
 ## CRM Diff
 
-**Can this migration be signed off?**
+**Migration sign-off.** A CRM import can preserve total pipeline while transferring a deal to the wrong office. I compare source, staged and independently approved relationships, then keep the disputed amount separate from the eligible book.
 
-A shared domain put D7 at West. Its approved site and contact still point to East. D8 is correctly placed.
+[Check the input map](https://github.com/samuelgtm/crm-diff/blob/main/docs/private-import.md) · [Inspect identity resolution](https://github.com/samuelgtm/crm-diff/blob/main/crm_reconcile/identity.py)
 
-**Decision**
-
-Keep $12,000 eligible and hold $18,000. Confirm D7 with the steward, then verify the corrected export and replay the event.
-
-**Change one input**
-
-Change the site on D7 while leaving the total untouched. A totals-only comparison will miss the error.
+In the example, D7 moves to the wrong office. D8 stays valid. A totals check passes on $30,000 while the steward holds $18,000. Changing a domain match alone must never authorize the correction.
 
 ## Deal Triage
 
-**Which exception gets the next slot?**
+**Ownership under limited capacity.** I separate who investigates a disputed record from who owns the underlying revenue. A reviewer can accept an overdue exception while the original deadline and the disputed amount stay intact.
 
-A separate $46,500.01 exception reaches its 15:00 UTC deadline. A reviewer becomes available.
+[Map a review queue](https://github.com/samuelgtm/deal-triage/blob/main/docs/bring-your-data.md) · [Inspect the allocator](https://github.com/samuelgtm/deal-triage/blob/main/assignment_review/queue.py)
 
-**Decision**
-
-Allocate the review. Keep the branch dispute open and mark it overdue after 15:00. The original clock stays with the item.
-
-**Change one input**
-
-Set capacity to zero. The item must move to waiting while the amount and original deadline stay fixed.
+Remove the only available review slot. A useful report shows which cases are still exposed and which deadline needs escalation. A shorter assignment list alone says little about the work left.
 
 ## Lead Routing
 
-**Can routing trust a recently fetched territory?**
+**Territory reliability.** A feed can be healthy between arrivals and stale when a lead actually arrives. I track the evidence window and the distribution of real arrival times separately.
 
-Two independent feeds agree for 6,100 of 8,000 milliseconds. A retry of a prior observation arrives at 3,900 ms.
+[Map a territory replay](https://github.com/samuelgtm/lead-routing/blob/main/docs/bring-your-data.md) · [Inspect the time windows](https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py)
 
-**Decision**
-
-Use observation time to determine expiry. The retry leaves a continuous 1,300 ms interruption between 4,000 and 5,300 ms. On a separate ten-arrival sample only five arrivals have a usable route. Check both clocks.
-
-**Change one input**
-
-Remove the duplicate fetch. Usable time should still be 76.25%. Delay the last recovery by 700 ms and it drops to 67.50%.
+In the [offline routing view](Routing.html), move one arrival across the expiry boundary. Only the affected decision should change. Preserve the lead’s original response deadline in the fallback queue.
 
 ## Sales Claim Checker
 
-**Which drafts still have support?**
+**Creative and enablement.** I want every generated comparison, campaign line or proposal claim tied to a source edition. An edited price page and an expired right to use it call for different actions.
 
-A policy shortens approval from 30 days to 14 and removes support for a trial extension. A different instruction simply moves.
+[Map an editorial review](https://github.com/samuelgtm/sales-claim-checker/blob/main/docs/bring-your-data.md) · [Inspect the decision rules](https://github.com/samuelgtm/sales-claim-checker/blob/main/sales_content_review/route.py)
 
-**Decision**
-
-Rewrite the renewal deadline. Relink the moved instruction, compare the new evidence language and withhold the unsupported trial claim.
-
-**Change one input**
-
-Advance from tick 28 to 29. A source permission expires and the entire draft list becomes unavailable.
+In the example, four drafts require different responses. One needs comparison, one a fresh reference, one a rewrite and one a hold. Move forward one tick and the reviewer’s source access expires.
 
 ## Keep exploring
 
-Trace the approved branch, check a company claim and challenge a commercial decision. [Open the field notes](practice.md) or [follow the decision](review.md).
+The [meeting exercise](Morning.html) shows how a buyer’s reply changes the seller’s plan. The [commercial review](review.md) follows a proposed quote through a separate approval. Both are local illustrations of the decisions behind the tools.

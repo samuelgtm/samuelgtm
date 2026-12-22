@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="690" viewBox="0 0 600 690" role="img" aria-labelledby="t d">
+<title id="t">A booking changes three jobs.</title><desc id="d">An identity match connects the booking to a person and an office. Stop the sequence, retain the campaign touch and prepare an owner brief.</desc>
+<rect width="600" height="690" fill="#ffffff"/>
+<path d="M24 2H576" fill="none" stroke="#0e142a" stroke-width="1.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="44" fill="#163fff" font-family="Consolas,monospace" font-size="19" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">AGENT EXECUTION</text>
+<text x="576" y="44" fill="#48556a" font-family="Consolas,monospace" font-size="19" font-weight="500" text-anchor="end" letter-spacing="0" style="font-variant-numeric:tabular-nums">DESIGN</text>
+<text x="24" y="106" fill="#0e142a" font-family="Newsreader,Georgia,serif" font-size="44" font-weight="485" text-anchor="start" letter-spacing="-1.2" style="font-variant-numeric:tabular-nums">One booking, three jobs.</text>
+<path d="M24 134H576" fill="none" stroke="#d6dfe7" stroke-width="1.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61 202V513Q61 549 95 549H117" fill="none" stroke="#163fff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="61" cy="202" r="11" stroke="#163fff" stroke-width="1" opacity="0.71" fill="none"/>
+<circle cx="61" cy="202" r="16" stroke="#163fff" stroke-width="1" opacity="0.56" fill="none"/>
+<circle cx="61" cy="202" r="21" stroke="#163fff" stroke-width="1" opacity="0.41" fill="none"/>
+<circle cx="61" cy="202" r="26" stroke="#163fff" stroke-width="1" opacity="0.26" fill="none"/>
+<circle cx="61" cy="202" r="31" stroke="#163fff" stroke-width="1" opacity="0.12" fill="none"/>
+<circle cx="61" cy="202" r="8" stroke="#163fff" stroke-width="2.5" fill="#ffffff"/>
+<circle cx="61" cy="202" r="3" stroke="#163fff" stroke-width="2.5" fill="#163fff"/>
+<text x="123" y="192" fill="#0e142a" font-family="Geist,Arial,sans-serif" font-size="30" font-weight="625" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Match the buyer</text>
+<text x="123" y="228" fill="#48556a" font-family="Geist,Arial,sans-serif" font-size="23" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Person, office and booking ID</text>
+<path d="M61 280Q61 315 97 315H116" fill="none" stroke="#163fff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 309L116 315L108 321" fill="none" stroke="#163fff" stroke-width="2" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="323" fill="#0e142a" font-family="Geist,Arial,sans-serif" font-size="29" font-weight="600" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Stop the sequence</text>
+<text x="139" y="358" fill="#48556a" font-family="Geist,Arial,sans-serif" font-size="23" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Verify the queued step is off.</text>
+<path d="M61 397Q61 432 97 432H116" fill="none" stroke="#163fff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 426L116 432L108 438" fill="none" stroke="#163fff" stroke-width="2" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="440" fill="#0e142a" font-family="Geist,Arial,sans-serif" font-size="29" font-weight="600" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Keep the first touch</text>
+<text x="139" y="475" fill="#48556a" font-family="Geist,Arial,sans-serif" font-size="23" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Retain the original campaign.</text>
+<path d="M61 514Q61 549 97 549H116" fill="none" stroke="#163fff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 543L116 549L108 555" fill="none" stroke="#163fff" stroke-width="2" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="557" fill="#0e142a" font-family="Geist,Arial,sans-serif" font-size="29" font-weight="600" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Prepare a brief</text>
+<text x="139" y="592" fill="#48556a" font-family="Geist,Arial,sans-serif" font-size="23" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Check the owner and evidence.</text>
+<path d="M24 624H576" fill="none" stroke="#d6dfe7" stroke-width="1.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="665" fill="#163fff" font-family="Geist,Arial,sans-serif" font-size="24" font-weight="560" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">If the office is unclear, hold the handoff.</text>
+</svg>

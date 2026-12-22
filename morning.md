@@ -6,15 +6,15 @@ A seller has three short review windows and three jobs. In the fictional exercis
 
 | Task | Due | Work |
 | --- | --- | --- |
-| Elm | Noon | Review the mock-up before the seller meets the buyer. |
-| Juniper | 2:15 pm | Check the renewal with the account owner. |
-| Harbor | 3 pm | Review the follow-up internally. The content changes with the reply. |
+| A01 | Noon | Review the mock-up before the seller meets the buyer. |
+| A03 | 2:15 pm | Check the renewal with the account owner. |
+| A02 | 3 pm | Review the follow-up internally. The content changes with the reply. |
 
-The exercise tries all six orders. It discards any order that misses a deadline. Among feasible orders, it gives the earliest available slot to the most urgent work. Before the reply, Juniper takes priority over a routine Harbor follow-up. After the CFO asks for a memo, Harbor has priority over Juniper. Elm retains the first slot because it has the earliest deadline.
+The exercise tries all six orders. It discards any order that misses a deadline. Among feasible orders, it gives the earliest available slot to the most urgent work. Before the reply, A03 takes priority over a routine A02 follow-up. After the CFO asks for a memo, A02 has priority over A03. A01 retains the first slot because it has the earliest deadline.
 
 ## Change one constraint
 
-Set Juniper’s deadline to noon. With two slots left before noon, Elm and Juniper must go first. Harbor can wait until two. Then remove the afternoon slot. No order fits. The seller needs another owner or a renegotiated deadline.
+Set A03’s deadline to noon. With two slots left before noon, A01 and A03 must go first. A02 can wait until two. Then remove the afternoon slot. No order fits. The seller needs another owner or a renegotiated deadline.
 
 ## Trace the permission separately
 

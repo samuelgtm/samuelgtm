@@ -35,7 +35,7 @@ h1{font-size:48px;max-width:15ch}.steps{gap:12px;align-items:stretch}button{font
 <nav><a href="Handbook.html#doc-morning">Scheduling rule</a><a href="Review.html">CRM exercise</a></nav></header>
 <main>
 <section class="mast"><div><div class="eyebrow">MONDAY &nbsp; / &nbsp; 11:54 AM</div>
-<h1>Six minutes before noon</h1><p>Elm has a meeting at noon. Juniper needs a renewal review. Harbor is the most likely to close. Which deal gets the next three minutes?</p></div>
+<h1>Six minutes before noon</h1><p>A01 has a meeting at noon. A03 needs a renewal review. A02 is the most likely to close. Which deal gets the next three minutes?</p></div>
 <img src="images/workday.svg" alt="Buyer signals, the seller’s queue and the next available meeting slot."></section>
 <div class="steps" role="group" aria-label="Choose the latest available evidence">
 <button type="button" aria-pressed="true"><span>01</span>Before the reply</button>
@@ -44,7 +44,7 @@ h1{font-size:48px;max-width:15ch}.steps{gap:12px;align-items:stretch}button{font
 </div>
 <noscript>Use the scheduling rule link for the complete example without JavaScript.</noscript>
 <div class="body"><section><h2 id="heading">One seller, three decisions</h2><p id="copy">Each decision takes three minutes. The last slot starts at two.</p>
-<label><input type="checkbox" id="earlier">Juniper also needs an answer by noon.</label>
+<label><input type="checkbox" id="earlier">A03 also needs an answer by noon.</label>
 <label><input type="checkbox" id="busy">The 2 pm slot is no longer available.</label>
 <button type="button" id="reset">Reset the morning</button>
 <p id="permission"></p></section>
@@ -56,21 +56,21 @@ h1{font-size:48px;max-width:15ch}.steps{gap:12px;align-items:stretch}button{font
 const get=id=>document.getElementById(id)
 const labels=["11:54","11:57","2 pm"]
 const states=[
- ["One seller, three decisions","Elm needs a mock-up for the meeting. Juniper’s renewal is due at 2:15. Harbor’s routine follow-up can wait until 3 pm.",
+ ["One seller, three decisions","A01 needs a mock-up for the meeting. A03’s renewal is due at 2:15. A02’s routine follow-up can wait until 3 pm.",
   "Check the follow-up internally. No customer contact is scheduled."],
- ["Harbor needs a business case","The CFO wants a memo for a second office. There’s time to prepare it after Elm if Juniper can move to two.",
+ ["A02 needs a business case","The CFO wants a memo for a second office. There’s time to prepare it after A01 if A03 can move to two.",
   "A seller still has to clarify whether “sellers” means homeowners or agents."],
- ["East needs separate billing","Harbor adds East, requests separate invoices and asks for no email until Tuesday. Prepare the split for a commercial review.",
+ ["East needs separate billing","A02 adds East, requests separate invoices and asks for no email until Tuesday. Prepare the split for a commercial review.",
   "Hold email. The original approval covers one office. A combined quote needs new terms and a new approval."]]
 let revision=0
 const choices=[...document.querySelectorAll(".steps button")]
 const permute=list=>list.length?list.flatMap(x=>permute(list.filter(v=>v!==x)).map(p=>[x,...p])):[[]]
 function update(){
  const early=get("earlier").checked,busy=get("busy").checked
- const order=revision?["Elm","Harbor","Juniper"]:["Elm","Juniper","Harbor"]
- const jobs={Elm:"Review the mock-up for the noon meeting.",Juniper:"Check the renewal with the account owner.",
-  Harbor:["Review the routine follow-up.","Draft the second-office memo.","Prepare the split billing review."][revision]}
- const deadlines={Elm:720,Juniper:early?720:855,Harbor:900}
+ const order=revision?["A01","A02","A03"]:["A01","A03","A02"]
+ const jobs={A01:"Review the mock-up for the noon meeting.",A03:"Check the renewal with the account owner.",
+  A02:["Review the routine follow-up.","Draft the second-office memo.","Prepare the split billing review."][revision]}
+ const deadlines={A01:720,A03:early?720:855,A02:900}
  const starts=busy?[714,717]:[714,717,840]
  const feasible=permute(order).filter(p=>p.length<=starts.length&&p.every((name,i)=>starts[i]+3<=deadlines[name]))
  const best=feasible[0]
@@ -84,9 +84,9 @@ function update(){
    row.append(t,title,p);get("rows").append(row)
  })
  get("reason").textContent=!best?"Three tasks need nine minutes. Only six are available. Ask another owner to take one task or agree a new deadline.":
-  early?"Elm and Juniper must finish by noon. Harbor takes the afternoon slot.":
-  revision?"Elm keeps the first slot. The new request moves Harbor ahead of Juniper, whose review still finishes 12 minutes early.":
-  "Protect the noon meeting first. Juniper has the next deadline. A higher close probability alone cannot move Harbor ahead."
+  early?"A01 and A03 must finish by noon. A02 takes the afternoon slot.":
+  revision?"A01 keeps the first slot. The new request moves A02 ahead of A03, whose review still finishes 12 minutes early.":
+  "Protect the noon meeting first. A03 has the next deadline. A higher close probability alone cannot move A02 ahead."
 }
 choices.forEach((b,i)=>b.onclick=()=>{revision=i;update()})
 for(const id of ["earlier","busy"])get(id).onchange=update

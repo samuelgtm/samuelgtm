@@ -33,62 +33,248 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 [hidden],.mobile{display:none!important}
 @media(max-width:920px){.layout{grid-template-columns:1fr;padding-top:16px;gap:12px;margin:auto;max-width:820px}.mobile{display:block!important}aside{position:static;max-height:none;padding:0;overflow:visible}.enhanced aside:not(.open) .contents{display:none}body{font-size:16px}pre{padding:14px}nav a{min-height:42px}.head a:first-child{font-size:17px}.head{gap:6px 14px}.head a:last-child{font-size:14px}}
 @media print{aside,header,.raw{display:none}.layout{display:block}article{break-after:page}pre{color:black;background:white}}
-</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"></head>
-<body class="manual"><header><div class="head"><a href="#doc-readme">Samuel</a><a href="Review.html">Explore the case</a></div></header>
+</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"><style>
+.manual .head,.manual .layout{max-width:1320px}
+.manual header{background:var(--paper)}
+.manual .head{min-height:74px}
+.manual .head a:first-child{letter-spacing:-.035em;font-weight:610}
+.manual .head a:last-child{font-size:15px;font-weight:540;text-decoration:underline;text-underline-offset:4px}
+.manual aside nav{border-top:1px solid var(--rule);padding-top:10px}
+.manual aside a,.manual input,.manual button,.manual select{border-radius:2px}
+.manual aside a[aria-current=page]{color:var(--link);background:#edf1ff;box-shadow:inset 2px 0 var(--link)}
+.manual aside a:hover{color:var(--link)}
+.manual aside input{padding-inline:12px}
+.manual aside label{font-size:14px;font-weight:580}
+.manual .head .identity{display:flex;gap:14px;align-items:baseline}
+.manual .kind{font:490 12px/1.4 Consolas,monospace;letter-spacing:.05em;color:var(--link)}
+.manual article .raw{padding-top:22px;margin-top:44px}
+.manual main{max-width:930px}
+.manual article h2{margin-top:1.55em;line-height:1.2;font-weight:540}
+.manual article h1:has(picture){border-bottom:1px solid var(--rule);margin-bottom:24px}
+.manual article h1:has(picture)+p{font-size:clamp(17px,1.4vw,20px);line-height:1.48;letter-spacing:-.015em}
+.manual article p{max-width:80ch}
+.manual article h1:has(picture)+p+p{font-size:.95em}
+.manual a{text-decoration-color:#8299ff;overflow-wrap:anywhere}
+.manual a:hover{text-decoration-color:currentColor}
+.manual .jump{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:15px;padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:20px}
+.manual .jump span{font:500 13px/1.25 Consolas,monospace;letter-spacing:.03em;color:var(--sub)}
+.manual select{font:480 15px/1.35 Geist,Arial,sans-serif;background:var(--paper);color:var(--link);width:100%;max-width:100%;min-width:0;min-height:39px;padding:5px 10px;border:1px solid var(--rule);cursor:pointer}
+.manual table{border:0;font-size:clamp(15px,1.2vw,16px);line-height:1.47}
+.manual td,.manual th{border:0;border-bottom:1px solid var(--rule);padding:13px 15px 13px 9px}
+.manual th{font-weight:580;background:var(--soft);border-top:1px solid var(--rule)}
+.manual td:first-child{font-weight:550}
+.manual th:first-child,.manual td:first-child{padding-left:12px}
+.manual td a{font-weight:500}
+.manual tbody tr:hover{background:#f6f8ff}
+.manual .table{margin:22px 0}
+.manual article pre{background:#0e142a;color:#f1f4ff;border-radius:2px;font-size:14px;padding:18px 22px;line-height:1.65}
+.manual article picture{margin-block:24px}
+.manual article figure{margin:1.45em 0 1.8em}
+.manual article figure picture{margin:0}
+.manual figcaption{color:var(--sub);font:440 15px/1.45 Geist,Arial,sans-serif;border-left:2px solid var(--link);margin:13px 1px 0;padding-left:12px}
+.manual article h1 picture{margin:0}
+.manual article picture img{border-radius:0}
+.manual article p code{font-size:.85em}
+.manual a[target=_blank]:after{content:" ↗";font-size:.85em}
+@media (max-width:920px){
+.manual .head{min-height:60px}
+.manual .layout{gap:12px}
+.manual .head .identity{gap:10px}
+.manual .head a:last-child{font-size:14px}
+.manual aside button{width:100%;text-align:left;font-weight:530}
+.manual aside button:after{content:" +";float:right}
+.manual aside button[aria-expanded=true]:after{content:" −"}
+.manual nav{max-height:54dvh;overflow:auto}
+.manual .jump{border:0;padding:0;margin-bottom:14px}
+.manual .jump select{font-size:16px;min-height:44px}
+.manual .jump span{font-size:12px}
+.manual table{font-size:15px}
+.manual aside .contents{margin-top:14px}
+}
+@media(max-width:660px){
+.manual .head .kind{display:none}
+.manual .head a:first-child{font-size:18px}
+.manual .head a:last-child{font-size:13px}
+.manual article h2{font-size:23px}
+.manual h1{hyphens:auto}
+.manual .intro-table table,.manual .intro-table tbody,.manual .intro-table tr{display:block;width:100%}
+.manual .intro-table thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.manual .intro-table td,.manual .intro-table td:first-child{display:block;min-width:0;border:0;padding:3px 0}
+.manual .intro-table tr{border-bottom:1px solid var(--rule);padding:11px 0}
+.manual .intro-table tr:first-child{border-top:1px solid var(--rule)}
+.manual .intro-table td:first-child{font-size:17px;font-weight:600}
+.manual .intro-table td:last-child{padding-bottom:7px}
+.manual article pre{font-size:13px;padding:14px}
+.manual .intro-table{margin-top:20px}
+}
+@media print{.manual .jump{display:none}.manual article pre{background:transparent;color:#000}}
+</style></head>
+<body class="manual"><header><div class="head"><div class="identity"><a href="#doc-readme">Samuel</a><span class="kind">FIELD GUIDE</span></div><a href="Review.html">Explore the case</a></div></header>
 <div class="layout"><aside><button class="mobile" aria-expanded="false" aria-controls="contents">Find a guide</button><div id="contents" class="contents">
 <label for="find">Search this handbook</label><input id="find" type="search" autocomplete="off" placeholder="Topic or field name">
 <nav aria-label="Handbook"><a href="#doc-readme">Overview</a>
-<a href="#doc-design--readme">Type and illustrations</a>
+<a href="#doc-agent-runtime">Agent harness</a>
+<a href="#doc-campaigns">Campaigns to cash</a>
+<a href="#doc-systems">Revenue systems</a>
+<a href="#doc-work">Projects</a>
+<a href="#doc-design--readme">Samuel illustrations</a>
 <a href="#doc-morning">The morning after a reply</a>
-<a href="#doc-practice">Samuel</a>
-<a href="#doc-review">A $427.50 quote in four decisions</a>
-<a href="#doc-systems">Where the seller stays in control</a>
-<a href="#doc-work">Four worked decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
-<main><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Samuel, GTM Engineer. Campaign signals, offices and buyer roles connect to seller decisions and renewal."></picture></h1>
-<p><a href="#doc-readme___selected-work"><strong>Selected work</strong></a>   ·   <a href="#doc-readme___six-minutes-before-noon">Six minutes before noon</a>   ·   <a href="#doc-readme___the-lead-at-4000-ms">Lead routing</a>   ·   <a href="https://github.com/MotiveGraph/deal-desk">Motive Graph</a></p>
-<p>I’ve carried a quota, owned renewals and had to explain why a forecast moved. Now I build the systems I wanted on the other side of the screen.</p>
-<p>I start with the decision a seller has to make. If a buyer has several offices, the wrong site key can put a perfectly balanced opportunity in the wrong hands. If a territory expires as a lead arrives, the team needs a fallback with the original deadline.</p>
-<h2 id="doc-readme___six-minutes-before-noon">Six minutes before noon</h2>
-<p>In this fictional schedule, it’s 11:54. Elm needs a mock-up for a noon meeting. Harbor is more likely to close. Juniper has a renewal review. What should a seller do first?</p>
-<picture>  <source media="(max-width: 600px)" srcset="images/morning-small.svg">  <img src="images/morning.svg" width="1200" alt="Fictional Monday. Elm stays at 11:54, Harbor takes 11:57 and Juniper moves to 2 pm."></picture>
-<p><strong>Keep Elm first.</strong> Harbor’s CFO has just asked for a business case for a second office. The memo fits the next three minutes. Juniper can still make its deadline at two.</p>
-<p>Then Harbor asks for separate invoices and no email until Tuesday. The first office still has a price. The combined quote needs fresh approval. The seller can prepare the billing split while keeping the email on hold.</p>
-<p><a href="Morning.html">Change the deadline in the offline simulation</a> · <a href="#doc-morning">Read the scheduling rule</a></p>
-<h2 id="doc-readme___the-lead-at-4000-ms">The lead at 4,000 ms</h2>
-<p>A routing dashboard says the territory was usable <strong>76.25% of the time</strong>. What share of the leads could the team actually route?</p>
-<picture>  <source media="(max-width: 600px)" srcset="images/results-small.svg">  <img src="images/results.svg" width="1200" alt="Fictional routing example. The territory is usable for 6,100 of 8,000 milliseconds. Only five of the ten leads arrive during a usable interval."></picture>
-<p><strong>Five of ten.</strong> In this fictional replay, L3 arrives at 3,999 ms. L4 arrives one millisecond later, just as the assignment expires. It goes to the fallback queue with its original response deadline. Counting usable time alone would hide the workload.</p>
-<p><a href="Routing.html">Move L4 across the cutoff</a> · <a href="#doc-work___lead-routing">Inspect the evidence rule</a></p>
-<h2 id="doc-readme___selected-work">Selected work</h2>
-<p>Open a repository below or <a href="#doc-work">read all four decisions here</a>.</p>
-<div class="table" tabindex="0"><table><thead><tr><th>Decision</th><th>What to look for</th></tr></thead><tbody><tr><td><strong>CRM Diff</strong> · <a href="https://github.com/samuelgtm/crm-diff">Can we switch off the old CRM?</a></td><td>A $30,000 import balances, but one $18,000 opportunity changed offices.</td></tr><tr><td><strong>Deal Triage</strong> · <a href="https://github.com/samuelgtm/deal-triage">Who owns the overdue exception?</a></td><td>A new reviewer can take the case. The original deadline and the hold stay in force.</td></tr><tr><td><strong>Lead Routing</strong> · <a href="https://github.com/samuelgtm/lead-routing">Was routing available when buyers arrived?</a></td><td>Time coverage is 76.25%. Only five of ten leads arrived during a usable interval.</td></tr><tr><td><strong>Sales Claim Checker</strong> · <a href="https://github.com/samuelgtm/sales-claim-checker">Which draft is still safe to use?</a></td><td>Follow one changed source into four drafts before the permission expires.</td></tr></tbody></table></div>
-<p><a href="Review.html">Try a different migration</a> · <a href="#doc-review">Trace a quote to its approval</a> · <a href="#doc-practice">Read more field notes</a></p>
-<h2 id="doc-readme___the-piece-im-building-next">The piece I’m building next</h2>
-<p>A buyer can change an office, a price and a deadline in one reply. <a href="https://github.com/MotiveGraph/deal-desk">Motive Graph</a> connects those changes to the decisions that depend on them. The tools I build for <a href="https://github.com/ai-gtm-co/revenue-skills"><strong>ai-gtm.co</strong></a> let revenue teams inspect the evidence one workflow at a time.</p>
-<p>I work in Python, TypeScript and SQL. For seller tools, I check the actual fields after a write and use seller corrections to evaluate ranking changes. <a href="#doc-systems">Read how I separate a task from a commitment</a>.</p>
-<p>The scheduling and repository examples use fictional records. Download the complete profile folder to run the interactive pages offline. <a href="Handbook.html">Search the handbook</a> · <a href="#doc-design--readme">Design credits</a></p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
-<article id="doc-design--readme" tabindex="-1" aria-label="Type and illustrations"><h1 id="doc-design--readme___type-and-illustrations">Type and illustrations</h1>
+<a href="#doc-practice">How I review a revenue workflow</a>
+<a href="#doc-review">A $427.50 quote in four decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
+<main><label id="section-nav" class="jump" hidden><span>ON THIS PAGE</span><select aria-label="Jump to section"></select></label><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Samuel · GTM Engineer. Autonomous agents, context graphs and revenue systems."></picture></h1>
+<p><strong>I’ve carried a quota, built forecasts for finance and owned renewals.</strong> Now I build the autonomous agents I wanted as a seller. They find accounts worth pursuing, generate campaign creative, route inbound demand and flag deals where the buyer’s last commitment no longer matches the forecast.</p>
+<p><a href="#doc-readme___how-my-agents-work"><strong>Agent architecture</strong></a>   ·   <a href="#doc-campaigns">Campaigns to cash</a>   ·   <a href="#doc-readme___what-i-build">Revenue workflows</a>   ·   <a href="#doc-systems">Systems design</a>   ·   <a href="https://github.com/ai-gtm-co/revenue-skills">121 GTM skills</a></p>
+<h2 id="doc-readme___how-my-agents-work">How my agents work</h2>
+<p>A prospect books a meeting while an outbound sequence is running. I want the sequence paused, the original campaign preserved and a sourced brief waiting for the seller. The seller shouldn’t have to ask three systems to catch up.</p>
+<figure data-picture aria-labelledby="fig-1"><picture>  <source media="(max-width: 660px)" srcset="images/agent-path-small.svg">  <img src="images/agent-path.svg" width="1100" alt="Booking workflow. Match the person and office, stop the matching sequence, preserve acquisition credit and prepare a brief for the owner. Confirm each effect separately."></picture><figcaption id="fig-1">A booking creates 3 separate duties. Confirm the sequence stop even if the seller brief fails.</figcaption></figure>
+<p>I’m building <a href="https://github.com/MotiveGraph"><strong>Motive Graph</strong></a> around two connected graphs and an execution harness.</p>
+<ul><li><strong>Context graph.</strong> I link people, offices, opportunities and buyer commitments to the events that support them. I store when a fact applied and when we learned it. A late correction can change today’s plan while yesterday’s forecast stays reproducible.</li><li><strong>Decision graph.</strong> I track which draft, price or approval used each fact. If the buyer adds a second office, the original quote still covers the first. The combined offer needs a new review.</li><li><strong>Agent harness.</strong> A model extracts a claim and cites its source. Python checks the cited text. A TypeScript planner schedules work around deadlines and seller capacity. Before a tool acts, the runner rechecks the target, revision and permission. Afterward it reads the result back.</li></ul>
+<p><a href="#doc-agent-runtime">Trace a buyer correction</a> · <a href="https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py">Inspect a dependency traversal</a> · <a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/retry-or-not.md">Recover a lost write</a></p>
+<h2 id="doc-readme___what-i-build">What I build</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>Revenue motion</th><th>Engineering work</th><th>Public implementation</th></tr></thead><tbody><tr><td>Account intelligence</td><td>Resolve parent accounts, operating sites and buying roles. Rank verified triggers and keep the source behind each opener.</td><td><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-signal-lineage">Signal lineage</a></td></tr><tr><td>Creative and acquisition</td><td>Generate message variants from a segment brief. Pair each ad with a landing-page revision. Follow spend through bookings, attendance and qualified pipeline.</td><td><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance">Creative clearance</a></td></tr><tr><td>Outbound</td><td>Build personalized sequences, manage mailbox capacity and stop conflicting touches on replies, bookings or opt-outs.</td><td><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-sequence-health">Sequence health</a></td></tr><tr><td>Inbound and routing</td><td>Deduplicate intake, verify the office, check territory freshness and transfer the original response deadline with the lead.</td><td><a href="https://github.com/samuelgtm/lead-routing">Lead Routing</a></td></tr><tr><td>Pipeline and forecasting</td><td>Extract commitments from calls, rank follow-ups, separate stage changes from real movement and backtest the ranking at fixed capacity.</td><td><a href="https://github.com/ai-gtm-co/forecast-backtest">Forecast Backtest</a></td></tr><tr><td>Deal operations</td><td>Check decision rights, compare feasible offers and reopen only the approvals affected by a change.</td><td><a href="https://github.com/MotiveGraph/deal-desk">Deal Desk</a></td></tr><tr><td>Retention and expansion</td><td>Work backward from notice dates. Keep unresolved service issues, renewal deadlines and expansion signals separate.</td><td><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-calendar">Renewal calendar</a></td></tr><tr><td>Revenue data</td><td>Reconcile CRM migrations and model campaign, deal and payment records at their own grain.</td><td><a href="https://github.com/samuelgtm/crm-diff">CRM Diff</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse">Warehouse SQL</a></td></tr></tbody></table></div>
+<h2 id="doc-readme___one-routing-metric-i-distrust">One routing metric I distrust</h2>
+<p>A territory can be available most of the day and still miss the leads that matter. I measure coverage twice, once by elapsed time and once at the instant each lead arrives.</p>
+<figure data-picture aria-labelledby="fig-2"><picture>  <source media="(max-width: 600px)" srcset="images/results-small.svg">  <img src="images/results.svg" width="1200" alt="Fictional routing replay. The territory is usable for 6.1 of 8 seconds. Only five of ten leads arrive during a usable interval."></picture><figcaption id="fig-2">Time coverage exceeds arrival coverage by 26.25 percentage points.</figcaption></figure>
+<p>At 3,999 ms the assignment is valid. At 4,000 ms it expires. The next lead needs a fallback owner with the same response deadline. Averaging uptime would hide half the queue in this fictional replay.</p>
+<p><a href="https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py">Inspect the routing algorithm</a> · <a href="https://github.com/samuelgtm/deal-triage">Assign a held deal</a> · <a href="https://github.com/samuelgtm/sales-claim-checker">Check the claim behind a draft</a></p>
+<h2 id="doc-readme___how-i-evaluate-the-system">How I evaluate the system</h2>
+<p>A seller moving a task up the queue tells me something about priority. A buyer eventually closing tells me something different. I log those signals separately, replay the alternatives using only evidence available at the time, and compare the new ranking against the same review capacity. I keep the previous version available for rollback.</p>
+<p><a href="#doc-work"><strong>Read the engineering portfolio</strong></a> · <a href="#doc-morning">Compare two scheduling decisions</a> · <a href="https://github.com/ai-gtm-co">Explore ai-gtm.co</a></p>
+<p>The public projects isolate parts of this work in local tools. Their examples use fictional records. The live integrations and commercial data stay private.</p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-agent-runtime" tabindex="-1" aria-label="Agent harness"><h1 id="doc-agent-runtime___what-an-autonomous-gtm-agent-can-change">What an autonomous GTM agent can change</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-systems">Revenue systems</a> · <a href="https://github.com/MotiveGraph">Motive Graph</a></p>
+<p>I split agent work into evidence extraction, deal state, planning and execution. Each job has a typed output, a timeout and a spend limit. A planner can propose an action. The harness decides whether that exact action is still valid at execution.</p>
+<p>This is a design walkthrough. The linked public components can be inspected independently. They do not share a live event bus.</p>
+<h2 id="doc-agent-runtime___a-booking-overtakes-an-outbound-task">A booking overtakes an outbound task</h2>
+<p>Consider a buyer who returns directly to book after an earlier campaign touch. The booking arrives late. A meeting brief is due and an outbound step is already queued.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Input</th><th>What the system does</th><th>What it must preserve</th></tr></thead><tbody><tr><td>Booking with a verified person and site</td><td>Stop the matching prospecting sequence and prepare a brief for the accepted owner.</td><td>The earlier eligible campaign touch and the direct booking event.</td></tr><tr><td>Booking with two possible sites</td><td>Hold the ambiguous handoff. Give the routing owner both candidates.</td><td>The arrival time and original response deadline.</td></tr><tr><td>Buyer adds another site to the quote</td><td>Retain the first offer at its original scope. Request an updated commercial review.</td><td>The original proposal, the new request and the dependency between them.</td></tr><tr><td>Buyer withdraws marketing permission</td><td>Block the affected channel and purpose, including already queued work.</td><td>The service request and the independent suppression record.</td></tr></tbody></table></div>
+<p>When the booking feed is behind, I want a pending message held for a fresh eligibility check. A successful check during planning can be stale by the time the worker wakes up.</p>
+<h2 id="doc-agent-runtime___the-graph-carries-evidence-across-time">The graph carries evidence across time</h2>
+<p>I use a context graph for people, operating sites, roles and commitments. I use a second graph for dependencies between those facts and decisions. A person can request a price, read a proposal or approve an order. Each relationship needs its own evidence.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Record</th><th>Identity</th><th>Time and scope</th></tr></thead><tbody><tr><td>Observation</td><td>Source plus event ID and revision</td><td>Effective time, recorded time, source reference and visibility</td></tr><tr><td>Relationship</td><td>Subject, predicate and object</td><td>Valid interval, evidence version and competing assertions</td></tr><tr><td>Decision</td><td>Target, policy version and evidence set</td><td>Decision time, alternatives considered and accountable owner</td></tr><tr><td>Action</td><td>Operation key, payload revision and target</td><td>Grant, expiry, attempted effect and verified receipt</td></tr></tbody></table></div>
+<p>To reconstruct a decision, first select the versions known by the review cutoff. Then resolve which versions applied at the event time. A later correction can change the current answer. Selecting the latest row before applying the knowledge cutoff can erase the version the seller actually saw.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-motive-brief">Inspect how a brief handles contradictory evidence</a> · <a href="https://github.com/MotiveGraph/approval-graph">Follow changed dependencies</a></p>
+<h2 id="doc-agent-runtime___which-office-could-the-agent-see">Which office could the agent see?</h2>
+<p>This is the query shape I use for an as-of lookup. Each assertion has a stable ID. A new revision replaces the previous description of that assertion. The input view is already scoped to an authorized reader and account, with complete revision history for the permitted assertions. The timestamps are UTC.</p>
+<pre><code>WITH known AS (
+  SELECT assertion_id, revision, subject_id, predicate, object_id,
+         valid_from, valid_until, withdrawn,
+         ROW_NUMBER() OVER (
+           PARTITION BY assertion_id
+           ORDER BY recorded_at DESC, revision DESC
+         ) AS position
+  FROM permitted_versions
+  WHERE recorded_at &lt;= :known_at
+)
+SELECT assertion_id, revision, object_id
+FROM known
+WHERE position = 1 AND withdrawn = 0
+  AND subject_id = :person_id AND predicate = &#x27;operating_site&#x27;
+  AND valid_from &lt;= :event_at
+  AND (valid_until IS NULL OR :event_at &lt; valid_until)
+ORDER BY assertion_id;</code></pre>
+<p>A withdrawal must take part in the ranking. Excluding it earlier would bring an obsolete office back into view. The upper bound is exclusive, so a handoff at exactly the expiry instant needs new evidence. When independent assertions still point to different offices, the planner holds the assignment and keeps the original deadline.</p>
+<p>A historical replay can explain an old action. A new write always needs a fresh permission check.</p>
+<h2 id="doc-agent-runtime___the-harness-checks-each-side-effect">The harness checks each side effect</h2>
+<ol><li><strong>Extract.</strong> Return the source ID, span, speaker and proposed fact. Match the quote to the original text. A verbatim quote can still be attributed to the wrong person.</li><li><strong>Plan.</strong> Generate feasible actions within the seller’s calendar, consent limits and deadlines. Protect due commitments before ranking the remaining work.</li><li><strong>Authorize.</strong> Bind a grant to one role, operation, target and document revision. Recheck scope and policy at execution. Permission to save an internal draft cannot send it.</li><li><strong>Record intent.</strong> Persist the operation key and intended field values before calling a connector. A retried task must carry the same business identity.</li><li><strong>Reconcile.</strong> Compare the resulting fields and receipt with the intended change. A timeout leaves the outcome unknown. Look up the original effect before considering another attempt.</li><li><strong>Learn.</strong> Preserve the candidate actions, selected action, seller override and delayed buyer outcome separately. Review a new policy against a held-out period under the prior permission boundary.</li></ol>
+<p><a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/motivegraph_ledger/delivery.py">Inspect the local delivery journal</a> · <a href="#doc-morning">Evaluate an alternative schedule</a></p>
+<h2 id="doc-agent-runtime___what-i-watch-after-launch">What I watch after launch</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>Failure</th><th>Signal I inspect</th><th>Next move</th></tr></thead><tbody><tr><td>An outbound message survives a booking</td><td>Booking ingestion lag, queue cancellation time and last permission check</td><td>Hold the affected journey and reconcile all queued steps for the identity.</td></tr><tr><td>Two enrichment feeds agree on the wrong office</td><td>Shared upstream source and evidence age</td><td>Reopen the match and require independent site evidence.</td></tr><tr><td>CRM accepted a write but the worker timed out</td><td>Operation key, stored receipt and field-level readback</td><td>Reconcile the original intent. Keep unknown outcomes out of the retry queue.</td></tr><tr><td>The new ranker looks better after a backfill</td><td>Feature availability at decision time and outcome maturity</td><td>Recreate the historical cut and rerun at fixed seller capacity.</td></tr></tbody></table></div>
+<p>The point of a replay is to recover the decision a system could have made at the time. The latest account record alone cannot tell that story.</p><p class="raw"><a href="agent-runtime.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-campaigns" tabindex="-1" aria-label="Campaigns to cash"><h1 id="doc-campaigns___from-a-campaign-brief-to-applied-cash">From a campaign brief to applied cash</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-agent-runtime">Agent architecture</a> · <a href="#doc-systems">Revenue systems</a></p>
+<p>When a seller says a campaign sent the wrong leads, I start with a recent conversation. Which promise got the buyer to respond? Which person and office did we reach? Did the owner accept the lead while the request was still timely? A channel average can hide a failure at any of those steps.</p>
+<h2 id="doc-campaigns___decide-what-the-agent-may-change">Decide what the agent may change</h2>
+<p>I separate the jobs that can run on a signal from those that need an operator. An agent can prepare tomorrow’s account queue, pause a conflicting sequence or flag a landing page whose approval expired. Each action needs a narrow grant. A new offer, a new audience and a change in spend each get their own review.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Trigger</th><th>Work the agent can prepare</th><th>Condition for action</th></tr></thead><tbody><tr><td>A new account signal</td><td>Resolve the operating site, identify the likely role and draft an opener with a source.</td><td>Verify the observation is current, independent and usable for that purpose.</td></tr><tr><td>A creative revision</td><td>Generate a headline, landing-page variant and follow-up against one approved brief.</td><td>Check the exact claim, destination revision, market and flight dates together.</td></tr><tr><td>A form submission</td><td>Join the response to its original touch. Create a routing task with a deadline.</td><td>Preserve the intake event even if assignment or notification fails.</td></tr><tr><td>A meeting or reply</td><td>Pause the matching outbound work and prepare the seller’s next step.</td><td>Match the person and purpose. Honor an opt-out independently of any service request.</td></tr><tr><td>A deal stalls</td><td>Compare the last buyer commitment with the next step and close date.</td><td>Show the quote and due date. A seller’s note alone cannot establish buyer intent.</td></tr></tbody></table></div>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-signal-lineage">Inspect signal provenance</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance">Check a creative revision</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-deal-suggestions">Review a proposed CRM change</a></p>
+<h2 id="doc-campaigns___what-i-keep-in-the-data-model">What I keep in the data model</h2>
+<p>I version the creative brief, generated copy, approved asset and destination separately. Each variant carries an audience definition, hypothesis, source for the claim, approval window and a stable creative ID. The delivery record identifies what actually ran.</p>
+<p>I keep a second set of records for the buyer path. A person can return directly to book, invite colleagues and attend once. I preserve every event and count the meeting at its own grain. For the funnel review, I reconcile assigned leads to accepted leads, held meetings and qualified opportunities. For finance, I reconcile an invoice to the payments applied to it.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-campaign-diagnosis">Inspect a campaign diagnosis</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-spend-efficiency">Check spend maturity</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/blob/main/schemas/README.md">Trace the warehouse keys</a></p>
+<h2 id="doc-campaigns___would-you-move-the-budget">Would you move the budget?</h2>
+<p>In the fictional ledger below, webinar goes from <strong>$0 to $695</strong> of credited payments. The only change is the attribution rule. The buyers, invoices and cash are identical.</p>
+<figure data-picture aria-labelledby="fig-3"><picture>  <source media="(max-width: 660px)" srcset="images/campaign-credit-small.svg">  <img src="images/campaign-credit.svg" width="1100" alt="Fictional campaign comparison. First to last touch shifts $695 to webinar. Search falls from $745 to $100, partner drops from $150 to $100, and $490 stays unattributed. Email has zero under either rule."></picture><figcaption id="fig-3">The $695 that webinar gains equals the $645 and $50 that two other sources give up.</figcaption></figure>
+<p>Search gives up $645 and partner gives up $50. Webinar receives the same $695. Adding the absolute changes would count that transfer twice. The remaining $490 still has no qualifying campaign in the evidence available when the opportunity opened.</p>
+<p><strong>My call is to keep the allocation in place.</strong> I’d check the missing evidence, wait for comparable cohorts to mature and compare contribution against a holdout before changing spend. Campaign credit answers a reporting question. Incremental return needs a counterfactual.</p>
+<h2 id="doc-campaigns___reproduce-the-comparison">Reproduce the comparison</h2>
+<p>Run these commands from a complete copy of <a href="https://github.com/ai-gtm-co/revenue-skills">Revenue Skills</a> with Python 3.12.</p>
+<pre><code>python -I -B -S workflows/campaign_cash.py --demo --model first
+python -I -B -S workflows/campaign_cash.py --demo --model last</code></pre>
+<p>Compare <code>campaigns[].applied_minor</code> and <code>totals.applied_minor</code>. The total stays at 138,500 cents. The field <code>first_to_last_shift.applied_minor</code> reports 69,500 cents.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md">Open the attribution method</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaign_cash.py">Read the calculation</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-campaign-margin">Evaluate the holdout</a></p><p class="raw"><a href="campaigns.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-systems" tabindex="-1" aria-label="Revenue systems"><h1 id="doc-systems___building-the-revenue-system">Building the revenue system</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-agent-runtime">Agent execution</a> · <a href="#doc-work">Public projects</a></p>
+<p>My starting point is a decision someone has to make. Can a seller contact this person? Which office should get the lead? Can finance reproduce the pipeline number that was on screen at close? Each answer needs a different record and a different clock.</p>
+<h2 id="doc-systems___from-spend-to-a-qualified-meeting">From spend to a qualified meeting</h2>
+<p>I built an acquisition funnel and a revenue warehouse that connect ad clicks, bookings, attendance, calls and CRM changes. The hard part is preserving the path when someone returns directly to book.</p>
+<ul><li>Store the first eligible touch and the booked meeting as distinct events. Resolve the person, operating site and buying role separately. Preserve a direct return visit in its own right.</li><li>Keep spend at campaign, creative and delivery-period grain. Aggregate qualified outcomes to that grain before joining cost. A meeting with three attendees must not triple spend.</li><li>Generate creative from a brief that names the segment, trigger, supporting claim, offer and next step. Track changes to copy and destination independently. An approved headline can still land on a page whose offer has changed.</li><li>Compare creative only after each cohort has had time to book. I use a cost model to estimate the likely advantage, then check delivery volume, attendance and downstream qualification before changing allocation.</li></ul>
+<p><a href="#doc-campaigns">Explore the agent and creative workflow</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md">Trace campaign value to payment</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/blob/main/warehouse/revenue.sql">Inspect the SQL</a></p>
+<h2 id="doc-systems___from-an-account-signal-to-a-conversation">From an account signal to a conversation</h2>
+<p>I’ve built crawlers and enrichment jobs that turn changing public records into timestamped account evidence. A parent firm can have multiple offices, and two sources can repeat one observation. I keep the source, observed location and match confidence alongside the signal. A second lookup that finds no support cannot silently overwrite a verified result.</p>
+<p>I use the trigger to draft an opening message and a call opener. Before enrollment, the system checks the contact, channel, purpose, suppression state and accountable owner. Mailbox health and capacity are separate decisions. A provider incident can pause one sending pool while the healthy pool keeps its own limits.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-enrichment-plan">Plan the enrichment order</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-journey-collision">Detect competing journeys</a></p>
+<h2 id="doc-systems___from-a-lead-to-a-responsible-owner">From a lead to a responsible owner</h2>
+<p>I built intake around a durable record and a separate notification. Record the lead first, resolve the office, check assignment at arrival and request acceptance. If the notification fails after the record was saved, retry the notification independently. An attempted assignment and an accepted handoff are different events.</p>
+<p>I measure time to the first human response against the staffed calendar. A bot acknowledgment is useful operational evidence. Counting it as a seller reply makes the queue look healthier than it is.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-owner-acceptance">Audit owner acceptance</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-lead-response">Check staffed response time</a></p>
+<h2 id="doc-systems___from-a-call-to-the-forecast">From a call to the forecast</h2>
+<p>I keep the transcript span behind a commitment, who made it and when it is due. A model can retrieve candidates using keyword and vector search. Access, account and effective-date filters narrow the evidence first. I combine keyword and vector results with reciprocal rank fusion, verify the quoted text against the source and preserve disagreements for review.</p>
+<p>I compare predicted probabilities with observed win rates by band and report how many outcomes have matured. I use Brier scores for overall probability error. A fixed-capacity replay tells me whether a ranking puts more eventual wins in front of the team. To estimate the effect of acting on a recommendation, I need a separate intervention study.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-forecast-audit">Inspect forecast calibration</a> · <a href="https://github.com/ai-gtm-co/forecast-backtest">Compare review queues</a></p>
+<h2 id="doc-systems___from-a-renewal-date-to-a-plan">From a renewal date to a plan</h2>
+<p>I’ve owned renewals and expansion. A slipped conversation shouldn’t move the contractual notice window. I anchor the commercial deadlines to the agreement and schedule the conversation separately. Recompute a notice deadline when the applicable contract changes. Recompute a seller’s next call when their schedule changes.</p>
+<p>I keep issue resolution and commercial upside separate. A verified fix can remove a renewal risk without establishing a reason to expand.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-exposure">Inspect renewal exposure</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-expansion-signals">Review expansion signals</a></p><p class="raw"><a href="systems.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-work" tabindex="-1" aria-label="Projects"><h1 id="doc-work___a-field-guide-to-my-gtm-engineering-work">A field guide to my GTM engineering work</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-systems">Systems design</a> · <a href="#doc-agent-runtime">Agent execution</a> · <a href="#doc-morning">Scheduling</a></p>
+<p>These are the failure modes I look for when a revenue workflow changes hands. Each project gives you an implementation, an input contract and an example of the decision that should reach a human. The specific records and amounts are fictional.</p>
+<h2 id="doc-work___crm-diff">CRM Diff</h2>
+<p><strong>Migration sign-off.</strong> A CRM import can preserve total pipeline while transferring a deal to the wrong office. I compare source, staged and independently approved relationships, then keep the disputed amount separate from the eligible book.</p>
+<p><a href="https://github.com/samuelgtm/crm-diff/blob/main/docs/private-import.md">Check the input map</a> · <a href="https://github.com/samuelgtm/crm-diff/blob/main/crm_reconcile/identity.py">Inspect identity resolution</a></p>
+<p>In the example, D7 moves to the wrong office. D8 stays valid. A totals check passes on $30,000 while the steward holds $18,000. Changing a domain match alone must never authorize the correction.</p>
+<h2 id="doc-work___deal-triage">Deal Triage</h2>
+<p><strong>Ownership under limited capacity.</strong> I separate who investigates a disputed record from who owns the underlying revenue. A reviewer can accept an overdue exception while the original deadline and the disputed amount stay intact.</p>
+<p><a href="https://github.com/samuelgtm/deal-triage/blob/main/docs/bring-your-data.md">Map a review queue</a> · <a href="https://github.com/samuelgtm/deal-triage/blob/main/assignment_review/queue.py">Inspect the allocator</a></p>
+<p>Remove the only available review slot. A useful report shows which cases are still exposed and which deadline needs escalation. A shorter assignment list alone says little about the work left.</p>
+<h2 id="doc-work___lead-routing">Lead Routing</h2>
+<p><strong>Territory reliability.</strong> A feed can be healthy between arrivals and stale when a lead actually arrives. I track the evidence window and the distribution of real arrival times separately.</p>
+<p><a href="https://github.com/samuelgtm/lead-routing/blob/main/docs/bring-your-data.md">Map a territory replay</a> · <a href="https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py">Inspect the time windows</a></p>
+<p>In the <a href="Routing.html">offline routing view</a>, move one arrival across the expiry boundary. Only the affected decision should change. Preserve the lead’s original response deadline in the fallback queue.</p>
+<h2 id="doc-work___sales-claim-checker">Sales Claim Checker</h2>
+<p><strong>Creative and enablement.</strong> I want every generated comparison, campaign line or proposal claim tied to a source edition. An edited price page and an expired right to use it call for different actions.</p>
+<p><a href="https://github.com/samuelgtm/sales-claim-checker/blob/main/docs/bring-your-data.md">Map an editorial review</a> · <a href="https://github.com/samuelgtm/sales-claim-checker/blob/main/sales_content_review/route.py">Inspect the decision rules</a></p>
+<p>In the example, four drafts require different responses. One needs comparison, one a fresh reference, one a rewrite and one a hold. Move forward one tick and the reviewer’s source access expires.</p>
+<h2 id="doc-work___keep-exploring">Keep exploring</h2>
+<p>The <a href="Morning.html">meeting exercise</a> shows how a buyer’s reply changes the seller’s plan. The <a href="#doc-review">commercial review</a> follows a proposed quote through a separate approval. Both are local illustrations of the decisions behind the tools.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-design--readme" tabindex="-1" aria-label="Samuel illustrations"><h1 id="doc-design--readme___samuel-illustrations">Samuel illustrations</h1>
+<p><a href="#doc-readme">Back to Samuel</a> · <a href="design/fonts.css">Typography</a> · <a href="design/theme.css">Page styles</a></p>
+<p>The booking diagram follows one event into three separately verified actions. The routing chart compares elapsed time with the leads that arrived during it.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Illustration</th><th>Wide layout</th><th>Phone layout</th></tr></thead><tbody><tr><td>Header</td><td><a href="images/overview.svg">View wide</a></td><td><a href="images/overview-small.svg">View narrow</a></td></tr><tr><td>Agent handoff</td><td><a href="images/agent-path.svg">View wide</a></td><td><a href="images/agent-path-small.svg">View narrow</a></td></tr><tr><td>Campaign credit</td><td><a href="images/campaign-credit.svg">View wide</a></td><td><a href="images/campaign-credit-small.svg">View narrow</a></td></tr><tr><td>Territory coverage</td><td><a href="images/results.svg">View wide</a></td><td><a href="images/results-small.svg">View narrow</a></td></tr><tr><td>Seller schedule</td><td><a href="images/morning.svg">View wide</a></td><td><a href="images/morning-small.svg">View narrow</a></td></tr></tbody></table></div>
+<p>The narrow drawings have their own typesetting. When reviewing changes, check both widths, the text alternative and the numerical labels against the underlying decision.</p>
+<h2 id="doc-design--readme___type-and-artwork-notices">Type and artwork notices</h2>
 <p>The original portfolio and Motive Graph drawings use the same ink, cobalt and paper palette as the sites. The drawings and marks retain their own ownership.</p>
-<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">IBM Plex Mono</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">the monospace face</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
 <article id="doc-morning" tabindex="-1" aria-label="The morning after a reply"><h1 id="doc-morning___the-morning-after-a-reply">The morning after a reply</h1>
 <p><a href="#doc-readme">Profile</a> · <a href="Morning.html">Interactive schedule</a> · <a href="#doc-systems">Engineering notes</a></p>
 <p>A seller has three short review windows and three jobs. In the fictional exercise, each job takes three minutes. The first slot ends at 11:57, the next at noon and the afternoon slot at 2:03 pm. A task can end exactly on its deadline.</p>
-<div class="table" tabindex="0"><table><thead><tr><th>Task</th><th>Due</th><th>Work</th></tr></thead><tbody><tr><td>Elm</td><td>Noon</td><td>Review the mock-up before the seller meets the buyer.</td></tr><tr><td>Juniper</td><td>2:15 pm</td><td>Check the renewal with the account owner.</td></tr><tr><td>Harbor</td><td>3 pm</td><td>Review the follow-up internally. The content changes with the reply.</td></tr></tbody></table></div>
-<p>The exercise tries all six orders. It discards any order that misses a deadline. Among feasible orders, it gives the earliest available slot to the most urgent work. Before the reply, Juniper takes priority over a routine Harbor follow-up. After the CFO asks for a memo, Harbor has priority over Juniper. Elm retains the first slot because it has the earliest deadline.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Task</th><th>Due</th><th>Work</th></tr></thead><tbody><tr><td>A01</td><td>Noon</td><td>Review the mock-up before the seller meets the buyer.</td></tr><tr><td>A03</td><td>2:15 pm</td><td>Check the renewal with the account owner.</td></tr><tr><td>A02</td><td>3 pm</td><td>Review the follow-up internally. The content changes with the reply.</td></tr></tbody></table></div>
+<p>The exercise tries all six orders. It discards any order that misses a deadline. Among feasible orders, it gives the earliest available slot to the most urgent work. Before the reply, A03 takes priority over a routine A02 follow-up. After the CFO asks for a memo, A02 has priority over A03. A01 retains the first slot because it has the earliest deadline.</p>
 <h2 id="doc-morning___change-one-constraint">Change one constraint</h2>
-<p>Set Juniper’s deadline to noon. With two slots left before noon, Elm and Juniper must go first. Harbor can wait until two. Then remove the afternoon slot. No order fits. The seller needs another owner or a renegotiated deadline.</p>
+<p>Set A03’s deadline to noon. With two slots left before noon, A01 and A03 must go first. A02 can wait until two. Then remove the afternoon slot. No order fits. The seller needs another owner or a renegotiated deadline.</p>
 <h2 id="doc-morning___trace-the-permission-separately">Trace the permission separately</h2>
 <ol><li>The CFO asks for a second-office memo. Keep the term “sellers” unresolved until a person confirms whether the buyer means homeowners or agents.</li><li>The later reply adds East, requests separate invoices and pauses email until Tuesday. Keep the original price attached to the first office. Prepare the split internally. Withhold the combined quote.</li><li>A slot on the calendar grants no authority to send, change terms or accept a price. When the pause ends, recheck current permissions.</li></ol>
 <p>This is a small teaching model. It assumes equal task duration, one seller, one time zone, no interruptions and fixed priority within each scenario. The model does not estimate close probability or the causal impact of working a deal.</p><p class="raw"><a href="morning.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
-<article id="doc-practice" tabindex="-1" aria-label="Samuel"><h1 id="doc-practice___samuel">Samuel</h1>
+<article id="doc-practice" tabindex="-1" aria-label="How I review a revenue workflow"><h1 id="doc-practice___how-i-review-a-revenue-workflow">How I review a revenue workflow</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-work">Engineering work</a> · <a href="#doc-campaigns">Campaigns to cash</a></p>
 <p><strong>The cases below use fictional accounts, amounts and deadlines.</strong></p>
 <p>I’ve carried a sales quota and owned renewals. I build revenue systems that explain why a decision changed, down to the source record, the rule and the last person authorized to review it.</p>
-<p><a href="#doc-practice___fix-an-import">Fix an import</a> · <a href="#doc-practice___check-a-company-claim">Check a company claim</a> · <a href="#doc-practice___challenge-a-decision">Challenge a decision</a></p>
+<p><a href="#doc-practice___fix-an-import">Fix an import</a> · <a href="#doc-practice___check-a-sales-claim">Check a sales claim</a> · <a href="#doc-practice___challenge-a-decision">Challenge a decision</a></p>
 <h2 id="doc-practice___fix-an-import">Fix an import</h2>
 <p>Both exports show <strong>$30,000 open</strong>. Would you hand the book to West?</p>
 <div class="table" tabindex="0"><table><thead><tr><th>Deal</th><th>Approved branch</th><th>After import</th><th>Open USD</th></tr></thead><tbody><tr><td>D7</td><td>East</td><td>West</td><td>18,000</td></tr><tr><td>D8</td><td>West</td><td>West</td><td>12,000</td></tr></tbody></table></div>
 <p>The two branches share a domain. D7’s contact is still at East. Hold D7, verify its site key and leave D8 eligible. After correcting one link, replay the same review. The second pass should change zero rows.</p>
-<h2 id="doc-practice___check-a-company-claim">Check a company claim</h2>
+<h2 id="doc-practice___check-a-sales-claim">Check a sales claim</h2>
 <p>A site qualified at 09:00. Its page times out. Keep the earlier source in the history and pause the draft. An explicit correction naming that source is different. It withdraws the qualification and tells you which draft to revisit.</p>
 <h2 id="doc-practice___challenge-a-decision">Challenge a decision</h2>
 <p>A visit still takes 22 distance units. The quote still reads $427.50. The route no longer visits the quoted site. Restoring its qualification fixes the route, but the previous approval covered different evidence.</p>
@@ -105,53 +291,7 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 <h2 id="doc-review___test-the-decision">Test the decision</h2>
 <ol><li>Read only the evidence available to the reviewer at that cutoff.</li><li>Compute the feasible order and price. Check that the quoted site is present.</li><li>Match the current terms, order and evidence to the exact human grant.</li><li>Before starting any pending work, check again. If a prior outcome is unknown, preserve the reservation and reconcile it.</li></ol>
 <p>Try copying G1 into the third row. The price, order and distance agree. The source has changed from E1 to E3, so the original approval fails. Only G2 covers E3. Neither approval permits sending anything.</p>
-<p><a href="#doc-readme">Back to the three questions</a></p><p class="raw"><a href="review.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
-<article id="doc-systems" tabindex="-1" aria-label="Where the seller stays in control"><h1 id="doc-systems___where-the-seller-stays-in-control">Where the seller stays in control</h1>
-<p><a href="#doc-readme">Profile</a> · <a href="#doc-work">Worked decisions</a> · <a href="#doc-morning">Practice schedule</a></p>
-<h2 id="doc-systems___start-with-the-operating-site">Start with the operating site</h2>
-<p>A domain can belong to several offices. Store the account and the office separately, and give the buyer a role in that relationship. A move should carry source evidence, its effective time and the person who can approve the change. A balanced company-level total cannot distinguish East from West.</p>
-<h2 id="doc-systems___keep-the-original-observation">Keep the original observation</h2>
-<p>An event can arrive late, be retried or be withdrawn. Keep the source time alongside the time it reached the warehouse. A retry of a four-minute-old observation is still four minutes old. When the observations disagree, compare the arrival clock with the fallback queue before calling the territory available.</p>
-<h2 id="doc-systems___price-the-commitment">Price the commitment</h2>
-<p>I bring account history, call evidence and buyer replies together before recommending a next step. A request for another office is a useful planning signal. It also defines a new commercial question. A seller has to own the resulting promise.</p>
-<h2 id="doc-systems___check-the-result-where-it-landed">Check the result where it landed</h2>
-<p>For a CRM field update, I read back the field after the write. A response can be lost after the other system accepted a change. First check the original operation and the current state. A second submission may create a second effect.</p>
-<h2 id="doc-systems___learn-from-corrections">Learn from corrections</h2>
-<p>A seller changing the order of two tasks is evidence worth keeping. Preserve the choices available at the time, record which constraint the seller supplied and replay the decision against the same information. Test ranking changes before release. A later outcome alone cannot tell you whether the original ordering was wrong.</p>
-<p>These notes describe the design decisions. The examples in this repository run locally with fictional records and no provider access.</p><p class="raw"><a href="systems.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
-<article id="doc-work" tabindex="-1" aria-label="Four worked decisions"><h1 id="doc-work___four-worked-decisions">Four worked decisions</h1>
-<p><a href="#doc-readme">Profile</a> · <a href="Review.html">Interactive example</a> · <a href="#doc-practice">Additional scenarios</a></p>
-<p>Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.</p>
-<h2 id="doc-work___crm-diff">CRM Diff</h2>
-<p><strong>Can this migration be signed off?</strong></p>
-<p>A shared domain put D7 at West. Its approved site and contact still point to East. D8 is correctly placed.</p>
-<p><strong>Decision</strong></p>
-<p>Keep $12,000 eligible and hold $18,000. Confirm D7 with the steward, then verify the corrected export and replay the event.</p>
-<p><strong>Change one input</strong></p>
-<p>Change the site on D7 while leaving the total untouched. A totals-only comparison will miss the error.</p>
-<h2 id="doc-work___deal-triage">Deal Triage</h2>
-<p><strong>Which exception gets the next slot?</strong></p>
-<p>A separate $46,500.01 exception reaches its 15:00 UTC deadline. A reviewer becomes available.</p>
-<p><strong>Decision</strong></p>
-<p>Allocate the review. Keep the branch dispute open and mark it overdue after 15:00. The original clock stays with the item.</p>
-<p><strong>Change one input</strong></p>
-<p>Set capacity to zero. The item must move to waiting while the amount and original deadline stay fixed.</p>
-<h2 id="doc-work___lead-routing">Lead Routing</h2>
-<p><strong>Can routing trust a recently fetched territory?</strong></p>
-<p>Two independent feeds agree for 6,100 of 8,000 milliseconds. A retry of a prior observation arrives at 3,900 ms.</p>
-<p><strong>Decision</strong></p>
-<p>Use observation time to determine expiry. The retry leaves a continuous 1,300 ms interruption between 4,000 and 5,300 ms. On a separate ten-arrival sample only five arrivals have a usable route. Check both clocks.</p>
-<p><strong>Change one input</strong></p>
-<p>Remove the duplicate fetch. Usable time should still be 76.25%. Delay the last recovery by 700 ms and it drops to 67.50%.</p>
-<h2 id="doc-work___sales-claim-checker">Sales Claim Checker</h2>
-<p><strong>Which drafts still have support?</strong></p>
-<p>A policy shortens approval from 30 days to 14 and removes support for a trial extension. A different instruction simply moves.</p>
-<p><strong>Decision</strong></p>
-<p>Rewrite the renewal deadline. Relink the moved instruction, compare the new evidence language and withhold the unsupported trial claim.</p>
-<p><strong>Change one input</strong></p>
-<p>Advance from tick 28 to 29. A source permission expires and the entire draft list becomes unavailable.</p>
-<h2 id="doc-work___keep-exploring">Keep exploring</h2>
-<p>Trace the approved branch, check a company claim and challenge a commercial decision. <a href="#doc-practice">Open the field notes</a> or <a href="#doc-review">follow the decision</a>.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
+<p><a href="#doc-readme">Back to the three questions</a></p><p class="raw"><a href="review.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
 <script>
 const pages=[...document.querySelectorAll('article')], items=[...document.querySelectorAll('nav a')]
 const aside=document.querySelector('aside'), menu=aside.querySelector('button'), search=document.querySelector('#find')
@@ -166,10 +306,26 @@ function setMenu(open){
   menu.setAttribute('aria-expanded',String(open))
   if(open) search.focus()
 }
+const jump=document.querySelector('#section-nav')
+const choose=jump.querySelector('select')
+function updateSections(article,el){
+  const heads=[...article.querySelectorAll('h2[id]')]
+  jump.hidden=heads.length<2
+  choose.replaceChildren(new Option('Top of this guide',article.id))
+  for(const h of heads)choose.add(new Option(h.textContent,h.id))
+  choose.value=heads.includes(el)?el.id:article.id
+}
+choose.addEventListener('change',()=>{
+  const target=document.getElementById(choose.value)
+  if(!target)return
+  if(location.hash==='#'+target.id)display(true)
+  else location.hash=target.id
+})
 function display(focus){
   const target=document.getElementById(location.hash.slice(1))||pages[0]
   const here=target.closest('article')||pages[0]
   setMenu(false)
+  updateSections(here,target)
   if(search.value){search.value="";filter()}
   items.forEach((a,i)=>{
     pages[i].hidden=pages[i]!==here

@@ -1,59 +1,59 @@
 <h1><picture>
   <source media="(max-width: 600px)" srcset="images/overview-small.svg">
-  <img src="images/overview.svg" width="1200" alt="Samuel, GTM Engineer. Campaign signals, offices and buyer roles connect to seller decisions and renewal.">
+  <img src="images/overview.svg" width="1200" alt="Samuel · GTM Engineer. Autonomous agents, context graphs and revenue systems.">
 </picture></h1>
 
-[**Selected work**](#selected-work) &nbsp; · &nbsp; [Six minutes before noon](#six-minutes-before-noon) &nbsp; · &nbsp; [Lead routing](#the-lead-at-4000-ms) &nbsp; · &nbsp; [Motive Graph](https://github.com/MotiveGraph/deal-desk)
+**I’ve carried a quota, built forecasts for finance and owned renewals.** Now I build the autonomous agents I wanted as a seller. They find accounts worth pursuing, generate campaign creative, route inbound demand and flag deals where the buyer’s last commitment no longer matches the forecast.
 
-I’ve carried a quota, owned renewals and had to explain why a forecast moved. Now I build the systems I wanted on the other side of the screen.
+[**Agent architecture**](#how-my-agents-work) &nbsp; · &nbsp; [Campaigns to cash](campaigns.md) &nbsp; · &nbsp; [Revenue workflows](#what-i-build) &nbsp; · &nbsp; [Systems design](systems.md) &nbsp; · &nbsp; [121 GTM skills](https://github.com/ai-gtm-co/revenue-skills)
 
-I start with the decision a seller has to make. If a buyer has several offices, the wrong site key can put a perfectly balanced opportunity in the wrong hands. If a territory expires as a lead arrives, the team needs a fallback with the original deadline.
+## How my agents work
 
-## Six minutes before noon
-
-In this fictional schedule, it’s 11:54. Elm needs a mock-up for a noon meeting. Harbor is more likely to close. Juniper has a renewal review. What should a seller do first?
+A prospect books a meeting while an outbound sequence is running. I want the sequence paused, the original campaign preserved and a sourced brief waiting for the seller. The seller shouldn’t have to ask three systems to catch up.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="images/morning-small.svg">
-  <img src="images/morning.svg" width="1200" alt="Fictional Monday. Elm stays at 11:54, Harbor takes 11:57 and Juniper moves to 2 pm.">
+  <source media="(max-width: 660px)" srcset="images/agent-path-small.svg">
+  <img src="images/agent-path.svg" width="1100" alt="Booking workflow. Match the person and office, stop the matching sequence, preserve acquisition credit and prepare a brief for the owner. Confirm each effect separately.">
 </picture>
 
-**Keep Elm first.** Harbor’s CFO has just asked for a business case for a second office. The memo fits the next three minutes. Juniper can still make its deadline at two.
+I’m building [**Motive Graph**](https://github.com/MotiveGraph) around two connected graphs and an execution harness.
 
-Then Harbor asks for separate invoices and no email until Tuesday. The first office still has a price. The combined quote needs fresh approval. The seller can prepare the billing split while keeping the email on hold.
+- **Context graph.** I link people, offices, opportunities and buyer commitments to the events that support them. I store when a fact applied and when we learned it. A late correction can change today’s plan while yesterday’s forecast stays reproducible.
+- **Decision graph.** I track which draft, price or approval used each fact. If the buyer adds a second office, the original quote still covers the first. The combined offer needs a new review.
+- **Agent harness.** A model extracts a claim and cites its source. Python checks the cited text. A TypeScript planner schedules work around deadlines and seller capacity. Before a tool acts, the runner rechecks the target, revision and permission. Afterward it reads the result back.
 
-[Change the deadline in the offline simulation](Morning.html) · [Read the scheduling rule](morning.md)
+[Trace a buyer correction](agent-runtime.md) · [Inspect a dependency traversal](https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py) · [Recover a lost write](https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/retry-or-not.md)
 
-## The lead at 4,000 ms
+## What I build
 
-A routing dashboard says the territory was usable **76.25% of the time**. What share of the leads could the team actually route?
+| Revenue motion | Engineering work | Public implementation |
+| --- | --- | --- |
+| Account intelligence | Resolve parent accounts, operating sites and buying roles. Rank verified triggers and keep the source behind each opener. | [Signal lineage](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-signal-lineage) |
+| Creative and acquisition | Generate message variants from a segment brief. Pair each ad with a landing-page revision. Follow spend through bookings, attendance and qualified pipeline. | [Creative clearance](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance) |
+| Outbound | Build personalized sequences, manage mailbox capacity and stop conflicting touches on replies, bookings or opt-outs. | [Sequence health](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-sequence-health) |
+| Inbound and routing | Deduplicate intake, verify the office, check territory freshness and transfer the original response deadline with the lead. | [Lead Routing](https://github.com/samuelgtm/lead-routing) |
+| Pipeline and forecasting | Extract commitments from calls, rank follow-ups, separate stage changes from real movement and backtest the ranking at fixed capacity. | [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest) |
+| Deal operations | Check decision rights, compare feasible offers and reopen only the approvals affected by a change. | [Deal Desk](https://github.com/MotiveGraph/deal-desk) |
+| Retention and expansion | Work backward from notice dates. Keep unresolved service issues, renewal deadlines and expansion signals separate. | [Renewal calendar](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-calendar) |
+| Revenue data | Reconcile CRM migrations and model campaign, deal and payment records at their own grain. | [CRM Diff](https://github.com/samuelgtm/crm-diff) · [Warehouse SQL](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse) |
+
+## One routing metric I distrust
+
+A territory can be available most of the day and still miss the leads that matter. I measure coverage twice, once by elapsed time and once at the instant each lead arrives.
 
 <picture>
   <source media="(max-width: 600px)" srcset="images/results-small.svg">
-  <img src="images/results.svg" width="1200" alt="Fictional routing example. The territory is usable for 6,100 of 8,000 milliseconds. Only five of the ten leads arrive during a usable interval.">
+  <img src="images/results.svg" width="1200" alt="Fictional routing replay. The territory is usable for 6.1 of 8 seconds. Only five of ten leads arrive during a usable interval.">
 </picture>
 
-**Five of ten.** In this fictional replay, L3 arrives at 3,999 ms. L4 arrives one millisecond later, just as the assignment expires. It goes to the fallback queue with its original response deadline. Counting usable time alone would hide the workload.
+At 3,999 ms the assignment is valid. At 4,000 ms it expires. The next lead needs a fallback owner with the same response deadline. Averaging uptime would hide half the queue in this fictional replay.
 
-[Move L4 across the cutoff](Routing.html) · [Inspect the evidence rule](work.md#lead-routing)
+[Inspect the routing algorithm](https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py) · [Assign a held deal](https://github.com/samuelgtm/deal-triage) · [Check the claim behind a draft](https://github.com/samuelgtm/sales-claim-checker)
 
-## Selected work
+## How I evaluate the system
 
-Open a repository below or [read all four decisions here](work.md).
+A seller moving a task up the queue tells me something about priority. A buyer eventually closing tells me something different. I log those signals separately, replay the alternatives using only evidence available at the time, and compare the new ranking against the same review capacity. I keep the previous version available for rollback.
 
-| Decision | What to look for |
-| --- | --- |
-| **CRM Diff** · [Can we switch off the old CRM?](https://github.com/samuelgtm/crm-diff) | A $30,000 import balances, but one $18,000 opportunity changed offices. |
-| **Deal Triage** · [Who owns the overdue exception?](https://github.com/samuelgtm/deal-triage) | A new reviewer can take the case. The original deadline and the hold stay in force. |
-| **Lead Routing** · [Was routing available when buyers arrived?](https://github.com/samuelgtm/lead-routing) | Time coverage is 76.25%. Only five of ten leads arrived during a usable interval. |
-| **Sales Claim Checker** · [Which draft is still safe to use?](https://github.com/samuelgtm/sales-claim-checker) | Follow one changed source into four drafts before the permission expires. |
+[**Read the engineering portfolio**](work.md) · [Compare two scheduling decisions](morning.md) · [Explore ai-gtm.co](https://github.com/ai-gtm-co)
 
-[Try a different migration](Review.html) · [Trace a quote to its approval](review.md) · [Read more field notes](practice.md)
-
-## The piece I’m building next
-
-A buyer can change an office, a price and a deadline in one reply. [Motive Graph](https://github.com/MotiveGraph/deal-desk) connects those changes to the decisions that depend on them. The tools I build for [**ai-gtm.co**](https://github.com/ai-gtm-co/revenue-skills) let revenue teams inspect the evidence one workflow at a time.
-
-I work in Python, TypeScript and SQL. For seller tools, I check the actual fields after a write and use seller corrections to evaluate ranking changes. [Read how I separate a task from a commitment](systems.md).
-
-The scheduling and repository examples use fictional records. Download the complete profile folder to run the interactive pages offline. [Search the handbook](Handbook.html) · [Design credits](design/README.md)
+The public projects isolate parts of this work in local tools. Their examples use fictional records. The live integrations and commercial data stay private.

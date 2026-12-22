@@ -1,10 +1,12 @@
-# Samuel
+# How I review a revenue workflow
+
+[Profile](README.md) · [Engineering work](work.md) · [Campaigns to cash](campaigns.md)
 
 **The cases below use fictional accounts, amounts and deadlines.**
 
 I’ve carried a sales quota and owned renewals. I build revenue systems that explain why a decision changed, down to the source record, the rule and the last person authorized to review it.
 
-[Fix an import](#fix-an-import) · [Check a company claim](#check-a-company-claim) · [Challenge a decision](#challenge-a-decision)
+[Fix an import](#fix-an-import) · [Check a sales claim](#check-a-sales-claim) · [Challenge a decision](#challenge-a-decision)
 
 ## Fix an import
 
@@ -17,7 +19,7 @@ Both exports show **$30,000 open**. Would you hand the book to West?
 
 The two branches share a domain. D7’s contact is still at East. Hold D7, verify its site key and leave D8 eligible. After correcting one link, replay the same review. The second pass should change zero rows.
 
-## Check a company claim
+## Check a sales claim
 
 A site qualified at 09:00. Its page times out. Keep the earlier source in the history and pause the draft. An explicit correction naming that source is different. It withdraws the qualification and tells you which draft to revisit.
 

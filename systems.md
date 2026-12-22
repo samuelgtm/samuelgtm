@@ -1,25 +1,48 @@
-# Where the seller stays in control
+# Building the revenue system
 
-[Profile](README.md) · [Worked decisions](work.md) · [Practice schedule](morning.md)
+[Profile](README.md) · [Agent execution](agent-runtime.md) · [Public projects](work.md)
 
-## Start with the operating site
+My starting point is a decision someone has to make. Can a seller contact this person? Which office should get the lead? Can finance reproduce the pipeline number that was on screen at close? Each answer needs a different record and a different clock.
 
-A domain can belong to several offices. Store the account and the office separately, and give the buyer a role in that relationship. A move should carry source evidence, its effective time and the person who can approve the change. A balanced company-level total cannot distinguish East from West.
+## From spend to a qualified meeting
 
-## Keep the original observation
+I built an acquisition funnel and a revenue warehouse that connect ad clicks, bookings, attendance, calls and CRM changes. The hard part is preserving the path when someone returns directly to book.
 
-An event can arrive late, be retried or be withdrawn. Keep the source time alongside the time it reached the warehouse. A retry of a four-minute-old observation is still four minutes old. When the observations disagree, compare the arrival clock with the fallback queue before calling the territory available.
+- Store the first eligible touch and the booked meeting as distinct events. Resolve the person, operating site and buying role separately. Preserve a direct return visit in its own right.
+- Keep spend at campaign, creative and delivery-period grain. Aggregate qualified outcomes to that grain before joining cost. A meeting with three attendees must not triple spend.
+- Generate creative from a brief that names the segment, trigger, supporting claim, offer and next step. Track changes to copy and destination independently. An approved headline can still land on a page whose offer has changed.
+- Compare creative only after each cohort has had time to book. I use a cost model to estimate the likely advantage, then check delivery volume, attendance and downstream qualification before changing allocation.
 
-## Price the commitment
+[Explore the agent and creative workflow](campaigns.md) · [Trace campaign value to payment](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) · [Inspect the SQL](https://github.com/ai-gtm-co/revenue-skills/blob/main/warehouse/revenue.sql)
 
-I bring account history, call evidence and buyer replies together before recommending a next step. A request for another office is a useful planning signal. It also defines a new commercial question. A seller has to own the resulting promise.
+## From an account signal to a conversation
 
-## Check the result where it landed
+I’ve built crawlers and enrichment jobs that turn changing public records into timestamped account evidence. A parent firm can have multiple offices, and two sources can repeat one observation. I keep the source, observed location and match confidence alongside the signal. A second lookup that finds no support cannot silently overwrite a verified result.
 
-For a CRM field update, I read back the field after the write. A response can be lost after the other system accepted a change. First check the original operation and the current state. A second submission may create a second effect.
+I use the trigger to draft an opening message and a call opener. Before enrollment, the system checks the contact, channel, purpose, suppression state and accountable owner. Mailbox health and capacity are separate decisions. A provider incident can pause one sending pool while the healthy pool keeps its own limits.
 
-## Learn from corrections
+[Plan the enrichment order](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-enrichment-plan) · [Detect competing journeys](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-journey-collision)
 
-A seller changing the order of two tasks is evidence worth keeping. Preserve the choices available at the time, record which constraint the seller supplied and replay the decision against the same information. Test ranking changes before release. A later outcome alone cannot tell you whether the original ordering was wrong.
+## From a lead to a responsible owner
 
-These notes describe the design decisions. The examples in this repository run locally with fictional records and no provider access.
+I built intake around a durable record and a separate notification. Record the lead first, resolve the office, check assignment at arrival and request acceptance. If the notification fails after the record was saved, retry the notification independently. An attempted assignment and an accepted handoff are different events.
+
+I measure time to the first human response against the staffed calendar. A bot acknowledgment is useful operational evidence. Counting it as a seller reply makes the queue look healthier than it is.
+
+[Audit owner acceptance](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-owner-acceptance) · [Check staffed response time](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-lead-response)
+
+## From a call to the forecast
+
+I keep the transcript span behind a commitment, who made it and when it is due. A model can retrieve candidates using keyword and vector search. Access, account and effective-date filters narrow the evidence first. I combine keyword and vector results with reciprocal rank fusion, verify the quoted text against the source and preserve disagreements for review.
+
+I compare predicted probabilities with observed win rates by band and report how many outcomes have matured. I use Brier scores for overall probability error. A fixed-capacity replay tells me whether a ranking puts more eventual wins in front of the team. To estimate the effect of acting on a recommendation, I need a separate intervention study.
+
+[Inspect forecast calibration](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-forecast-audit) · [Compare review queues](https://github.com/ai-gtm-co/forecast-backtest)
+
+## From a renewal date to a plan
+
+I’ve owned renewals and expansion. A slipped conversation shouldn’t move the contractual notice window. I anchor the commercial deadlines to the agreement and schedule the conversation separately. Recompute a notice deadline when the applicable contract changes. Recompute a seller’s next call when their schedule changes.
+
+I keep issue resolution and commercial upside separate. A verified fix can remove a renewal risk without establishing a reason to expand.
+
+[Inspect renewal exposure](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-exposure) · [Review expansion signals](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-expansion-signals)
