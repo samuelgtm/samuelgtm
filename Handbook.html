@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; font-src data:; script-src 'unsafe-inline'; img-src 'self' file: data:; form-action 'none'; base-uri 'none'">
+<title>Samuel · Handbook</title>
+<style>
+:root{color-scheme:light dark;--paper:white;--ink:#16303a;--sub:#48616b;--soft:#f1f6f7;--rule:#d4e1e3;--link:#075b76;--accent:#006750;--focus:#ae431e}
+@media(prefers-color-scheme:dark){:root{--paper:#101820;--ink:#ebf3f5;--sub:#b5c7cd;--soft:#1b2933;--rule:#344b58;--link:#89d7ff;--accent:#9de5c8;--focus:#ffab87}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.61 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--rule)}.head,.layout{max-width:1260px;margin:auto;padding-inline:clamp(16px,4vw,50px)}
+.head{min-height:68px;display:flex;gap:14px;align-items:center;justify-content:space-between;padding-block:13px;flex-wrap:wrap}
+.head a{font-weight:650;font-size:18px;text-decoration:none}.head a:first-child{color:var(--ink)}.head a:last-child{font-size:15px}
+.layout{display:grid;grid-template-columns:242px minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start;padding-top:30px}
+aside{position:sticky;top:18px;max-height:calc(100dvh - 36px);overflow:auto;scrollbar-width:thin;padding:0 10px 8px 4px}
+nav{display:grid;gap:3px;margin:15px 0}
+nav a{font-size:15px;line-height:1.3;color:var(--sub);text-decoration:none;padding:9px 10px;border-radius:4px}
+nav a:hover,nav a[aria-current]{background:var(--soft);color:var(--accent)}nav a[aria-current]{font-weight:700;box-shadow:inset 3px 0 var(--accent)}
+input{font:inherit;font-size:16px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:5px;min-width:0;width:100%;padding:10px 12px}
+label{font-weight:600;font-size:15px;display:block;margin:3px 0 8px}.nothing{color:var(--sub);font-size:15px}
+main{min-width:0;max-width:866px}article{padding-bottom:45px;overflow-wrap:anywhere;outline:none}article:focus-visible{outline:0}
+a{color:var(--link);text-underline-offset:3px}p{margin:1em 0}picture{display:block}picture img{display:block;width:100%;height:auto;border-radius:5px}
+h1:has(picture){margin:0}h1:has(picture)+p a{font-size:15px;display:inline-block;margin:2px 0}
+h1,h2,h3,h4{letter-spacing:-.023em;text-wrap:balance;line-height:1.2;margin:1.6em 0 .55em}
+h1{margin-top:0;font-size:clamp(29px,4vw,42px)}h2{border-bottom:1px solid var(--rule);padding-bottom:11px;font-size:clamp(22px,2.25vw,29px)}h3{font-size:21px}
+pre,code{font-family:Consolas,monospace;font-size:.9em}code{background:var(--soft);word-break:normal;white-space:normal;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;word-break:break-word;background:#102a37;color:#e6f7f2;padding:18px 21px;line-height:1.47;border-radius:6px}
+pre code{white-space:pre-wrap;background:none;padding:0;font-size:1em}blockquote{margin:24px 0;padding:9px 17px;color:var(--sub);border-left:3px solid var(--accent)}
+.table{max-width:100%;overflow:auto;margin:16px 0}table{border-collapse:collapse;font-size:16px;width:100%;text-align:left;line-height:1.46}
+th,td{border:1px solid var(--rule);vertical-align:top;padding:10px 12px;min-width:108px}th{background:var(--soft)}td:first-child{font-weight:550}
+li{margin:8px 0}ul,ol{padding-left:1.35em}
+.raw{border-top:1px solid var(--rule);padding:16px 0;color:var(--sub);font-size:15px}
+button{border:1px solid var(--rule);color:var(--link);background:var(--paper);border-radius:5px;font:inherit;min-height:44px;padding:5px 12px;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden],.mobile{display:none!important}
+@media(max-width:920px){.layout{grid-template-columns:1fr;padding-top:16px;gap:12px;margin:auto;max-width:820px}.mobile{display:block!important}aside{position:static;max-height:none;padding:0;overflow:visible}.enhanced aside:not(.open) .contents{display:none}body{font-size:16px}pre{padding:14px}nav a{min-height:42px}.head a:first-child{font-size:17px}.head{gap:6px 14px}.head a:last-child{font-size:14px}}
+@media print{aside,header,.raw{display:none}.layout{display:block}article{break-after:page}pre{color:black;background:white}}
+</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"></head>
+<body class="manual"><header><div class="head"><a href="#doc-readme">Samuel</a><a href="Review.html">Explore the case</a></div></header>
+<div class="layout"><aside><button class="mobile" aria-expanded="false" aria-controls="contents">Find a guide</button><div id="contents" class="contents">
+<label for="find">Search this handbook</label><input id="find" type="search" autocomplete="off" placeholder="Topic or field name">
+<nav aria-label="Handbook"><a href="#doc-readme">Overview</a>
+<a href="#doc-design--readme">Type and illustrations</a>
+<a href="#doc-morning">The morning after a reply</a>
+<a href="#doc-practice">Samuel</a>
+<a href="#doc-review">A $427.50 quote in four decisions</a>
+<a href="#doc-systems">Where the seller stays in control</a>
+<a href="#doc-work">Four worked decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
+<main><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Samuel, GTM Engineer. Campaign signals, offices and buyer roles connect to seller decisions and renewal."></picture></h1>
+<p><a href="#doc-readme___selected-work"><strong>Selected work</strong></a>   ·   <a href="#doc-readme___six-minutes-before-noon">Six minutes before noon</a>   ·   <a href="#doc-readme___the-lead-at-4000-ms">Lead routing</a>   ·   <a href="https://github.com/MotiveGraph/deal-desk">Motive Graph</a></p>
+<p>I’ve carried a quota, owned renewals and had to explain why a forecast moved. Now I build the systems I wanted on the other side of the screen.</p>
+<p>I start with the decision a seller has to make. If a buyer has several offices, the wrong site key can put a perfectly balanced opportunity in the wrong hands. If a territory expires as a lead arrives, the team needs a fallback with the original deadline.</p>
+<h2 id="doc-readme___six-minutes-before-noon">Six minutes before noon</h2>
+<p>In this fictional schedule, it’s 11:54. Elm needs a mock-up for a noon meeting. Harbor is more likely to close. Juniper has a renewal review. What should a seller do first?</p>
+<picture>  <source media="(max-width: 600px)" srcset="images/morning-small.svg">  <img src="images/morning.svg" width="1200" alt="Fictional Monday. Elm stays at 11:54, Harbor takes 11:57 and Juniper moves to 2 pm."></picture>
+<p><strong>Keep Elm first.</strong> Harbor’s CFO has just asked for a business case for a second office. The memo fits the next three minutes. Juniper can still make its deadline at two.</p>
+<p>Then Harbor asks for separate invoices and no email until Tuesday. The first office still has a price. The combined quote needs fresh approval. The seller can prepare the billing split while keeping the email on hold.</p>
+<p><a href="Morning.html">Change the deadline in the offline simulation</a> · <a href="#doc-morning">Read the scheduling rule</a></p>
+<h2 id="doc-readme___the-lead-at-4000-ms">The lead at 4,000 ms</h2>
+<p>A routing dashboard says the territory was usable <strong>76.25% of the time</strong>. What share of the leads could the team actually route?</p>
+<picture>  <source media="(max-width: 600px)" srcset="images/results-small.svg">  <img src="images/results.svg" width="1200" alt="Fictional routing example. The territory is usable for 6,100 of 8,000 milliseconds. Only five of the ten leads arrive during a usable interval."></picture>
+<p><strong>Five of ten.</strong> In this fictional replay, L3 arrives at 3,999 ms. L4 arrives one millisecond later, just as the assignment expires. It goes to the fallback queue with its original response deadline. Counting usable time alone would hide the workload.</p>
+<p><a href="Routing.html">Move L4 across the cutoff</a> · <a href="#doc-work___lead-routing">Inspect the evidence rule</a></p>
+<h2 id="doc-readme___selected-work">Selected work</h2>
+<p>Open a repository below or <a href="#doc-work">read all four decisions here</a>.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Decision</th><th>What to look for</th></tr></thead><tbody><tr><td><strong>CRM Diff</strong> · <a href="https://github.com/samuelgtm/crm-diff">Can we switch off the old CRM?</a></td><td>A $30,000 import balances, but one $18,000 opportunity changed offices.</td></tr><tr><td><strong>Deal Triage</strong> · <a href="https://github.com/samuelgtm/deal-triage">Who owns the overdue exception?</a></td><td>A new reviewer can take the case. The original deadline and the hold stay in force.</td></tr><tr><td><strong>Lead Routing</strong> · <a href="https://github.com/samuelgtm/lead-routing">Was routing available when buyers arrived?</a></td><td>Time coverage is 76.25%. Only five of ten leads arrived during a usable interval.</td></tr><tr><td><strong>Sales Claim Checker</strong> · <a href="https://github.com/samuelgtm/sales-claim-checker">Which draft is still safe to use?</a></td><td>Follow one changed source into four drafts before the permission expires.</td></tr></tbody></table></div>
+<p><a href="Review.html">Try a different migration</a> · <a href="#doc-review">Trace a quote to its approval</a> · <a href="#doc-practice">Read more field notes</a></p>
+<h2 id="doc-readme___the-piece-im-building-next">The piece I’m building next</h2>
+<p>A buyer can change an office, a price and a deadline in one reply. <a href="https://github.com/MotiveGraph/deal-desk">Motive Graph</a> connects those changes to the decisions that depend on them. The tools I build for <a href="https://github.com/ai-gtm-co/revenue-skills"><strong>ai-gtm.co</strong></a> let revenue teams inspect the evidence one workflow at a time.</p>
+<p>I work in Python, TypeScript and SQL. For seller tools, I check the actual fields after a write and use seller corrections to evaluate ranking changes. <a href="#doc-systems">Read how I separate a task from a commitment</a>.</p>
+<p>The scheduling and repository examples use fictional records. Download the complete profile folder to run the interactive pages offline. <a href="Handbook.html">Search the handbook</a> · <a href="#doc-design--readme">Design credits</a></p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-design--readme" tabindex="-1" aria-label="Type and illustrations"><h1 id="doc-design--readme___type-and-illustrations">Type and illustrations</h1>
+<p>The original portfolio and Motive Graph drawings use the same ink, cobalt and paper palette as the sites. The drawings and marks retain their own ownership.</p>
+<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">IBM Plex Mono</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-morning" tabindex="-1" aria-label="The morning after a reply"><h1 id="doc-morning___the-morning-after-a-reply">The morning after a reply</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="Morning.html">Interactive schedule</a> · <a href="#doc-systems">Engineering notes</a></p>
+<p>A seller has three short review windows and three jobs. In the fictional exercise, each job takes three minutes. The first slot ends at 11:57, the next at noon and the afternoon slot at 2:03 pm. A task can end exactly on its deadline.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Task</th><th>Due</th><th>Work</th></tr></thead><tbody><tr><td>Elm</td><td>Noon</td><td>Review the mock-up before the seller meets the buyer.</td></tr><tr><td>Juniper</td><td>2:15 pm</td><td>Check the renewal with the account owner.</td></tr><tr><td>Harbor</td><td>3 pm</td><td>Review the follow-up internally. The content changes with the reply.</td></tr></tbody></table></div>
+<p>The exercise tries all six orders. It discards any order that misses a deadline. Among feasible orders, it gives the earliest available slot to the most urgent work. Before the reply, Juniper takes priority over a routine Harbor follow-up. After the CFO asks for a memo, Harbor has priority over Juniper. Elm retains the first slot because it has the earliest deadline.</p>
+<h2 id="doc-morning___change-one-constraint">Change one constraint</h2>
+<p>Set Juniper’s deadline to noon. With two slots left before noon, Elm and Juniper must go first. Harbor can wait until two. Then remove the afternoon slot. No order fits. The seller needs another owner or a renegotiated deadline.</p>
+<h2 id="doc-morning___trace-the-permission-separately">Trace the permission separately</h2>
+<ol><li>The CFO asks for a second-office memo. Keep the term “sellers” unresolved until a person confirms whether the buyer means homeowners or agents.</li><li>The later reply adds East, requests separate invoices and pauses email until Tuesday. Keep the original price attached to the first office. Prepare the split internally. Withhold the combined quote.</li><li>A slot on the calendar grants no authority to send, change terms or accept a price. When the pause ends, recheck current permissions.</li></ol>
+<p>This is a small teaching model. It assumes equal task duration, one seller, one time zone, no interruptions and fixed priority within each scenario. The model does not estimate close probability or the causal impact of working a deal.</p><p class="raw"><a href="morning.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-practice" tabindex="-1" aria-label="Samuel"><h1 id="doc-practice___samuel">Samuel</h1>
+<p><strong>The cases below use fictional accounts, amounts and deadlines.</strong></p>
+<p>I’ve carried a sales quota and owned renewals. I build revenue systems that explain why a decision changed, down to the source record, the rule and the last person authorized to review it.</p>
+<p><a href="#doc-practice___fix-an-import">Fix an import</a> · <a href="#doc-practice___check-a-company-claim">Check a company claim</a> · <a href="#doc-practice___challenge-a-decision">Challenge a decision</a></p>
+<h2 id="doc-practice___fix-an-import">Fix an import</h2>
+<p>Both exports show <strong>$30,000 open</strong>. Would you hand the book to West?</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Deal</th><th>Approved branch</th><th>After import</th><th>Open USD</th></tr></thead><tbody><tr><td>D7</td><td>East</td><td>West</td><td>18,000</td></tr><tr><td>D8</td><td>West</td><td>West</td><td>12,000</td></tr></tbody></table></div>
+<p>The two branches share a domain. D7’s contact is still at East. Hold D7, verify its site key and leave D8 eligible. After correcting one link, replay the same review. The second pass should change zero rows.</p>
+<h2 id="doc-practice___check-a-company-claim">Check a company claim</h2>
+<p>A site qualified at 09:00. Its page times out. Keep the earlier source in the history and pause the draft. An explicit correction naming that source is different. It withdraws the qualification and tells you which draft to revisit.</p>
+<h2 id="doc-practice___challenge-a-decision">Challenge a decision</h2>
+<p>A visit still takes 22 distance units. The quote still reads $427.50. The route no longer visits the quoted site. Restoring its qualification fixes the route, but the previous approval covered different evidence.</p>
+<p><a href="#doc-review">Follow the four decisions and challenge the approval</a></p>
+<p>These are invented cases. I use them to test data imports, evidence and recovery before connecting a system to customers. For a reproducible discrepancy, keep only the invented inputs, the expected result and the actual result. Leave personal records and logs out.</p><p class="raw"><a href="practice.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-review" tabindex="-1" aria-label="A $427.50 quote in four decisions"><h1 id="doc-review___a-42750-quote-in-four-decisions">A $427.50 quote in four decisions</h1>
+<p><strong>This is a fictional exercise. Every quote and site ID belongs to this example.</strong></p>
+<p>At 09:08 UTC, which sites qualified for a visit? The answer depends on which records had arrived when the reviewer looked.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Known by</th><th>Source at E</th><th>Best order</th><th>Grant for this draft</th><th>Amount held</th></tr></thead><tbody><tr><td>09:10</td><td>E1 qualifies</td><td>E → Q → W</td><td>G1</td><td>$0</td></tr><tr><td>09:11</td><td>E2 withdraws E1</td><td>W → Q</td><td>None</td><td>$427.50</td></tr><tr><td>09:15</td><td>E3 qualifies</td><td>E → Q → W</td><td>None</td><td>$427.50</td></tr><tr><td>09:17</td><td>E3 qualifies</td><td>E → Q → W</td><td>G2</td><td>$0</td></tr></tbody></table></div>
+<p>E2 took effect at 09:07 and arrived at 09:11. E3 took effect at 09:08 and arrived at 09:15. E and W share a parent. They cannot share a qualification.</p>
+<h2 id="doc-review___check-the-numbers">Check the numbers</h2>
+<p>Fifty units at $10 make $500. Take 5% off, then 10% off the remaining $475. The two deductions are $25 and $47.50. The only quote belongs to E. Do not sum successive views of it.</p>
+<p>Start at (0,0). E is (1,3), W is (4,1) and Q is (3,7). Count horizontal and vertical distance, including the return. E → Q → W costs 4 + 6 + 7 + 5. W → Q costs 5 + 7 + 10. Both fit a 24-unit limit. When distances tie, use the earliest stop in the order E, W, Q at the first differing position.</p>
+<h2 id="doc-review___test-the-decision">Test the decision</h2>
+<ol><li>Read only the evidence available to the reviewer at that cutoff.</li><li>Compute the feasible order and price. Check that the quoted site is present.</li><li>Match the current terms, order and evidence to the exact human grant.</li><li>Before starting any pending work, check again. If a prior outcome is unknown, preserve the reservation and reconcile it.</li></ol>
+<p>Try copying G1 into the third row. The price, order and distance agree. The source has changed from E1 to E3, so the original approval fails. Only G2 covers E3. Neither approval permits sending anything.</p>
+<p><a href="#doc-readme">Back to the three questions</a></p><p class="raw"><a href="review.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-systems" tabindex="-1" aria-label="Where the seller stays in control"><h1 id="doc-systems___where-the-seller-stays-in-control">Where the seller stays in control</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-work">Worked decisions</a> · <a href="#doc-morning">Practice schedule</a></p>
+<h2 id="doc-systems___start-with-the-operating-site">Start with the operating site</h2>
+<p>A domain can belong to several offices. Store the account and the office separately, and give the buyer a role in that relationship. A move should carry source evidence, its effective time and the person who can approve the change. A balanced company-level total cannot distinguish East from West.</p>
+<h2 id="doc-systems___keep-the-original-observation">Keep the original observation</h2>
+<p>An event can arrive late, be retried or be withdrawn. Keep the source time alongside the time it reached the warehouse. A retry of a four-minute-old observation is still four minutes old. When the observations disagree, compare the arrival clock with the fallback queue before calling the territory available.</p>
+<h2 id="doc-systems___price-the-commitment">Price the commitment</h2>
+<p>I bring account history, call evidence and buyer replies together before recommending a next step. A request for another office is a useful planning signal. It also defines a new commercial question. A seller has to own the resulting promise.</p>
+<h2 id="doc-systems___check-the-result-where-it-landed">Check the result where it landed</h2>
+<p>For a CRM field update, I read back the field after the write. A response can be lost after the other system accepted a change. First check the original operation and the current state. A second submission may create a second effect.</p>
+<h2 id="doc-systems___learn-from-corrections">Learn from corrections</h2>
+<p>A seller changing the order of two tasks is evidence worth keeping. Preserve the choices available at the time, record which constraint the seller supplied and replay the decision against the same information. Test ranking changes before release. A later outcome alone cannot tell you whether the original ordering was wrong.</p>
+<p>These notes describe the design decisions. The examples in this repository run locally with fictional records and no provider access.</p><p class="raw"><a href="systems.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-work" tabindex="-1" aria-label="Four worked decisions"><h1 id="doc-work___four-worked-decisions">Four worked decisions</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="Review.html">Interactive example</a> · <a href="#doc-practice">Additional scenarios</a></p>
+<p>Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.</p>
+<h2 id="doc-work___crm-diff">CRM Diff</h2>
+<p><strong>Can this migration be signed off?</strong></p>
+<p>A shared domain put D7 at West. Its approved site and contact still point to East. D8 is correctly placed.</p>
+<p><strong>Decision</strong></p>
+<p>Keep $12,000 eligible and hold $18,000. Confirm D7 with the steward, then verify the corrected export and replay the event.</p>
+<p><strong>Change one input</strong></p>
+<p>Change the site on D7 while leaving the total untouched. A totals-only comparison will miss the error.</p>
+<h2 id="doc-work___deal-triage">Deal Triage</h2>
+<p><strong>Which exception gets the next slot?</strong></p>
+<p>A separate $46,500.01 exception reaches its 15:00 UTC deadline. A reviewer becomes available.</p>
+<p><strong>Decision</strong></p>
+<p>Allocate the review. Keep the branch dispute open and mark it overdue after 15:00. The original clock stays with the item.</p>
+<p><strong>Change one input</strong></p>
+<p>Set capacity to zero. The item must move to waiting while the amount and original deadline stay fixed.</p>
+<h2 id="doc-work___lead-routing">Lead Routing</h2>
+<p><strong>Can routing trust a recently fetched territory?</strong></p>
+<p>Two independent feeds agree for 6,100 of 8,000 milliseconds. A retry of a prior observation arrives at 3,900 ms.</p>
+<p><strong>Decision</strong></p>
+<p>Use observation time to determine expiry. The retry leaves a continuous 1,300 ms interruption between 4,000 and 5,300 ms. On a separate ten-arrival sample only five arrivals have a usable route. Check both clocks.</p>
+<p><strong>Change one input</strong></p>
+<p>Remove the duplicate fetch. Usable time should still be 76.25%. Delay the last recovery by 700 ms and it drops to 67.50%.</p>
+<h2 id="doc-work___sales-claim-checker">Sales Claim Checker</h2>
+<p><strong>Which drafts still have support?</strong></p>
+<p>A policy shortens approval from 30 days to 14 and removes support for a trial extension. A different instruction simply moves.</p>
+<p><strong>Decision</strong></p>
+<p>Rewrite the renewal deadline. Relink the moved instruction, compare the new evidence language and withhold the unsupported trial claim.</p>
+<p><strong>Change one input</strong></p>
+<p>Advance from tick 28 to 29. A source permission expires and the entire draft list becomes unavailable.</p>
+<h2 id="doc-work___keep-exploring">Keep exploring</h2>
+<p>Trace the approved branch, check a company claim and challenge a commercial decision. <a href="#doc-practice">Open the field notes</a> or <a href="#doc-review">follow the decision</a>.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
+<script>
+const pages=[...document.querySelectorAll('article')], items=[...document.querySelectorAll('nav a')]
+const aside=document.querySelector('aside'), menu=aside.querySelector('button'), search=document.querySelector('#find')
+const index=pages.map((p,i)=>(items[i].textContent+' '+p.textContent).toLowerCase())
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/)
+  items.forEach((item,i)=>{item.hidden=!words.every(w=>index[i].includes(w))})
+  document.querySelector('.nothing').hidden=items.some(el=>!el.hidden)
+}
+function setMenu(open){
+  aside.classList.toggle('open',open)
+  menu.setAttribute('aria-expanded',String(open))
+  if(open) search.focus()
+}
+function display(focus){
+  const target=document.getElementById(location.hash.slice(1))||pages[0]
+  const here=target.closest('article')||pages[0]
+  setMenu(false)
+  if(search.value){search.value="";filter()}
+  items.forEach((a,i)=>{
+    pages[i].hidden=pages[i]!==here
+    if (pages[i]===here) a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+  })
+  if (focus) here.focus({preventScroll:true})
+  if(here===target) window.scrollTo(0,0)
+  else target.scrollIntoView()
+}
+search.addEventListener('input',filter)
+menu.addEventListener('click',()=>setMenu(!aside.classList.contains('open')))
+aside.addEventListener('keydown',e=>{if(e.key==='Escape'&&aside.classList.contains('open')){setMenu(false);menu.focus()}})
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a')
+  if (link&&link.hash&&link.hash===location.hash&&link.pathname===location.pathname) display(true)
+})
+window.addEventListener('hashchange',()=>display(true))
+document.documentElement.classList.add('enhanced')
+display(false)
+</script></body></html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>The lead at 4,000 ms · Samuel</title>
+<link rel="stylesheet" href="design/fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fcfcfa;color:#0e142a;font:16px/1.5 Geist,Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:1112px;padding:26px clamp(18px,5vw,60px) 45px}
+header,.split,.tick{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+header{border-bottom:1px solid #0e142a;padding-bottom:13px}a{color:#163fff;text-underline-offset:4px}
+small,.tick,dt,.tag,button{font:500 13px/1.4 'IBM Plex Mono',Consolas,monospace}small,.tag,dt{text-transform:uppercase;letter-spacing:.06em}
+h1,h2,dd{font:465 clamp(43px,6vw,76px)/1.02 Newsreader,Georgia,serif;letter-spacing:-.035em;margin:0}
+h1{margin:40px 0 9px;text-wrap:balance}h1 span{white-space:nowrap}p{max-width:71ch;margin:0 0 17px}h2{font-size:31px;margin:5px 0 9px}
+.intro{color:#3b475b;font-size:18px;max-width:63ch}.measure{display:grid;grid-template-columns:1fr 1fr;margin:31px 0 22px;gap:28px}
+dl{margin:0;border-top:1px solid #a6afbd;padding-top:16px}dd{margin:12px 0 3px;font-size:clamp(40px,5vw,63px)}
+dt{color:#404c60}.accent{color:#163fff}.trace{display:flex;position:relative;height:32px;margin-top:18px;background:#e6eae8}
+.trace span+span{border-left:1px solid #fcfcfa}.usable{background:#163fff;color:white}
+.blocked{background:repeating-linear-gradient(115deg,#e6eae8 0 5px,#c2cbc9 5px 6px);color:#17243a}
+#needle{position:absolute;top:-6px;bottom:-6px;width:2px;background:#942d15;box-shadow:0 0 0 1px white}
+#needle:before{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:#942d15;top:-3px;left:-3px}
+.tick{margin-top:7px;color:#475563}.trace .tip{position:absolute}
+.rail{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:18px}
+.cell{text-align:center;border-top:1px solid transparent;font:500 15px/31px 'IBM Plex Mono',monospace}
+.cell.live{outline:2px solid #942d15;outline-offset:1px}
+section{border-top:1px solid #0e142a;border-bottom:1px solid #9da7b2;display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:23px 0 16px}
+.buttons{display:flex;flex-wrap:wrap;gap:5px}button{border:1px solid #919bae;background:white;color:#0e142a;padding:9px 10px;cursor:pointer;border-radius:2px}
+button:hover{border-color:#163fff}button[aria-pressed=true]{color:white;background:#0e142a;border-color:#0e142a}
+:focus-visible{outline:3px solid #163fff;outline-offset:3px}.tag{display:block;color:#942d15;margin:0 0 10px}
+#outcome{font-size:19px;line-height:1.42}details{margin:22px 0}summary{cursor:pointer;font-weight:600;width:fit-content}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px 4px;border-bottom:1px solid #d6dcda}
+tr.selected{background:#eceffa}.source{font-size:14px;color:#475563;margin-top:20px;max-width:92ch}
+@media(max-width:780px){.measure,section{grid-template-columns:1fr;gap:17px}dd{font-size:48px}.measure{margin-top:20px}.trace,.rail{margin-top:12px}h1{margin-top:27px}header{font-size:14px}small{font-size:10px}.intro{font-size:16px}section{padding-top:19px}button{font-size:12px;padding-inline:8px}}
+@media(max-width:405px){.cell{font-size:12px}.rail{gap:4px}.buttons{display:grid;grid-template-columns:1fr 1fr}td,th{font-size:12px}.tick{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header><small>Samuel / Lead routing</small><a href="Handbook.html">Field notes</a></header>
+<h1>The lead at <span>4,000 ms</span></h1>
+<p class="intro">A territory looked usable for three quarters of the replay. Half the leads still needed a fallback. Move one arrival across a boundary to see why.</p>
+<div class="measure">
+<dl><dt>Time with a usable territory</dt><dd id="time">76.25%</dd>
+<div id="line" class="trace" aria-hidden="true"><i id="needle"></i></div>
+<div class="tick"><span>0 ms</span><span>4,000</span><span>8,000 ms</span></div></dl>
+<dl><dt>Leads with a usable territory</dt><dd class="accent" id="total">5 of 10</dd>
+<div class="rail" id="arrivals" aria-hidden="true"></div>
+<div class="tick"><span>Blue = usable</span><span>Hatch = fallback</span></div></dl>
+</div>
+<section>
+<div><h2>Move lead L4</h2><p>Choose the instant it reached the queue.</p><div class="buttons" role="group" aria-label="Arrival of lead L4 in milliseconds">
+<button type="button" data-ms="3999" aria-pressed="false">3,999 ms</button>
+<button type="button" data-ms="4000" aria-pressed="true">4,000 ms</button>
+<button type="button" data-ms="5299" aria-pressed="false">5,299 ms</button>
+<button type="button" data-ms="5300" aria-pressed="false">5,300 ms</button>
+</div></div>
+<div aria-live="polite" aria-atomic="true"><strong id="mark" class="tag">L4 / stale</strong><p id="outcome">At 4,000 ms the old territory expires. Move L4 into the fallback queue and keep its original response deadline. Five leads have a usable territory.</p></div>
+</section>
+<details><summary>Inspect all arrivals and source intervals</summary>
+<p class="source">An interval includes its start and excludes its end. Two leads at the same instant still count twice because each has its own ID. An interval with no arrivals counts toward time coverage only.</p>
+<table><thead><tr><th>Lead</th><th>Arrival (ms)</th><th>State</th><th>Route</th></tr></thead><tbody id="log"></tbody></table>
+<table><caption class="source">Territory evidence in source order</caption><thead><tr><th>Start (ms)</th><th>End (ms)</th><th>State</th></tr></thead><tbody id="spans"></tbody></table>
+</details>
+<p class="source">Fictional eight-second replay from Lead Routing. The time measure is 6,100 usable milliseconds divided by 8,000 observed. Count each lead at its own arrival time to choose its queue. A usable territory does not grant contact permission. This page works offline and never assigns a real lead.</p>
+<noscript>JavaScript is required to change the arrival. For the baseline, the first three leads, L8 and L10 have a usable territory. The other five require a fallback.</noscript>
+</main>
+<script>
+'use strict';
+const spans=[{"end_ms":200,"start_ms":0,"state":"insufficient"},{"end_ms":4000,"start_ms":200,"state":"usable"},{"end_ms":4200,"start_ms":4000,"state":"stale"},{"end_ms":4700,"start_ms":4200,"state":"insufficient"},{"end_ms":5300,"start_ms":4700,"state":"conflict"},{"end_ms":6800,"start_ms":5300,"state":"usable"},{"end_ms":7200,"start_ms":6800,"state":"withdrawn"},{"end_ms":8000,"start_ms":7200,"state":"usable"}], leads=[["L1",200],["L2",3200],["L3",3999],["L4",4000],["L5",4200],["L6",4700],["L7",5299],["L8",5300],["L9",6800],["L10",7200]];
+const get=id=>document.getElementById(id),buttons=document.querySelectorAll('[data-ms]');
+function row(parent,cells,focus=false){
+ const tr=document.createElement('tr');
+ cells.forEach(value=>{const cell=document.createElement('td');cell.textContent=value;tr.append(cell)});
+ if(focus)tr.className='selected';
+ get(parent).append(tr);
+}
+const end=spans[spans.length-1].end_ms;
+let duration=0;
+for(const s of spans){
+ const width=s.end_ms-s.start_ms,part=document.createElement('span');
+ if(s.state==='usable')duration+=width;
+ part.style.width=100*width/end+'%';part.className=s.state==='usable'?'usable':'blocked';
+ get('line').append(part);row('spans',[s.start_ms,s.end_ms,s.state]);
+}
+get('time').textContent=100*duration/end+'%';
+const rule={
+ 3999:'L4 arrives one millisecond before expiry. Use the current territory. L3 and L4 are separate arrivals at the same instant.',
+ 4000:'The old territory expires as L4 arrives. Put L4 into the fallback queue and keep its original response deadline.',
+ 5299:'The two sources still disagree. Hold the assignment for review and preserve the original arrival time.',
+ 5300:'Agreement resumes at this instant. Use the recovered territory for L4. Earlier arrivals keep their original history.'
+};
+function render(at){
+ let usable=0,state;
+ get('log').replaceChildren();get('arrivals').replaceChildren();
+ get('needle').style.left=100*at/end+'%';
+ for(const b of buttons)b.setAttribute('aria-pressed',String(Number(b.dataset.ms)===at));
+ for(const [id,stamp] of leads){
+  const focus=id==='L4',t=focus?at:stamp;
+  const s=spans.find(w=>w.start_ms<=t&&t<w.end_ms).state;
+  const ok=s==='usable';
+  if(ok)usable++;
+  if(focus)state=s;
+  const box=document.createElement('span');box.textContent=id;
+  box.className='cell '+(ok?'usable':'blocked')+(focus?' live':'');
+  get('arrivals').append(box);row('log',[id,t,s,ok?'Territory':'Fallback'],focus);
+ }
+ get('total').textContent=usable+' of '+leads.length;
+ get('mark').textContent='L4 / '+state+' / '+(state==='usable'?'territory':'fallback');
+ get('outcome').textContent=rule[at]+' '+usable+' of '+leads.length+' leads have a usable territory.';
+}
+buttons.forEach(b=>b.addEventListener('click',()=>render(Number(b.dataset.ms))));
+render(4000);
+</script>
+</body>
+</html>
