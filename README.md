@@ -3,6 +3,11 @@
   <img src="images/overview.svg" width="1200" alt="Samuel · GTM Engineer. Autonomous agents, context graphs and revenue systems.">
 </picture></h1>
 
+<picture>
+  <source media="(max-width: 660px)" srcset="images/git-history-small.svg">
+  <img src="images/git-history.svg" width="1200" alt="Combined repository activity. 647 distinct commits across 46 repositories, 578 private and 69 public. Hatched ranges are estimates and are excluded from the total.">
+</picture>
+
 **I’ve carried a quota, built forecasts for finance and owned renewals.** Now I build the autonomous agents I wanted as a seller. They find accounts worth pursuing, generate campaign creative, route inbound demand and flag deals where the buyer’s last commitment no longer matches the forecast.
 
 [**Agent architecture**](#how-my-agents-work) &nbsp; · &nbsp; [Campaigns to cash](campaigns.md) &nbsp; · &nbsp; [Revenue workflows](#what-i-build) &nbsp; · &nbsp; [Systems design](systems.md) &nbsp; · &nbsp; [121 GTM skills](https://github.com/ai-gtm-co/revenue-skills)
@@ -60,6 +65,6 @@ At 3,999 ms the assignment is valid. At 4,000 ms it expires. The next lead needs
 
 A seller moving a task up the queue tells me something about priority. A buyer eventually closing tells me something different. I log those signals separately, replay the alternatives using only evidence available at the time, and compare the new ranking against the same review capacity. I keep the previous version available for rollback.
 
-[**Read the engineering portfolio**](work.md) · [Compare two scheduling decisions](morning.md) · [Explore ai-gtm.co](https://github.com/ai-gtm-co)
+[How the activity chart is counted](activity.md) · [**Read the engineering portfolio**](work.md) · [Compare two scheduling decisions](morning.md) · [Explore ai-gtm.co](https://github.com/ai-gtm-co)
 
 The public projects isolate parts of this work in local tools. Their examples use fictional records. The live integrations and commercial data stay private.

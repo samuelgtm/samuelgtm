@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 177" width="1200" height="177" role="img" aria-labelledby="key info"><title id="key">Git activity, December 2023 to December 2026</title><desc id="info">Combined repository activity. 647 distinct commits across 46 repositories, 578 private and 69 public. Hatched ranges are estimates and are excluded from the total.</desc>
+<defs><pattern id="band" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#edf0f4"/><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#8294aa" stroke-width="1.2"/></pattern></defs>
+<rect width="1200" height="177" fill="#fff"/>
+<text x="43.00" y="32" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#163FFF">GIT ACTIVITY</text>
+<text x="40.00" y="92" text-anchor="start" font-family="Georgia,Times New Roman,serif" font-size="65" font-weight="400" fill="#0E142A">647</text>
+<text x="165.00" y="72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="600" fill="#0E142A">commits</text>
+<text x="165.00" y="96" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#46555e">46 repos</text>
+<rect x="43.00" y="122.00" width="13.00" height="13.00" fill="#086352"/>
+<text x="63.00" y="134" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#46555e">578 private</text>
+<rect x="168.00" y="122.00" width="13.00" height="13.00" fill="#163FFF"/>
+<text x="188.00" y="134" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#46555e">69 public</text>
+<rect x="285.00" y="20.00" width="1.00" height="135.00" fill="#d7dfdf"/>
+<text x="307.00" y="26" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#46555e">MONTHLY COMMITS</text>
+<rect x="524.00" y="14.00" width="13.00" height="13.00" fill="url(#band)"/>
+<text x="544.00" y="26" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#46555e">Estimated additional activity · 50–109 / month</text>
+<rect x="330.16" y="49.00" width="1.00" height="77.00" fill="#d7dfdf"/>
+<text x="334.16" y="151" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#46555e">2024</text>
+<rect x="608.11" y="49.00" width="1.00" height="77.00" fill="#d7dfdf"/>
+<text x="612.11" y="151" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#46555e">2025</text>
+<rect x="886.05" y="49.00" width="1.00" height="77.00" fill="#d7dfdf"/>
+<text x="890.05" y="151" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#46555e">2026</text>
+<path d="M307 100.9H1164" stroke="#d7dfdf" stroke-dasharray="2 4"/>
+<path d="M307 75.8H1164" stroke="#d7dfdf" stroke-dasharray="2 4"/>
+<g><title>2023-12 · 0 recorded commits</title>
+<rect x="308.45" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="316.05" y="101.15" width="5.07" height="1.48" fill="#70839a"/>
+<rect x="314.33" y="105.67" width="8.51" height="1.48" fill="#70839a"/>
+<rect x="313.01" y="110.19" width="11.14" height="1.48" fill="#70839a"/>
+<rect x="308.45" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-01 · 0 recorded commits</title>
+<rect x="331.61" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="335.24" y="101.15" width="13.01" height="1.48" fill="#70839a"/>
+<rect x="338.91" y="105.67" width="5.67" height="1.48" fill="#70839a"/>
+<rect x="338.56" y="110.19" width="6.36" height="1.48" fill="#70839a"/>
+<rect x="331.61" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-02 · 0 recorded commits</title>
+<rect x="354.77" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="358.75" y="101.15" width="12.32" height="1.48" fill="#70839a"/>
+<rect x="361.04" y="105.67" width="7.74" height="1.48" fill="#70839a"/>
+<rect x="361.91" y="110.19" width="6.00" height="1.48" fill="#70839a"/>
+<rect x="354.77" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-03 · 0 recorded commits</title>
+<rect x="377.94" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="383.00" y="101.15" width="10.13" height="1.48" fill="#70839a"/>
+<rect x="384.72" y="105.67" width="6.69" height="1.48" fill="#70839a"/>
+<rect x="383.18" y="110.19" width="9.77" height="1.48" fill="#70839a"/>
+<rect x="377.94" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-04 · 0 recorded commits</title>
+<rect x="401.10" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="404.87" y="101.15" width="12.72" height="1.48" fill="#70839a"/>
+<rect x="406.49" y="105.67" width="9.48" height="1.48" fill="#70839a"/>
+<rect x="406.43" y="110.19" width="9.60" height="1.48" fill="#70839a"/>
+<rect x="401.10" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-05 · 0 recorded commits</title>
+<rect x="424.26" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="427.91" y="101.15" width="12.97" height="1.48" fill="#70839a"/>
+<rect x="428.84" y="105.67" width="11.10" height="1.48" fill="#70839a"/>
+<rect x="429.61" y="110.19" width="9.56" height="1.48" fill="#70839a"/>
+<rect x="424.26" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-06 · 0 recorded commits</title>
+<rect x="447.42" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="452.53" y="101.15" width="10.05" height="1.48" fill="#70839a"/>
+<rect x="453.99" y="105.67" width="7.13" height="1.48" fill="#70839a"/>
+<rect x="453.52" y="110.19" width="8.06" height="1.48" fill="#70839a"/>
+<rect x="447.42" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-07 · 0 recorded commits</title>
+<rect x="470.59" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="477.90" y="101.15" width="5.63" height="1.48" fill="#70839a"/>
+<rect x="477.62" y="105.67" width="6.20" height="1.48" fill="#70839a"/>
+<rect x="478.65" y="110.19" width="4.13" height="1.48" fill="#70839a"/>
+<rect x="470.59" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-08 · 0 recorded commits</title>
+<rect x="493.75" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="499.72" y="101.15" width="8.31" height="1.48" fill="#70839a"/>
+<rect x="500.94" y="105.67" width="5.88" height="1.48" fill="#70839a"/>
+<rect x="497.96" y="110.19" width="11.83" height="1.48" fill="#70839a"/>
+<rect x="493.75" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-09 · 0 recorded commits</title>
+<rect x="516.91" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="521.14" y="101.15" width="11.79" height="1.48" fill="#70839a"/>
+<rect x="524.57" y="105.67" width="4.94" height="1.48" fill="#70839a"/>
+<rect x="521.59" y="110.19" width="10.90" height="1.48" fill="#70839a"/>
+<rect x="516.91" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-10 · 0 recorded commits</title>
+<rect x="540.07" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="543.44" y="101.15" width="13.54" height="1.48" fill="#70839a"/>
+<rect x="546.07" y="105.67" width="8.27" height="1.48" fill="#70839a"/>
+<rect x="547.43" y="110.19" width="5.55" height="1.48" fill="#70839a"/>
+<rect x="540.07" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-11 · 0 recorded commits</title>
+<rect x="563.23" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="568.87" y="101.15" width="9.00" height="1.48" fill="#70839a"/>
+<rect x="568.12" y="105.67" width="10.50" height="1.48" fill="#70839a"/>
+<rect x="569.19" y="110.19" width="8.35" height="1.48" fill="#70839a"/>
+<rect x="563.23" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2024-12 · 0 recorded commits</title>
+<rect x="586.40" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="594.22" y="101.15" width="4.62" height="1.48" fill="#70839a"/>
+<rect x="593.10" y="105.67" width="6.85" height="1.48" fill="#70839a"/>
+<rect x="593.14" y="110.19" width="6.77" height="1.48" fill="#70839a"/>
+<rect x="586.40" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2025-01 · 0 recorded commits</title>
+<rect x="609.56" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="616.59" y="101.15" width="6.20" height="1.48" fill="#70839a"/>
+<rect x="615.62" y="105.67" width="8.15" height="1.48" fill="#70839a"/>
+<rect x="613.75" y="110.19" width="11.87" height="1.48" fill="#70839a"/>
+<rect x="609.56" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2025-02 · 0 recorded commits</title>
+<rect x="632.72" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="636.87" y="101.15" width="11.95" height="1.48" fill="#70839a"/>
+<rect x="638.05" y="105.67" width="9.60" height="1.48" fill="#70839a"/>
+<rect x="638.35" y="110.19" width="9.00" height="1.48" fill="#70839a"/>
+<rect x="632.72" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2025-03 · 0 recorded commits</title>
+<rect x="655.88" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="660.02" y="101.15" width="12.00" height="1.48" fill="#70839a"/>
+<rect x="659.53" y="105.67" width="12.97" height="1.48" fill="#70839a"/>
+<rect x="663.62" y="110.19" width="4.78" height="1.48" fill="#70839a"/>
+<rect x="655.88" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2025-04 · 0 recorded commits</title>
+<rect x="679.04" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="685.00" y="101.15" width="8.35" height="1.48" fill="#70839a"/>
+<rect x="685.16" y="105.67" width="8.02" height="1.48" fill="#70839a"/>
+<rect x="683.91" y="110.19" width="10.54" height="1.48" fill="#70839a"/>
+<rect x="679.04" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2025-05 · 55 recorded commits</title>
+<rect x="702.21" y="84.84" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="705.63" y="87.35" width="13.41" height="1.48" fill="#70839a"/>
+<rect x="710.17" y="91.86" width="4.34" height="1.48" fill="#70839a"/>
+<rect x="707.82" y="96.38" width="9.04" height="1.48" fill="#70839a"/>
+<rect x="702.21" y="112.19" width="20.26" height="13.80" fill="#086352"/>
+</g>
+<g><title>2025-06 · 14 recorded commits</title>
+<rect x="725.37" y="95.13" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="731.33" y="97.64" width="8.35" height="1.48" fill="#70839a"/>
+<rect x="728.53" y="102.16" width="13.94" height="1.48" fill="#70839a"/>
+<rect x="731.83" y="106.67" width="7.33" height="1.48" fill="#70839a"/>
+<rect x="725.37" y="122.49" width="20.26" height="3.51" fill="#086352"/>
+</g>
+<g><title>2025-07 · 92 recorded commits</title>
+<rect x="748.53" y="75.55" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="752.64" y="78.06" width="12.04" height="1.48" fill="#70839a"/>
+<rect x="754.22" y="82.58" width="8.87" height="1.48" fill="#70839a"/>
+<rect x="756.47" y="87.09" width="4.38" height="1.48" fill="#70839a"/>
+<rect x="748.53" y="102.91" width="20.26" height="23.09" fill="#086352"/>
+</g>
+<g><title>2025-08 · 109 recorded commits</title>
+<rect x="771.69" y="71.28" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="779.03" y="73.79" width="5.59" height="1.48" fill="#70839a"/>
+<rect x="778.48" y="78.31" width="6.69" height="1.48" fill="#70839a"/>
+<rect x="777.65" y="82.83" width="8.35" height="1.48" fill="#70839a"/>
+<rect x="771.69" y="98.64" width="20.26" height="27.36" fill="#086352"/>
+</g>
+<g><title>2025-09 · 13 recorded commits</title>
+<rect x="794.86" y="95.38" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="801.91" y="97.89" width="6.16" height="1.48" fill="#70839a"/>
+<rect x="799.31" y="102.41" width="11.35" height="1.48" fill="#70839a"/>
+<rect x="799.35" y="106.92" width="11.27" height="1.48" fill="#70839a"/>
+<rect x="794.86" y="122.74" width="20.26" height="3.26" fill="#086352"/>
+</g>
+<g><title>2025-10 · 14 recorded commits</title>
+<rect x="818.02" y="95.13" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="825.33" y="97.64" width="5.63" height="1.48" fill="#70839a"/>
+<rect x="824.12" y="102.16" width="8.06" height="1.48" fill="#70839a"/>
+<rect x="821.83" y="106.67" width="12.64" height="1.48" fill="#70839a"/>
+<rect x="818.02" y="122.49" width="20.26" height="3.51" fill="#086352"/>
+</g>
+<g><title>2025-11 · 0 recorded commits</title>
+<rect x="841.18" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="848.01" y="101.15" width="6.61" height="1.48" fill="#70839a"/>
+<rect x="848.37" y="105.67" width="5.88" height="1.48" fill="#70839a"/>
+<rect x="844.77" y="110.19" width="13.09" height="1.48" fill="#70839a"/>
+<rect x="841.18" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2025-12 · 0 recorded commits</title>
+<rect x="864.34" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="871.19" y="101.15" width="6.56" height="1.48" fill="#70839a"/>
+<rect x="869.37" y="105.67" width="10.21" height="1.48" fill="#70839a"/>
+<rect x="868.92" y="110.19" width="11.10" height="1.48" fill="#70839a"/>
+<rect x="864.34" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-01 · 0 recorded commits</title>
+<rect x="887.50" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="895.22" y="101.15" width="4.82" height="1.48" fill="#70839a"/>
+<rect x="895.08" y="105.67" width="5.11" height="1.48" fill="#70839a"/>
+<rect x="892.87" y="110.19" width="9.52" height="1.48" fill="#70839a"/>
+<rect x="887.50" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-02 · 0 recorded commits</title>
+<rect x="910.67" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="915.95" y="101.15" width="9.69" height="1.48" fill="#70839a"/>
+<rect x="917.33" y="105.67" width="6.93" height="1.48" fill="#70839a"/>
+<rect x="915.91" y="110.19" width="9.77" height="1.48" fill="#70839a"/>
+<rect x="910.67" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-03 · 0 recorded commits</title>
+<rect x="933.83" y="98.64" width="20.26" height="14.81" fill="url(#band)"/>
+<rect x="939.10" y="101.15" width="9.73" height="1.48" fill="#70839a"/>
+<rect x="938.12" y="105.67" width="11.67" height="1.48" fill="#70839a"/>
+<rect x="938.04" y="110.19" width="11.83" height="1.48" fill="#70839a"/>
+<rect x="933.83" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-04 · 0 recorded commits</title>
+<rect x="956.99" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-05 · 0 recorded commits</title>
+<rect x="980.15" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-06 · 0 recorded commits</title>
+<rect x="1003.31" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-07 · 0 recorded commits</title>
+<rect x="1026.48" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-08 · 0 recorded commits</title>
+<rect x="1049.64" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-09 · 0 recorded commits</title>
+<rect x="1072.80" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-10 · 0 recorded commits</title>
+<rect x="1095.96" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-11 · 0 recorded commits</title>
+<rect x="1119.13" y="123.40" width="20.26" height="2.60" fill="#c4d1d1"/>
+</g>
+<g><title>2026-12 · 350 recorded commits</title>
+<rect x="1142.29" y="55.47" width="20.26" height="70.53" fill="#086352"/>
+<rect x="1142.29" y="38.15" width="20.26" height="17.32" fill="#163FFF"/>
+</g>
+<text x="1131.84" y="47.150000000000006" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" fill="#0E142A">350</text>
+<text x="781.82" y="65.282" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#086352">109</text>
+</svg>

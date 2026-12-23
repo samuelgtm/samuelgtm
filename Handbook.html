@@ -117,11 +117,13 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 <a href="#doc-campaigns">Campaigns to cash</a>
 <a href="#doc-systems">Revenue systems</a>
 <a href="#doc-work">Projects</a>
+<a href="#doc-activity">How I counted the Git history</a>
 <a href="#doc-design--readme">Samuel illustrations</a>
 <a href="#doc-morning">The morning after a reply</a>
 <a href="#doc-practice">How I review a revenue workflow</a>
 <a href="#doc-review">A $427.50 quote in four decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
 <main><label id="section-nav" class="jump" hidden><span>ON THIS PAGE</span><select aria-label="Jump to section"></select></label><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Samuel · GTM Engineer. Autonomous agents, context graphs and revenue systems."></picture></h1>
+<picture>  <source media="(max-width: 660px)" srcset="images/git-history-small.svg">  <img src="images/git-history.svg" width="1200" alt="Combined repository activity. 647 distinct commits across 46 repositories, 578 private and 69 public. Hatched ranges are estimates and are excluded from the total."></picture>
 <p><strong>I’ve carried a quota, built forecasts for finance and owned renewals.</strong> Now I build the autonomous agents I wanted as a seller. They find accounts worth pursuing, generate campaign creative, route inbound demand and flag deals where the buyer’s last commitment no longer matches the forecast.</p>
 <p><a href="#doc-readme___how-my-agents-work"><strong>Agent architecture</strong></a>   ·   <a href="#doc-campaigns">Campaigns to cash</a>   ·   <a href="#doc-readme___what-i-build">Revenue workflows</a>   ·   <a href="#doc-systems">Systems design</a>   ·   <a href="https://github.com/ai-gtm-co/revenue-skills">121 GTM skills</a></p>
 <h2 id="doc-readme___how-my-agents-work">How my agents work</h2>
@@ -142,7 +144,7 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 <p><a href="https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py">Inspect the routing algorithm</a> · <a href="https://github.com/samuelgtm/deal-triage">Assign a held deal</a> · <a href="https://github.com/samuelgtm/sales-claim-checker">Check the claim behind a draft</a></p>
 <h2 id="doc-readme___how-i-evaluate-the-system">How I evaluate the system</h2>
 <p>A seller moving a task up the queue tells me something about priority. A buyer eventually closing tells me something different. I log those signals separately, replay the alternatives using only evidence available at the time, and compare the new ranking against the same review capacity. I keep the previous version available for rollback.</p>
-<p><a href="#doc-work"><strong>Read the engineering portfolio</strong></a> · <a href="#doc-morning">Compare two scheduling decisions</a> · <a href="https://github.com/ai-gtm-co">Explore ai-gtm.co</a></p>
+<p><a href="#doc-activity">How the activity chart is counted</a> · <a href="#doc-work"><strong>Read the engineering portfolio</strong></a> · <a href="#doc-morning">Compare two scheduling decisions</a> · <a href="https://github.com/ai-gtm-co">Explore ai-gtm.co</a></p>
 <p>The public projects isolate parts of this work in local tools. Their examples use fictional records. The live integrations and commercial data stay private.</p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
 <article id="doc-agent-runtime" tabindex="-1" aria-label="Agent harness"><h1 id="doc-agent-runtime___what-an-autonomous-gtm-agent-can-change">What an autonomous GTM agent can change</h1>
 <p><a href="#doc-readme">Profile</a> · <a href="#doc-systems">Revenue systems</a> · <a href="https://github.com/MotiveGraph">Motive Graph</a></p>
@@ -251,6 +253,12 @@ python -I -B -S workflows/campaign_cash.py --demo --brief --basis restated</code
 <p>In the example, four drafts require different responses. One needs comparison, one a fresh reference, one a rewrite and one a hold. Move forward one tick and the reviewer’s source access expires.</p>
 <h2 id="doc-work___keep-exploring">Keep exploring</h2>
 <p>The <a href="Morning.html">meeting exercise</a> shows how a buyer’s reply changes the seller’s plan. The <a href="#doc-review">commercial review</a> follows a proposed quote through a separate approval. Both are local illustrations of the decisions behind the tools.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-activity" tabindex="-1" aria-label="How I counted the Git history"><h1 id="doc-activity___how-i-counted-the-git-history">How I counted the Git history</h1>
+<p><a href="#doc-readme">Back to my profile</a></p>
+<p>I counted 647 distinct commits across 46 public and private repositories at the December 23, 2026 snapshot. The count covers the repositories’ histories, including contributions from collaborators. Each Git commit appears once even if it is reachable from more than one branch. I grouped commits by the author date in UTC.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Recorded activity</th><th>Private</th><th>Public</th><th>Total</th></tr></thead><tbody><tr><td>May through October 2025</td><td>297</td><td>0</td><td>297</td></tr><tr><td>December 2026 through the snapshot</td><td>281</td><td>69</td><td>350</td></tr><tr><td>Total</td><td>578</td><td>69</td><td>647</td></tr></tbody></table></div>
+<p>For work outside these histories, my estimate is 50–109 additional commits per month from December 2023 through early 2026. The hatched area shows the range through March 2026. The estimate is excluded from the count. An empty month means the selected histories contain no commits for that month.</p>
+<p>The chart uses repository history. GitHub’s profile calendar also includes reviews, issues and other events. I keep those counts separate because the same activity can appear in both sources. I publish only aggregates.</p><p class="raw"><a href="activity.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
 <article id="doc-design--readme" tabindex="-1" aria-label="Samuel illustrations"><h1 id="doc-design--readme___samuel-illustrations">Samuel illustrations</h1>
 <p><a href="#doc-readme">Back to Samuel</a> · <a href="design/fonts.css">Typography</a> · <a href="design/theme.css">Page styles</a></p>
 <p>The booking diagram follows one event into three separately verified actions. The routing chart compares elapsed time with the leads that arrived during it.</p>
