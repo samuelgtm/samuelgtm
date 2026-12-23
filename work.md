@@ -1,41 +1,72 @@
 # A field guide to my GTM engineering work
 
-[Profile](README.md) · [Systems design](systems.md) · [Agent execution](agent-runtime.md) · [Scheduling](morning.md)
+[Profile](README.md) · [ai-gtm.co](https://ai-gtm.co/) [(GitHub)](https://github.com/ai-gtm-co) · [Motive Graph](https://motivegraph.com/) [(GitHub)](https://github.com/MotiveGraph)
 
-These are the failure modes I look for when a revenue workflow changes hands. Each project gives you an implementation, an input contract and an example of the decision that should reach a human. The specific records and amounts are fictional.
+**I build the systems that keep a revenue team moving while sellers are talking to buyers.** The work starts with finding the right accounts and runs through the promises a team has to keep at renewal.
 
-## CRM Diff
+At [**ai-gtm.co**](https://github.com/ai-gtm-co), I publish the skills, workflows and data models a team can put to work today. [**Motive Graph**](https://motivegraph.com/#architecture) is the revenue brain I’m building to coordinate autonomous agents across that work. My own repositories deal with the harder handoffs, where identity, ownership and permission determine who can act.
 
-**Migration sign-off.** A CRM import can preserve total pipeline while transferring a deal to the wrong office. I compare source, staged and independently approved relationships, then keep the disputed amount separate from the eligible book.
+<picture>
+  <source media="(max-width: 660px)" srcset="images/revenue-cycle-small.svg">
+  <img src="images/revenue-cycle.svg" width="1120" alt="The revenue cycle. First touch, consent, booking and buyer reply lead to pricing, signature and renewal. Outcomes feed the next cycle. Agents use Motive Graph to retrieve evidence, plan and verify actions.">
+</picture>
 
-[Check the input map](https://github.com/samuelgtm/crm-diff/blob/main/docs/private-import.md) · [Inspect identity resolution](https://github.com/samuelgtm/crm-diff/blob/main/crm_reconcile/identity.py)
+## How the revenue system fits together
 
-In the example, D7 moves to the wrong office. D8 stays valid. A totals check passes on $30,000 while the steward holds $18,000. Changing a domain match alone must never authorize the correction.
+**Create demand.** I use [account signals](systems.md#from-an-account-signal-to-a-conversation) to decide where to focus outbound. On the inbound side I connect the audience, offer, creative and landing page to the meeting and opportunity. The [revenue warehouse](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse) keeps the path from campaign spend to applied cash auditable.
 
-## Deal Triage
+**Build account memory.** The [context graph](agent-runtime.md#the-graph-carries-evidence-across-time) connects people, buying roles, sites, agreements and conversations. Each fact has a source, an effective time and a record of when we learned it. A seller can see which commitments came directly from a buyer and which assumptions still need a conversation.
 
-**Ownership under limited capacity.** I separate who investigates a disputed record from who owns the underlying revenue. A reviewer can accept an overdue exception while the original deadline and the disputed amount stay intact.
+**Plan the seller’s day.** Agents handle research, CRM upkeep and account planning. When a buyer replies or a deadline moves, the planner [ranks the next best actions](seller-day.md) and fits them around existing commitments. The seller gets the reason to call, the evidence behind it and the decision they can help the buyer make.
 
-[Map a review queue](https://github.com/samuelgtm/deal-triage/blob/main/docs/bring-your-data.md) · [Inspect the allocator](https://github.com/samuelgtm/deal-triage/blob/main/assignment_review/queue.py)
+**Act and learn.** The [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) rechecks authority and record versions at execution, then verifies the result. I keep the original recommendation, the seller’s correction and the eventual outcome separate so I can replay the decision without hindsight.
 
-Remove the only available review slot. A useful report shows which cases are still exposed and which deadline needs escalation. A shorter assignment list alone says little about the work left.
+## ai-gtm.co
 
-## Lead Routing
+Start here if you have a revenue question and an export. Each tool produces something an operator can review.
 
-**Territory reliability.** A feed can be healthy between arrivals and stale when a lead actually arrives. I track the evidence window and the distribution of real arrival times separately.
+- [**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) gives agents 121 skills across eight team packs. [Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder) or [choose a playbook](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/README.md).
+- [**Reply Desk**](https://github.com/ai-gtm-co/reply-desk) separates commercial requests, corrections and contact restrictions in the same conversation.
+- [**Weekly Close**](https://github.com/ai-gtm-co/weekly-close) explains pipeline movement across two CRM snapshots and isolates changes to reporting rules.
+- [**Forecast Backtest**](https://github.com/ai-gtm-co/forecast-backtest) compares two ways of prioritizing deals with the same evidence and the same number of review slots.
 
-[Map a territory replay](https://github.com/samuelgtm/lead-routing/blob/main/docs/bring-your-data.md) · [Inspect the time windows](https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py)
+## Motive Graph
 
-In the [offline routing view](Routing.html), move one arrival across the expiry boundary. Only the affected decision should change. Preserve the lead’s original response deadline in the fallback queue.
+Start here if you’re building an agent that can make decisions. The [architecture](https://github.com/MotiveGraph/.github/blob/main/profile/architecture.md) describes the full system under development. These four components run independently.
 
-## Sales Claim Checker
+- [**Approval Graph**](https://github.com/MotiveGraph/approval-graph) traces a changed fact to the decisions that relied on it and orders the reviews.
+- [**Deal Desk**](https://github.com/MotiveGraph/deal-desk) checks whether a new offer fits the team’s capacity and existing commitments.
+- [**Wait or Act**](https://github.com/MotiveGraph/wait-or-act) calculates how long a seller can wait for a buyer’s answer before losing an alternative.
+- [**Delivery Recovery**](https://github.com/MotiveGraph/delivery-recovery) checks whether a timed-out write took effect before an agent tries again.
 
-**Creative and enablement.** I want every generated comparison, campaign line or proposal claim tied to a source edition. An edited price page and an expired right to use it call for different actions.
+## Follow a correction across three repositories
 
-[Map an editorial review](https://github.com/samuelgtm/sales-claim-checker/blob/main/docs/bring-your-data.md) · [Inspect the decision rules](https://github.com/samuelgtm/sales-claim-checker/blob/main/sales_content_review/route.py)
+A migration can preserve total pipeline while putting a deal under the wrong office. Follow the same case from detection to commercial review.
 
-In the example, four drafts require different responses. One needs comparison, one a fresh reference, one a rewrite and one a hold. Move forward one tick and the reviewer’s source access expires.
+1. [**CRM Diff**](https://github.com/samuelgtm/crm-diff/blob/main/docs/private-import.md#transfer-a-disputed-deal) compares source and staged relationships against an independent roster. Export the original and receiving reviewers’ queues for the same snapshot.
+2. [**Deal Triage**](https://github.com/samuelgtm/deal-triage#hand-a-case-to-a-different-reviewer) checks the reassignment, original deadline and available review slots. The reviewer can investigate. The transfer leaves revenue ownership unchanged.
+3. [**Approval Graph**](https://github.com/MotiveGraph/approval-graph#check-a-transferred-case) takes the receiving queue, transfer record, decision readback and approval register. If the corrected site changes territory, review territory first. Commission waits for that decision. Independent credit evidence can still stand.
+
+## Implementation notes
+
+### CRM Diff
+
+[Inspect identity resolution](https://github.com/samuelgtm/crm-diff/blob/main/crm_reconcile/identity.py) to see why a shared domain alone cannot settle a disputed office. [Map your exports](https://github.com/samuelgtm/crm-diff/blob/main/docs/private-import.md).
+
+### Deal Triage
+
+[Inspect the allocator](https://github.com/samuelgtm/deal-triage/blob/main/assignment_review/queue.py) to see what happens when there are more urgent cases than reviewers. [Bring a review queue](https://github.com/samuelgtm/deal-triage/blob/main/docs/bring-your-data.md).
+
+### Lead Routing
+
+[Lead Routing](https://github.com/samuelgtm/lead-routing) tests whether territory evidence was usable when each lead arrived. [Map a territory replay](https://github.com/samuelgtm/lead-routing/blob/main/docs/bring-your-data.md), [move an arrival across the cutoff](Routing.html) or [inspect the time windows](https://github.com/samuelgtm/lead-routing/blob/main/enrichment_freshness/enrichment.py).
+
+### Sales Claim Checker
+
+[Sales Claim Checker](https://github.com/samuelgtm/sales-claim-checker) ties generated creative and proposal claims to the source edition and permission to use it. [Map an editorial review](https://github.com/samuelgtm/sales-claim-checker/blob/main/docs/bring-your-data.md) or [inspect the rules](https://github.com/samuelgtm/sales-claim-checker/blob/main/sales_content_review/route.py).
 
 ## Keep exploring
 
-The [meeting exercise](Morning.html) shows how a buyer’s reply changes the seller’s plan. The [commercial review](review.md) follows a proposed quote through a separate approval. Both are local illustrations of the decisions behind the tools.
+[Systems design](systems.md) · [Campaigns to cash](campaigns.md) · [Agent execution](agent-runtime.md) · [Calendar replay](Morning.html) · [Commercial review](review.md)
+
+The examples use fictional records. Open the interactive HTML files from a local copy. Keep business exports outside the checkout.
