@@ -5,54 +5,44 @@
   <img src="images/overview.svg" width="1280" alt="Samuel · GTM Engineer. I build autonomous revenue systems from first touch to renewal. Motive Graph connects source adapters, an evidence log, the context graph, a decision matrix, the agent runtime and a receipt journal.">
 </picture></h1>
 
-**I build autonomous revenue systems to give sellers their day back.** I’ve carried a quota, owned renewals and walked finance through a forecast. I put agents to work researching buying groups, updating account plans and keeping the CRM current. That leaves sellers more time for discovery, negotiation and closing.
+**I came to engineering through sales.** I carried a quota, owned renewals and expansion, and built forecasts for finance.
 
-[**Motive Graph**](https://motivegraph.com/#architecture) is the revenue brain I’m building. It connects market signals, campaign touches, buyer conversations, product usage, contracts and delivery capacity to each account and buying group. When a buyer replies, usage drops or a close date slips, agents proactively rank the next best actions and replan the day. The seller opens a calendar that tells them who to call, why now and what to ask.
+I’m building an **agent-first revenue system** with [Motive Graph](https://motivegraph.com/) at its heart. My goal is for a seller to spend the day with buyers and finish with an up-to-date CRM, a defensible forecast and tomorrow’s best conversations already lined up.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/git-history-small.svg">
   <img src="images/git-history.svg" width="1200" alt="Public and private contributions across two GitHub profiles through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.">
 </picture>
 
-## How my agents work together
+## What sales taught me to build
 
-I connect [campaigns and creative](systems.md#from-spend-to-a-qualified-meeting), [lead routing](systems.md#from-a-lead-to-a-responsible-owner) and contract history to the same account. An agent preparing a renewal can trace which offer caught the buyer’s attention, what the seller promised and which terms made it into the signed agreement.
+*Who else needs to say yes?* That question shaped my data model. A champion, a budget owner and a signer can all be different people. Good sales judgment is knowing whose perspective is missing, when to ask for an introduction and when to give a buyer space.
+
+I’ve built [signal-driven outbound campaigns](systems.md#from-an-account-signal-to-a-conversation), [inbound routing](systems.md#from-a-lead-to-a-responsible-owner) and a revenue warehouse that ties [ad spend and creative](campaigns.md) to pipeline. My deal planner uses language models to extract buyer commitments, Python to verify them against transcripts and TypeScript to schedule the work around meetings.
+
+At [**ai-gtm.co**](https://github.com/ai-gtm-co), I publish the tools I wish I’d had in sales. [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) gives teams 121 skills they can install in their own agents.
+
+## Motive Graph is the revenue brain
+
+I’m designing [Motive Graph](https://motivegraph.com/#architecture) to connect market signals, buyer intent and what the business can deliver. Every agent works from the same account history, with access limited to what its job requires.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/agent-path-small.svg">
   <img src="images/agent-path.svg" width="1200" alt="Acquisition, lead intelligence, outbound and buyer intent feed Motive Graph. Agents research, resolve identity, qualify, plan, draft and verify. The deal desk, proposals, closed sales and renewals share the same account context.">
 </picture>
 
-The [bitemporal context graph](agent-runtime.md#the-graph-carries-evidence-across-time) records when each fact took effect and when we learned it. The [decision graph](https://github.com/MotiveGraph/approval-graph) tracks which facts and permissions each decision relied on.
+**Shared memory.** A [bitemporal context graph](agent-runtime.md#the-graph-carries-evidence-across-time) records when each fact applied and when we learned it. What a buyer said stays linked to the source. What we think motivated them is a hypothesis that new evidence can overturn.
 
-Each [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) limits what the agent can read and change by role, account and purpose. It checks permissions and record versions again before a write, then [verifies the result](https://github.com/MotiveGraph/delivery-recovery).
+**Proactive planning.** When a buyer replies, usage drops or capacity changes, the [decision graph](https://github.com/MotiveGraph/approval-graph) identifies which plans need another look. The planner [ranks the next best actions](seller-day.md) and rebuilds the seller’s calendar around buyer availability, commercial impact and promises already made.
 
-## A second location and an $18,000 decision
+**Autonomous execution.** Agents generate creative, coordinate inbound and outbound campaigns, and keep the pipeline current. Each [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) enforces tool permissions, checks the latest record version before a write and [verifies the result](https://github.com/MotiveGraph/delivery-recovery).
 
-In this example, a customer announces a second location six weeks before renewal. The research agent checks the signed order form. It covers only the original site. The agent puts one question at the top of the account owner’s call brief.
+**Learning from outcomes.** I use seller corrections and buyer outcomes to challenge the ranking. I [replay proposed changes](https://github.com/ai-gtm-co/forecast-backtest) with the same number of review slots and only the evidence available at the time.
 
-> Should we put both locations on one renewal, or does the new site have its own budget and buyer?
+## What deserves a seller’s attention
 
-The buyer confirms both sites share a budget and asks for one agreement. The seller adds a $48,000 expansion to the $120,000 renewal. Deal desk approves a 15% discount on the new site only.
+**Work an agent can finish safely should never land on a seller’s to-do list.** That means research, account planning and CRM upkeep happen in the background. Sellers get those hours back for discovery, building consensus and negotiating terms.
 
-### At 8:57, the buyer replies
+I’d measure the system by time back with buyers, qualified pipeline per selling hour and promises kept.
 
-> Our CFO has 15 minutes at 9:10. Can we get the 15% discount on the whole renewal?
-
-The planner suggests taking the CFO call and moving a flexible follow-up to 11:00. The seller keeps the promised 9:00 callback and the 9:30 discovery meeting.
-
-**Extending the discount would cost $18,000 a year.** The approved offer adds $40,800 in annual recurring revenue. Discounting both sites leaves $22,800 in net expansion. The agent flags the change for a fresh pricing review.
-
-The quote and forecast stay unchanged. The seller can use the call to find out what’s driving the request.
-
-> Is the constraint this year’s budget or the price per site? Would phased billing let us keep the renewal terms intact?
-
-[**Replay the morning**](seller-day.md) · [Inspect the Python planner](seller_day.py)
-
-## What I build in public
-
-I [backtest rankings](https://github.com/ai-gtm-co/forecast-backtest) with the same seller capacity and only the evidence available at each decision. In a live trial, I’d measure time back with buyers, commitments kept, qualified pipeline per selling hour and margin retained at renewal.
-
-[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) gives operators 121 skills for agents. [Weekly Close](https://github.com/ai-gtm-co/weekly-close) reconciles pipeline movement from CRM exports. The [Motive Graph components](https://github.com/MotiveGraph) run independently as I build the full system.
-
-[Engineering portfolio](work.md) · [Systems design](systems.md) · [Campaigns to cash](campaigns.md)
+[Engineering portfolio](work.md) · [Systems design](systems.md) · [Motive Graph components](https://github.com/MotiveGraph) · [Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder)
