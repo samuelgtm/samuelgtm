@@ -1,44 +1,52 @@
-[**ai-gtm.co** ↗](https://ai-gtm.co/) &nbsp; · &nbsp; [**Motive Graph** ↗](https://motivegraph.com/)
+[**ai-gtm.co**](https://ai-gtm.co/) [(GitHub)](https://github.com/ai-gtm-co) · [**Motive Graph**](https://motivegraph.com/) [(GitHub)](https://github.com/MotiveGraph)
 
 <h1><picture>
   <source media="(max-width: 660px)" srcset="images/overview-small.svg">
   <img src="images/overview.svg" width="1280" alt="Samuel · GTM Engineer. I build autonomous revenue systems from first touch to renewal. Motive Graph connects source adapters, an evidence log, the context graph, a decision matrix, the agent runtime and a receipt journal.">
 </picture></h1>
 
-**I came to engineering through sales.** I’ve carried a quota, owned renewals and walked finance through a forecast. A rep can read a buyer’s reply in seconds. My job is to make sure the next scheduled email, the open quote and Friday’s forecast all reflect what the buyer said.
+**I build autonomous revenue systems to give sellers their day back.** I’ve carried a quota, owned renewals and walked finance through a forecast. I put agents to work researching buying groups, updating account plans and keeping the CRM current. That leaves sellers more time for discovery, negotiation and closing.
 
-I’ve built acquisition funnels, [lead routing](systems.md#from-a-lead-to-a-responsible-owner) and a [revenue warehouse](https://github.com/ai-gtm-co/revenue-skills/blob/main/warehouse/revenue.sql) that ties ad spend to meetings and pipeline. Now I’m building [**Motive Graph**](https://github.com/MotiveGraph) so agents can work from the same account history, each with its own permissions.
+[**Motive Graph**](https://motivegraph.com/#architecture) is the revenue brain I’m building. It connects market signals, campaign touches, buyer conversations, product usage, contracts and delivery capacity to each account and buying group. When a buyer replies, usage drops or a close date slips, agents proactively rank the next best actions and replan the day. The seller opens a calendar that tells them who to call, why now and what to ask.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/git-history-small.svg">
   <img src="images/git-history.svg" width="1200" alt="Public and private contributions across two GitHub profiles through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.">
 </picture>
 
-## How my agents work
+## How the system decides what to do next
 
-Say a business announces a new location. An outbound agent researches the buying team. A campaign agent uses the same evidence to draft creative. When a buyer clicks an ad and comes back directly to book, the booking pauses prospecting. The original campaign keeps its credit and the right rep gets the meeting.
+A customer announces a new location. That signal can trigger outbound research and a campaign brief for new creative. When a buyer books through a paid campaign, the agents match the site to the existing account, pause cold outreach and route the expansion to the account owner.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/agent-path-small.svg">
   <img src="images/agent-path.svg" width="1200" alt="Acquisition, lead intelligence, outbound and buyer intent feed Motive Graph. Agents research, resolve identity, qualify, plan, draft and verify. The deal desk, proposals, closed sales and renewals share the same account context.">
 </picture>
 
-The deal desk approves a quote for one site. Then the buyer replies.
+A model extracts claims and cites the original evidence. The [bitemporal context graph](agent-runtime.md#the-graph-carries-evidence-across-time) records when each fact took effect and when we learned it. The [decision graph](https://github.com/MotiveGraph/approval-graph) traces which quotes, approvals and forecasts need another look.
 
-> We’re ready to sign for the first location. Can you add a second and still meet our opening date?
+Each [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) draws from Motive Graph through a view scoped to its role, account and purpose. Guardrails check permissions and record versions at execution, then [verify the result](https://github.com/MotiveGraph/delivery-recovery). An agent can prepare new terms. Only an authorized reviewer can approve them.
 
-**The buyer is ready to sign for one site. The second is still a question.**
+## A seller’s morning, replanned at 8:57
 
-- A model extracts each claim. Python checks the cited words against the reply. The [context graph](agent-runtime.md) records the site, when the fact took effect and when we learned it.
-- The [decision graph](https://github.com/MotiveGraph/approval-graph) traces which approvals depend on scope. The first quote stands. A planner checks capacity against the opening date before the agent drafts a two-site option for review.
-- The [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) checks the recipient, quote revision and permission again before sending. If a write times out, it [checks for a receipt](https://github.com/MotiveGraph/delivery-recovery) before it retries.
+In this example, the buyer replies just before the seller’s first call.
 
-The second site stays out of the commit forecast. Finance can replay Friday’s numbers using only what was known at close. At renewal, the rep can trace each delivery promise to the offer the buyer signed.
+> Our CFO has 15 minutes at 9:10. Can we get the 15% discount on the whole renewal?
+
+The planner keeps the 9:00 callback and 9:30 discovery meeting fixed. It prioritizes the CFO conversation because that window closes at 9:25. A flexible follow-up moves to 11:00.
+
+**The seller’s brief flags an $18,000 difference.** On a $120,000 renewal with a $48,000 expansion, discounting the expansion alone adds $40,800 in annual recurring revenue. Discounting the whole contract leaves $22,800 in net expansion.
+
+The quote and forecast stay unchanged. The seller can use the call to find out what’s driving the request.
+
+> Is the constraint this year’s budget or the price per site? Would phased billing let us keep the renewal terms intact?
+
+[**Replay the morning**](seller-day.md) · [Inspect the Python planner](seller_day.py)
 
 ## What I build in public
 
-[**Explore the architecture**](https://motivegraph.com/#architecture) and trace a buyer’s reply through six layers. The public components run independently. Start with the [Python approval graph](https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py) or the [deal desk planner](https://github.com/MotiveGraph/deal-desk/blob/main/src/retention.mjs).
+I [backtest rankings](https://github.com/ai-gtm-co/forecast-backtest) with the same seller capacity and only the evidence available at each decision. In a live trial, I’d measure time back with buyers, commitments kept, qualified pipeline per selling hour and margin retained at renewal.
 
-[**Put an agent to work**](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md) on a local CRM export. The [ai-gtm.co toolkit](https://github.com/ai-gtm-co) includes [121 Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) and [Weekly Close](https://github.com/ai-gtm-co/weekly-close), which separates real pipeline movement from changes in reporting rules.
+[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) gives operators 121 skills for agents. [Weekly Close](https://github.com/ai-gtm-co/weekly-close) reconciles pipeline movement from CRM exports. The [Motive Graph components](https://github.com/MotiveGraph) run independently as I build the full system.
 
-[Engineering portfolio](work.md) · [Campaigns to cash](campaigns.md) · [GitHub activity by month](activity.md)
+[Engineering portfolio](work.md) · [Systems design](systems.md) · [Campaigns to cash](campaigns.md) · [GitHub activity](activity.md)

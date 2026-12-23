@@ -6,6 +6,12 @@ I split agent work into evidence extraction, deal state, planning and execution.
 
 This is a design walkthrough. The linked public components can be inspected independently. They do not share a live event bus.
 
+## From a buyer reply to a ranked day
+
+A reply can change both the deal and the seller’s best use of time. I use the account graph to find the affected offer and the calendar to identify the last time a seller can still influence the decision. The planner ranks specific conversations inside those constraints. The execution harness separately checks which changes an agent can make.
+
+[Replay an 8:57 pricing request](seller-day.md) · [Read the scheduling and pricing code](seller_day.py)
+
 ## A booking overtakes an outbound task
 
 Consider a buyer who returns directly to book after an earlier campaign touch. The booking arrives late. A meeting brief is due and an outbound step is already queued.
