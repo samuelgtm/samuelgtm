@@ -41,7 +41,7 @@ I compare predicted probabilities with observed win rates by band and report how
 
 ## From a renewal date to a plan
 
-I’ve owned renewals and expansion. A slipped conversation shouldn’t move the contractual notice window. I anchor the commercial deadlines to the agreement and schedule the conversation separately. Recompute a notice deadline when the applicable contract changes. Recompute a seller’s next call when their schedule changes.
+I model contractual deadlines and scheduled conversations as separate events. A contract revision can change the notice deadline. Moving a meeting updates the seller’s calendar and leaves the contractual deadline intact.
 
 I keep issue resolution and commercial upside separate. A verified fix can remove a renewal risk without establishing a reason to expand.
 

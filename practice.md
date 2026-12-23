@@ -4,7 +4,7 @@
 
 **The cases below use fictional accounts, amounts and deadlines.**
 
-I’ve carried a sales quota and owned renewals. I build revenue systems that explain why a decision changed, down to the source record, the rule and the last person authorized to review it.
+I trace each decision to a source record, a rule version and the reviewer authorized to act. When an input changes, I replay the workflow to see which decisions need to be recomputed.
 
 [Fix an import](#fix-an-import) · [Check a sales claim](#check-a-sales-claim) · [Challenge a decision](#challenge-a-decision)
 

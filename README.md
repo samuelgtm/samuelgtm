@@ -5,22 +5,22 @@
   <img src="images/overview.svg" width="1280" alt="Samuel · GTM Engineer. I build autonomous revenue systems from first touch to renewal. Motive Graph connects source adapters, an evidence log, the context graph, a decision matrix, the agent runtime and a receipt journal.">
 </picture></h1>
 
-**I came to engineering through sales.** I carried a quota, owned renewals and expansion, and built forecasts for finance.
+**I build data pipelines, planners and execution harnesses for autonomous GTM agents.** My work connects campaign events, product usage and buyer conversations to the accounts, people and decisions they affect.
 
-I’m building an **agent-first revenue system** with [Motive Graph](https://motivegraph.com/) at its heart. My goal is for a seller to spend the day with buyers and finish with an up-to-date CRM, a defensible forecast and tomorrow’s best conversations already lined up.
+I’m building [**Motive Graph**](https://motivegraph.com/) so agents can share account context, rank next best actions and keep the CRM in sync as new evidence arrives. The goal is to automate research and account planning so sellers can spend their time with buyers.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/git-history-small.svg">
   <img src="images/git-history.svg" width="1200" alt="Public and private contributions across two GitHub profiles through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.">
 </picture>
 
-## What sales taught me to build
+## From events to account state
 
-*Who else needs to say yes?* That question shaped my data model. A champion, a budget owner and a signer can all be different people. Good sales judgment is knowing whose perspective is missing, when to ask for an introduction and when to give a buyer space.
+I model people, roles and operating sites separately. The same person can request a proposal for one site and approve purchases for another. A permissions check needs the relationship that applies to the specific action.
 
-I’ve built [signal-driven outbound campaigns](systems.md#from-an-account-signal-to-a-conversation), [inbound routing](systems.md#from-a-lead-to-a-responsible-owner) and a revenue warehouse that ties [ad spend and creative](campaigns.md) to pipeline. My deal planner uses language models to extract buyer commitments, Python to verify them against transcripts and TypeScript to schedule the work around meetings.
+I’ve built [signal-driven outbound campaigns](systems.md#from-an-account-signal-to-a-conversation), [inbound routing](systems.md#from-a-lead-to-a-responsible-owner) and a [revenue warehouse](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse) that connects [campaign events](campaigns.md) to opportunities and payments. My deal planner uses language models to extract commitments, Python to verify citations against transcripts and TypeScript to schedule work around meetings.
 
-At [**ai-gtm.co**](https://github.com/ai-gtm-co), I publish the tools I wish I’d had in sales. [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) gives teams 121 skills they can install in their own agents.
+At [**ai-gtm.co**](https://github.com/ai-gtm-co), I publish [121 agent skills](https://github.com/ai-gtm-co/revenue-skills), [data contracts](https://github.com/ai-gtm-co/revenue-skills/tree/main/schemas) and [integration patterns](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/patterns.md).
 
 ## Motive Graph is the revenue brain
 
@@ -39,10 +39,8 @@ I’m designing [Motive Graph](https://motivegraph.com/#architecture) to connect
 
 **Learning from outcomes.** I use seller corrections and buyer outcomes to challenge the ranking. I [replay proposed changes](https://github.com/ai-gtm-co/forecast-backtest) with the same number of review slots and only the evidence available at the time.
 
-## What deserves a seller’s attention
+## How I test an agent workflow
 
-**Work an agent can finish safely should never land on a seller’s to-do list.** That means research, account planning and CRM upkeep happen in the background. Sellers get those hours back for discovery, building consensus and negotiating terms.
-
-I’d measure the system by time back with buyers, qualified pipeline per selling hour and promises kept.
+I [replay decisions](agent-runtime.md#what-i-watch-after-launch) against the evidence available at execution time. I check whether a late event invalidates a queued action, whether a permission change blocks a write and whether a retry could duplicate an update that already reached the CRM.
 
 [Engineering portfolio](work.md) · [Systems design](systems.md) · [Motive Graph components](https://github.com/MotiveGraph) · [Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder)
