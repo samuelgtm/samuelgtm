@@ -37,6 +37,12 @@ I’m building [**Motive Graph**](https://github.com/MotiveGraph) around two con
 | Retention and expansion | Work backward from notice dates. Keep unresolved service issues, renewal deadlines and expansion signals separate. | [Renewal calendar](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-calendar) |
 | Revenue data | Reconcile CRM migrations and model campaign, deal and payment records at their own grain. | [CRM Diff](https://github.com/samuelgtm/crm-diff) · [Warehouse SQL](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse) |
 
+## Two questions I bring to a revenue review
+
+**Do we fund another webinar?** On the same $1,385 of customer payments, first and last touch disagree about $695. [Follow the payments and see what arrived late](campaigns.md).
+
+**Did pipeline grow?** I price both exports under the same rule before explaining the difference to finance. A deal that disappears gets an owner and a deadline. [Run the weekly close on your own exports](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/friday.md).
+
 ## One routing metric I distrust
 
 A territory can be available most of the day and still miss the leads that matter. I measure coverage twice, once by elapsed time and once at the instant each lead arrives.

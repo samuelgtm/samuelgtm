@@ -1,4 +1,4 @@
-# From a campaign brief to applied cash
+# Which campaigns brought in revenue?
 
 [Profile](README.md) · [Agent architecture](agent-runtime.md) · [Revenue systems](systems.md)
 
@@ -28,26 +28,28 @@ I keep a second set of records for the buyer path. A person can return directly 
 
 ## Would you move the budget?
 
-In the fictional ledger below, webinar goes from **$0 to $695** of credited payments. The only change is the attribution rule. The buyers, invoices and cash are identical.
+Finance recorded **$1,385** in payments in this example. The first-touch report gives the webinar **$0**. The last-touch report gives it **$695**. Would you take that money out of the search budget?
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/campaign-credit-small.svg">
   <img src="images/campaign-credit.svg" width="1100" alt="Fictional campaign comparison. First to last touch shifts $695 to webinar. Search falls from $745 to $100, partner drops from $150 to $100, and $490 stays unattributed. Email has zero under either rule.">
 </picture>
 
-Search gives up $645 and partner gives up $50. Webinar receives the same $695. Adding the absolute changes would count that transfer twice. The remaining $490 still has no qualifying campaign in the evidence available when the opportunity opened.
+I’d keep the budget where it is. Search lost $645 of credit and the partner lost $50. Those are the same $695 now sitting under webinar. Nobody paid us an extra dollar.
 
-**My call is to keep the allocation in place.** I’d check the missing evidence, wait for comparable cohorts to mature and compare contribution against a holdout before changing spend. Campaign credit answers a reporting question. Incremental return needs a counterfactual.
+**The $490 with no campaign is worth investigating.** The partner spoke to the account on September 20. The opportunity opened on September 27. The touch didn’t reach the reporting system until October 2. If I rerun the report with that update, the partner gets credit for the payment. I’d keep both reports so the team can see why the numbers changed.
 
-## Reproduce the comparison
+Before funding another webinar, I’d compare the margin from eligible accounts we invited with a similar group we held out. I’d use the same follow-up window and subtract campaign costs.
 
-Run these commands from a complete copy of [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) with Python 3.12.
+## Run the comparison
+
+From [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills), run these two commands separately with Python 3.12. Each flags an account that still needs finance review.
 
 ~~~sh
-python -I -B -S workflows/campaign_cash.py --demo --model first
-python -I -B -S workflows/campaign_cash.py --demo --model last
+python -I -B -S workflows/campaign_cash.py --demo --brief
+python -I -B -S workflows/campaign_cash.py --demo --brief --basis restated
 ~~~
 
-Compare `campaigns[].applied_minor` and `totals.applied_minor`. The total stays at 138,500 cents. The field `first_to_last_shift.applied_minor` reports 69,500 cents.
+Both reports should show **$1,385 paid**. In the second report, the partner gets the **$490**. The webinar’s last-touch credit also drops from $695 to $100 as later records come in. The invoice still has **$15 outstanding**.
 
-[Open the attribution method](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) · [Read the calculation](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaign_cash.py) · [Evaluate the holdout](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-campaign-margin)
+[Compare your own exports](https://github.com/ai-gtm-co/revenue-skills/blob/main/skills/gtm-campaign-attribution/references/attribution.md) · [Reconcile invoices and payments](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) · [Review a holdout](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-campaign-margin)
