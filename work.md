@@ -36,7 +36,7 @@ Start here if you’re building an agent that can make decisions. The [architect
 
 - [**Approval Graph**](https://github.com/MotiveGraph/approval-graph) traces a changed fact to the decisions that relied on it and orders the reviews.
 - [**Deal Desk**](https://github.com/MotiveGraph/deal-desk) checks whether a new offer fits the team’s capacity and existing commitments.
-- [**Wait or Act**](https://github.com/MotiveGraph/wait-or-act) calculates how long a seller can wait for a buyer’s answer before losing an alternative.
+- [**Wait or Act**](https://github.com/MotiveGraph/deal-desk/tree/main/wait-or-act) calculates how long a seller can wait for a buyer’s answer before losing an alternative.
 - [**Delivery Recovery**](https://github.com/MotiveGraph/delivery-recovery) checks whether a timed-out write took effect before an agent tries again.
 
 ## Follow a correction across three repositories
@@ -44,7 +44,7 @@ Start here if you’re building an agent that can make decisions. The [architect
 A migration can preserve total pipeline while putting a deal under the wrong office. Follow the same case from detection to commercial review.
 
 1. [**CRM Diff**](https://github.com/samuelgtm/crm-diff/blob/main/docs/private-import.md#transfer-a-disputed-deal) compares source and staged relationships against an independent roster. Export the original and receiving reviewers’ queues for the same snapshot.
-2. [**Deal Triage**](https://github.com/samuelgtm/deal-triage#hand-a-case-to-a-different-reviewer) checks the reassignment, original deadline and available review slots. The reviewer can investigate. The transfer leaves revenue ownership unchanged.
+2. [**Deal Triage**](https://github.com/samuelgtm/lead-routing/tree/main/deal-triage#hand-a-case-to-a-different-reviewer) checks the reassignment, original deadline and available review slots. The reviewer can investigate. The transfer leaves revenue ownership unchanged.
 3. [**Approval Graph**](https://github.com/MotiveGraph/approval-graph#check-a-transferred-case) takes the receiving queue, transfer record, decision readback and approval register. If the corrected site changes territory, review territory first. Commission waits for that decision. Independent credit evidence can still stand.
 
 ## Implementation notes
@@ -55,7 +55,7 @@ A migration can preserve total pipeline while putting a deal under the wrong off
 
 ### Deal Triage
 
-[Inspect the allocator](https://github.com/samuelgtm/deal-triage/blob/main/assignment_review/queue.py) to see what happens when there are more urgent cases than reviewers. [Bring a review queue](https://github.com/samuelgtm/deal-triage/blob/main/docs/bring-your-data.md).
+[Inspect the allocator](https://github.com/samuelgtm/lead-routing/blob/main/deal-triage/assignment_review/queue.py) to see what happens when there are more urgent cases than reviewers. [Bring a review queue](https://github.com/samuelgtm/lead-routing/blob/main/deal-triage/docs/bring-your-data.md).
 
 ### Lead Routing
 
