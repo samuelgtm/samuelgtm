@@ -2,13 +2,13 @@
 
 [Profile](README.md) · [Engineering portfolio](work.md) · [Systems design](systems.md)
 
-Each dot on my profile represents one GitHub contribution. I counted **4,207 contributions across two accounts** through December 22, 2026. That includes **4,128 commits** and **79 other contributions**, such as opening a pull request or creating a repository.
+The chart combines **4,207 public and private contributions across two GitHub profiles** through December 22, 2026. Each dot represents one contribution. The total includes **4,128 commits** and **79 other contributions**, such as opening a pull request or creating a repository.
 
 The open circle marks my early projects in 2023–24. The first set of dots covers 2025, when my calendar records begin. The second covers 2026 through December 22.
 
 ## Public and private contributions
 
-I added the daily counts from both signed-in calendars and checked each year against its GitHub total. The commit column comes from the monthly activity summaries. The table shows months with activity.
+I added the daily counts from both signed-in calendars and checked each year against its GitHub total. The counts combine both profiles without exposing private repositories or account names. The commit column comes from the monthly activity summaries. The table shows months with activity.
 
 | Month | Contributions | Commits | Other |
 | --- | ---: | ---: | ---: |

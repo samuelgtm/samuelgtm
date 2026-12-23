@@ -2,17 +2,17 @@
 
 [Back to Samuel](../README.md) · [Typography](fonts.css) · [Page styles](theme.css)
 
-The booking diagram follows one event into three separately verified actions. The routing chart compares elapsed time with the leads that arrived during it.
+The header adapts the six layers from [Motive Graph](https://motivegraph.com/#architecture). The operating diagram uses the acquisition, sales and renewal artwork from [ai-gtm.co](https://ai-gtm.co/). Both are self-contained vector drawings with separate layouts for a phone.
 
 | Illustration | Wide layout | Phone layout |
 | --- | --- | --- |
-| Header | [View wide](../images/overview.svg) | [View narrow](../images/overview-small.svg) |
-| Agent handoff | [View wide](../images/agent-path.svg) | [View narrow](../images/agent-path-small.svg) |
+| Motive Graph architecture | [View wide](../images/overview.svg) | [View narrow](../images/overview-small.svg) |
+| Autonomous revenue system | [View wide](../images/agent-path.svg) | [View narrow](../images/agent-path-small.svg) |
 | Campaign credit | [View wide](../images/campaign-credit.svg) | [View narrow](../images/campaign-credit-small.svg) |
 | Territory coverage | [View wide](../images/results.svg) | [View narrow](../images/results-small.svg) |
 | Seller schedule | [View wide](../images/morning.svg) | [View narrow](../images/morning-small.svg) |
 
-The narrow drawings have their own typesetting. When reviewing changes, check both widths, the text alternative and the numerical labels against the underlying decision.
+The [activity chart](../activity.md) groups contributions by year. The territory coverage and seller schedule illustrations accompany the detailed engineering examples.
 
 ## Type and artwork notices
 

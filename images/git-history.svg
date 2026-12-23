@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-labelledby="a b">
-<title id="a">GitHub contributions</title><desc id="b">GitHub activity across two accounts through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.</desc>
-<rect width="1200" height="208" fill="#08142D"/>
-<text x="45" y="43" fill="#92BEFF" font-family="Consolas,Liberation Mono,monospace" font-size="17" font-weight="400" letter-spacing="1.55" text-anchor="start">GITHUB ACTIVITY</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="257" viewBox="0 0 1200 257" role="img" aria-labelledby="a b">
+<title id="a">Public and private contributions across two GitHub profiles</title><desc id="b">Public and private contributions across two GitHub profiles through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.</desc>
+<rect width="1200" height="257" fill="#08142D"/>
+<text x="45" y="40" fill="#E4EDFF" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="23" letter-spacing="-.26">Public and private contributions across two GitHub profiles</text><text x="1155" y="39" fill="#A0C1FF" font-family="Consolas,Liberation Mono,monospace" text-anchor="end" font-size="17" letter-spacing=".6">DEC 22, 2026</text><path d="M45 57H1155" stroke="#314462"/><g transform="translate(0 34)">
 <text x="41" y="109" fill="#F9FBFF" font-family="Georgia,Times New Roman,serif" font-size="78" font-weight="400" letter-spacing="-2.8" text-anchor="start">4,207</text>
 <text x="46" y="151" fill="#F9FBFF" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="400" letter-spacing="-0.4" text-anchor="start">contributions</text>
 <text x="47" y="181" fill="#CAD9F4" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" letter-spacing="-0.14" text-anchor="start">4,128 commits</text>
-<defs>
+</g><defs>
 <g id="c6">
 <ellipse cy="0" rx="1.65" ry="0.31"/>
 <ellipse cy="1" rx="1.65" ry="0.31"/>
@@ -51,7 +51,7 @@
 <ellipse cy="20" rx="1.12" ry="0.338"/>
 <ellipse cy="21" rx="1.12" ry="0.338"/>
 </g>
-</defs><g aria-hidden="true">
+</defs><g transform="translate(0 49)"><g aria-hidden="true">
 <g id="year2025">
 <path d="M305 74C343 74 404.2 62.5 428.2 57.5" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
 <path d="M305 74C343 74 404.5 68.2 428.5 63.2" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
@@ -296,4 +296,4 @@
 <text x="815" y="154" fill="#92BEFF" font-family="Consolas,Liberation Mono,monospace" font-size="18" font-weight="400" letter-spacing="0.6" text-anchor="start">2026</text>
 <text x="815" y="183" fill="#F9FBFF" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="600" letter-spacing="-0.4" text-anchor="start">3,949</text>
 <text x="897" y="182" fill="#CAD9F4" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" letter-spacing="-0.25" text-anchor="start">contributions</text>
-</svg>
+</g></svg>
