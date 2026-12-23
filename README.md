@@ -14,28 +14,34 @@
   <img src="images/git-history.svg" width="1200" alt="Public and private contributions across two GitHub profiles through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.">
 </picture>
 
-## How the system decides what to do next
+## How my agents work together
 
-A customer announces a new location. That signal can trigger outbound research and a campaign brief for new creative. When a buyer books through a paid campaign, the agents match the site to the existing account, pause cold outreach and route the expansion to the account owner.
+I connect [campaigns and creative](systems.md#from-spend-to-a-qualified-meeting), [lead routing](systems.md#from-a-lead-to-a-responsible-owner) and contract history to the same account. An agent preparing a renewal can trace which offer caught the buyer’s attention, what the seller promised and which terms made it into the signed agreement.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/agent-path-small.svg">
   <img src="images/agent-path.svg" width="1200" alt="Acquisition, lead intelligence, outbound and buyer intent feed Motive Graph. Agents research, resolve identity, qualify, plan, draft and verify. The deal desk, proposals, closed sales and renewals share the same account context.">
 </picture>
 
-A model extracts claims and cites the original evidence. The [bitemporal context graph](agent-runtime.md#the-graph-carries-evidence-across-time) records when each fact took effect and when we learned it. The [decision graph](https://github.com/MotiveGraph/approval-graph) traces which quotes, approvals and forecasts need another look.
+The [bitemporal context graph](agent-runtime.md#the-graph-carries-evidence-across-time) records when each fact took effect and when we learned it. The [decision graph](https://github.com/MotiveGraph/approval-graph) tracks which facts and permissions each decision relied on.
 
-Each [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) draws from Motive Graph through a view scoped to its role, account and purpose. Guardrails check permissions and record versions at execution, then [verify the result](https://github.com/MotiveGraph/delivery-recovery). An agent can prepare new terms. Only an authorized reviewer can approve them.
+Each [agent harness](agent-runtime.md#the-harness-checks-each-side-effect) limits what the agent can read and change by role, account and purpose. It checks permissions and record versions again before a write, then [verifies the result](https://github.com/MotiveGraph/delivery-recovery).
 
-## A seller’s morning, replanned at 8:57
+## A second location and an $18,000 decision
 
-In this example, the buyer replies just before the seller’s first call.
+In this example, a customer announces a second location six weeks before renewal. The research agent checks the signed order form. It covers only the original site. The agent puts one question at the top of the account owner’s call brief.
+
+> Should we put both locations on one renewal, or does the new site have its own budget and buyer?
+
+The buyer confirms both sites share a budget and asks for one agreement. The seller adds a $48,000 expansion to the $120,000 renewal. Deal desk approves a 15% discount on the new site only.
+
+### At 8:57, the buyer replies
 
 > Our CFO has 15 minutes at 9:10. Can we get the 15% discount on the whole renewal?
 
-The planner keeps the 9:00 callback and 9:30 discovery meeting fixed. It prioritizes the CFO conversation because that window closes at 9:25. A flexible follow-up moves to 11:00.
+The planner suggests taking the CFO call and moving a flexible follow-up to 11:00. The seller keeps the promised 9:00 callback and the 9:30 discovery meeting.
 
-**The seller’s brief flags an $18,000 difference.** On a $120,000 renewal with a $48,000 expansion, discounting the expansion alone adds $40,800 in annual recurring revenue. Discounting the whole contract leaves $22,800 in net expansion.
+**Extending the discount would cost $18,000 a year.** The approved offer adds $40,800 in annual recurring revenue. Discounting both sites leaves $22,800 in net expansion. The agent flags the change for a fresh pricing review.
 
 The quote and forecast stay unchanged. The seller can use the call to find out what’s driving the request.
 
@@ -49,4 +55,4 @@ I [backtest rankings](https://github.com/ai-gtm-co/forecast-backtest) with the s
 
 [**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) gives operators 121 skills for agents. [Weekly Close](https://github.com/ai-gtm-co/weekly-close) reconciles pipeline movement from CRM exports. The [Motive Graph components](https://github.com/MotiveGraph) run independently as I build the full system.
 
-[Engineering portfolio](work.md) · [Systems design](systems.md) · [Campaigns to cash](campaigns.md) · [GitHub activity](activity.md)
+[Engineering portfolio](work.md) · [Systems design](systems.md) · [Campaigns to cash](campaigns.md)

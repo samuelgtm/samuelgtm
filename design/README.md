@@ -12,7 +12,7 @@ The header adapts the six layers from [Motive Graph](https://motivegraph.com/#ar
 | Territory coverage | [View wide](../images/results.svg) | [View narrow](../images/results-small.svg) |
 | Seller schedule | [View wide](../images/morning.svg) | [View narrow](../images/morning-small.svg) |
 
-The [activity chart](../activity.md) groups contributions by year. The territory coverage and seller schedule illustrations accompany the detailed engineering examples.
+The territory coverage and seller schedule illustrations accompany the detailed engineering examples.
 
 ## Type and artwork notices
 
