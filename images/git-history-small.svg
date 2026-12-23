@@ -1,246 +1,296 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235" width="640" height="235" role="img" aria-labelledby="key info"><title id="key">Git activity, December 2023 to December 2026</title><desc id="info">Combined repository activity. 647 distinct commits across 46 repositories, 578 private and 69 public. Hatched ranges are estimates and are excluded from the total.</desc>
-<defs><pattern id="band" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#edf0f4"/><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#8294aa" stroke-width="1.2"/></pattern></defs>
-<rect width="640" height="235" fill="#fff"/>
-<text x="24.00" y="44" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="600" fill="#0E142A">647</text>
-<text x="103.00" y="42" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="600" fill="#0E142A">commits  /  46 repos</text>
-<rect x="325.00" y="30.00" width="13.00" height="13.00" fill="#086352"/>
-<text x="345.00" y="42" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#46555e">578 private</text>
-<rect x="482.00" y="30.00" width="13.00" height="13.00" fill="#163FFF"/>
-<text x="502.00" y="42" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#46555e">69 public</text>
-<rect x="40.95" y="82.00" width="1.00" height="77.00" fill="#d7dfdf"/>
-<text x="44.95" y="184" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#46555e">2024</text>
-<rect x="232.30" y="82.00" width="1.00" height="77.00" fill="#d7dfdf"/>
-<text x="236.30" y="184" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#46555e">2025</text>
-<rect x="423.65" y="82.00" width="1.00" height="77.00" fill="#d7dfdf"/>
-<text x="427.65" y="184" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#46555e">2026</text>
-<path d="M25 134.6H615" stroke="#d7dfdf" stroke-dasharray="2 4"/>
-<path d="M25 110.2H615" stroke="#d7dfdf" stroke-dasharray="2 4"/>
-<g><title>2023-12 · 0 recorded commits</title>
-<rect x="26.45" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="31.34" y="134.84" width="3.26" height="1.48" fill="#70839a"/>
-<rect x="30.23" y="139.24" width="5.48" height="1.48" fill="#70839a"/>
-<rect x="29.39" y="143.63" width="7.18" height="1.48" fill="#70839a"/>
-<rect x="26.45" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="660" height="260" viewBox="0 0 660 260" role="img" aria-labelledby="a b">
+<title id="a">GitHub contributions</title><desc id="b">GitHub activity across two accounts through December 22, 2026. Early projects in 2023–24. Each dot is one contribution. 258 in 2025 and 3,949 in 2026. Of 4,207 contributions, 4,128 were commits.</desc>
+<rect width="660" height="260" fill="#08142D"/>
+<text x="26" y="62" fill="#F9FBFF" font-family="Georgia,Times New Roman,serif" font-size="62" font-weight="400" letter-spacing="-1.95" text-anchor="start">4,207</text>
+<text x="193" y="59" fill="#F9FBFF" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" letter-spacing="-0.5" text-anchor="start">contributions</text>
+<text x="632" y="59" fill="#CAD9F4" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" letter-spacing="-0.5" text-anchor="end">4,128 commits</text>
+<defs>
+<g id="c6">
+<ellipse cy="0" rx="1.26" ry="0.31"/>
+<ellipse cy="1" rx="1.26" ry="0.31"/>
+<ellipse cy="2" rx="1.26" ry="0.31"/>
+<ellipse cy="3" rx="1.26" ry="0.31"/>
+<ellipse cy="4" rx="1.26" ry="0.31"/>
+<ellipse cy="5" rx="1.26" ry="0.31"/>
 </g>
-<g><title>2024-01 · 0 recorded commits</title>
-<rect x="42.40" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="44.73" y="134.84" width="8.38" height="1.48" fill="#70839a"/>
-<rect x="47.09" y="139.24" width="3.65" height="1.48" fill="#70839a"/>
-<rect x="46.87" y="143.63" width="4.10" height="1.48" fill="#70839a"/>
-<rect x="42.40" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
+<g id="c11">
+<ellipse cy="0" rx="0.78" ry="0.338"/>
+<ellipse cy="1" rx="0.78" ry="0.338"/>
+<ellipse cy="2" rx="0.78" ry="0.338"/>
+<ellipse cy="3" rx="0.78" ry="0.338"/>
+<ellipse cy="4" rx="0.78" ry="0.338"/>
+<ellipse cy="5" rx="0.78" ry="0.338"/>
+<ellipse cy="6" rx="0.78" ry="0.338"/>
+<ellipse cy="7" rx="0.78" ry="0.338"/>
+<ellipse cy="8" rx="0.78" ry="0.338"/>
+<ellipse cy="9" rx="0.78" ry="0.338"/>
+<ellipse cy="10" rx="0.78" ry="0.338"/>
 </g>
-<g><title>2024-02 · 0 recorded commits</title>
-<rect x="58.34" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="60.90" y="134.84" width="7.93" height="1.48" fill="#70839a"/>
-<rect x="62.37" y="139.24" width="4.98" height="1.48" fill="#70839a"/>
-<rect x="62.93" y="143.63" width="3.86" height="1.48" fill="#70839a"/>
-<rect x="58.34" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
+<g id="c22">
+<ellipse cy="0" rx="0.78" ry="0.338"/>
+<ellipse cy="1" rx="0.78" ry="0.338"/>
+<ellipse cy="2" rx="0.78" ry="0.338"/>
+<ellipse cy="3" rx="0.78" ry="0.338"/>
+<ellipse cy="4" rx="0.78" ry="0.338"/>
+<ellipse cy="5" rx="0.78" ry="0.338"/>
+<ellipse cy="6" rx="0.78" ry="0.338"/>
+<ellipse cy="7" rx="0.78" ry="0.338"/>
+<ellipse cy="8" rx="0.78" ry="0.338"/>
+<ellipse cy="9" rx="0.78" ry="0.338"/>
+<ellipse cy="10" rx="0.78" ry="0.338"/>
+<ellipse cy="11" rx="0.78" ry="0.338"/>
+<ellipse cy="12" rx="0.78" ry="0.338"/>
+<ellipse cy="13" rx="0.78" ry="0.338"/>
+<ellipse cy="14" rx="0.78" ry="0.338"/>
+<ellipse cy="15" rx="0.78" ry="0.338"/>
+<ellipse cy="16" rx="0.78" ry="0.338"/>
+<ellipse cy="17" rx="0.78" ry="0.338"/>
+<ellipse cy="18" rx="0.78" ry="0.338"/>
+<ellipse cy="19" rx="0.78" ry="0.338"/>
+<ellipse cy="20" rx="0.78" ry="0.338"/>
+<ellipse cy="21" rx="0.78" ry="0.338"/>
 </g>
-<g><title>2024-03 · 0 recorded commits</title>
-<rect x="74.29" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="77.55" y="134.84" width="6.52" height="1.48" fill="#70839a"/>
-<rect x="78.66" y="139.24" width="4.31" height="1.48" fill="#70839a"/>
-<rect x="77.67" y="143.63" width="6.29" height="1.48" fill="#70839a"/>
-<rect x="74.29" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
+</defs><g aria-hidden="true">
+<g id="year2025">
+<path d="M36 130C74 130 91.2 120.5 115.2 115.5" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
+<path d="M36 130C74 130 91.5 125.6 115.5 120.6" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
+<path d="M36 130C74 130 91.8 130.7 115.8 125.7" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
+<path d="M36 130C74 130 92.2 135.9 116.2 130.9" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
+<path d="M36 130C74 130 92.5 141.0 116.5 136.0" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
+<path d="M36 130C74 130 92.8 146.1 116.8 141.1" stroke="#92BEFF" stroke-width="1.25" opacity="0.75" fill="none"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.32 5.13 115.20 115.49)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.32 5.24 118.23 113.60)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.31 5.35 121.28 111.80)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.29 5.43 124.35 110.11)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.26 5.50 127.43 108.56)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.23 5.55 130.53 107.18)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.20 5.59 133.64 105.98)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.16 5.60 136.77 104.99)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.12 5.59 139.90 104.23)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.07 5.57 143.04 103.70)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.02 5.52 146.18 103.42)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.02 5.46 149.32 103.38)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.07 5.37 152.46 103.59)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.12 5.28 155.60 104.05)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.16 5.17 158.73 104.73)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.20 5.05 161.86 105.64)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.23 4.92 164.97 106.75)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.26 4.79 168.07 108.05)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.29 4.65 171.15 109.51)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.31 4.52 174.22 111.10)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.32 4.39 177.27 112.81)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.32 4.27 180.30 114.60)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.32 4.16 183.31 116.43)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.31 4.05 186.31 118.29)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.29 3.97 189.29 120.13)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.26 3.90 192.26 121.94)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.23 3.85 195.21 123.67)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.20 3.81 198.14 125.30)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.16 3.80 201.07 126.81)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.12 3.81 203.98 128.17)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.07 3.83 206.89 129.36)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 -0.02 3.88 209.80 130.35)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.02 3.94 212.70 131.14)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.07 4.03 215.61 131.72)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.12 4.12 218.52 132.08)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.16 4.23 221.43 132.20)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.20 4.35 224.36 132.10)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.23 4.48 227.29 131.77)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.26 4.61 230.24 131.23)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.29 4.75 233.21 130.48)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.31 4.88 236.19 129.54)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.32 5.01 239.19 128.42)"/>
+<use xlink:href="#c6" fill="#95C6FF" transform="matrix(1 0 0.32 5.13 242.20 127.15)"/>
 </g>
-<g><title>2024-04 · 0 recorded commits</title>
-<rect x="90.23" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="92.66" y="134.84" width="8.19" height="1.48" fill="#70839a"/>
-<rect x="93.70" y="139.24" width="6.11" height="1.48" fill="#70839a"/>
-<rect x="93.66" y="143.63" width="6.18" height="1.48" fill="#70839a"/>
-<rect x="90.23" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
+<g id="year2026">
+<use xlink:href="#c22" fill="#4270ff" transform="matrix(1 0 -0.13 2.35 268.41 116.92)"/>
+<use xlink:href="#c22" fill="#4270ff" transform="matrix(1 0 -0.10 2.38 270.09 116.07)"/>
+<use xlink:href="#c22" fill="#4371ff" transform="matrix(1 0 -0.07 2.42 271.77 115.18)"/>
+<use xlink:href="#c22" fill="#4371ff" transform="matrix(1 0 -0.04 2.46 273.45 114.25)"/>
+<use xlink:href="#c22" fill="#4372ff" transform="matrix(1 0 -0.01 2.51 275.13 113.28)"/>
+<use xlink:href="#c22" fill="#4472ff" transform="matrix(1 0 0.02 2.55 276.80 112.28)"/>
+<use xlink:href="#c22" fill="#4473ff" transform="matrix(1 0 0.06 2.59 278.48 111.25)"/>
+<use xlink:href="#c22" fill="#4573ff" transform="matrix(1 0 0.09 2.64 280.16 110.21)"/>
+<use xlink:href="#c22" fill="#4573ff" transform="matrix(1 0 0.12 2.68 281.84 109.14)"/>
+<use xlink:href="#c22" fill="#4574ff" transform="matrix(1 0 0.15 2.73 283.53 108.07)"/>
+<use xlink:href="#c22" fill="#4674ff" transform="matrix(1 0 0.18 2.77 285.21 106.99)"/>
+<use xlink:href="#c22" fill="#4675ff" transform="matrix(1 0 0.21 2.81 286.90 105.90)"/>
+<use xlink:href="#c22" fill="#4675ff" transform="matrix(1 0 0.24 2.86 288.60 104.82)"/>
+<use xlink:href="#c22" fill="#4775ff" transform="matrix(1 0 0.27 2.90 290.30 103.75)"/>
+<use xlink:href="#c22" fill="#4776ff" transform="matrix(1 0 0.30 2.94 292.00 102.68)"/>
+<use xlink:href="#c22" fill="#4776ff" transform="matrix(1 0 0.33 2.98 293.72 101.63)"/>
+<use xlink:href="#c22" fill="#4877ff" transform="matrix(1 0 0.36 3.02 295.44 100.60)"/>
+<use xlink:href="#c22" fill="#4877ff" transform="matrix(1 0 0.38 3.05 297.16 99.60)"/>
+<use xlink:href="#c22" fill="#4978ff" transform="matrix(1 0 0.41 3.09 298.90 98.62)"/>
+<use xlink:href="#c22" fill="#4978ff" transform="matrix(1 0 0.44 3.12 300.64 97.68)"/>
+<use xlink:href="#c22" fill="#4978ff" transform="matrix(1 0 0.46 3.15 302.39 96.77)"/>
+<use xlink:href="#c22" fill="#4a79ff" transform="matrix(1 0 0.48 3.17 304.15 95.90)"/>
+<use xlink:href="#c22" fill="#4a79ff" transform="matrix(1 0 0.51 3.19 305.93 95.07)"/>
+<use xlink:href="#c22" fill="#4a7aff" transform="matrix(1 0 0.53 3.22 307.71 94.29)"/>
+<use xlink:href="#c22" fill="#4b7aff" transform="matrix(1 0 0.55 3.23 309.50 93.55)"/>
+<use xlink:href="#c22" fill="#4b7aff" transform="matrix(1 0 0.57 3.25 311.31 92.86)"/>
+<use xlink:href="#c22" fill="#4b7bff" transform="matrix(1 0 0.59 3.26 313.13 92.22)"/>
+<use xlink:href="#c22" fill="#4c7bff" transform="matrix(1 0 0.60 3.26 314.96 91.64)"/>
+<use xlink:href="#c22" fill="#4c7cff" transform="matrix(1 0 0.62 3.27 316.80 91.11)"/>
+<use xlink:href="#c22" fill="#4d7cff" transform="matrix(1 0 0.64 3.27 318.65 90.64)"/>
+<use xlink:href="#c22" fill="#4d7dff" transform="matrix(1 0 0.65 3.27 320.52 90.22)"/>
+<use xlink:href="#c22" fill="#4d7dff" transform="matrix(1 0 0.66 3.26 322.41 89.87)"/>
+<use xlink:href="#c22" fill="#4e7dff" transform="matrix(1 0 0.67 3.25 324.30 89.56)"/>
+<use xlink:href="#c22" fill="#4e7eff" transform="matrix(1 0 0.68 3.24 326.21 89.32)"/>
+<use xlink:href="#c22" fill="#4e7eff" transform="matrix(1 0 0.69 3.22 328.14 89.13)"/>
+<use xlink:href="#c22" fill="#4f7fff" transform="matrix(1 0 0.70 3.21 330.08 89.00)"/>
+<use xlink:href="#c22" fill="#4f7fff" transform="matrix(1 0 0.70 3.18 332.03 88.93)"/>
+<use xlink:href="#c22" fill="#4f80ff" transform="matrix(1 0 0.71 3.16 334.00 88.91)"/>
+<use xlink:href="#c22" fill="#5080ff" transform="matrix(1 0 0.71 3.13 335.98 88.94)"/>
+<use xlink:href="#c22" fill="#5080ff" transform="matrix(1 0 0.71 3.10 337.98 89.02)"/>
+<use xlink:href="#c22" fill="#5181ff" transform="matrix(1 0 0.71 3.07 340.00 89.16)"/>
+<use xlink:href="#c22" fill="#5181ff" transform="matrix(1 0 0.71 3.04 342.02 89.34)"/>
+<use xlink:href="#c22" fill="#5182ff" transform="matrix(1 0 0.70 3.00 344.07 89.56)"/>
+<use xlink:href="#c22" fill="#5282ff" transform="matrix(1 0 0.70 2.96 346.13 89.83)"/>
+<use xlink:href="#c22" fill="#5282ff" transform="matrix(1 0 0.69 2.92 348.20 90.14)"/>
+<use xlink:href="#c22" fill="#5283ff" transform="matrix(1 0 0.69 2.88 350.29 90.48)"/>
+<use xlink:href="#c22" fill="#5383ff" transform="matrix(1 0 0.68 2.84 352.39 90.86)"/>
+<use xlink:href="#c22" fill="#5384ff" transform="matrix(1 0 0.67 2.79 354.50 91.27)"/>
+<use xlink:href="#c22" fill="#5384ff" transform="matrix(1 0 0.66 2.75 356.63 91.70)"/>
+<use xlink:href="#c22" fill="#5485ff" transform="matrix(1 0 0.64 2.71 358.78 92.16)"/>
+<use xlink:href="#c22" fill="#5485ff" transform="matrix(1 0 0.63 2.66 360.94 92.64)"/>
+<use xlink:href="#c22" fill="#5585ff" transform="matrix(1 0 0.62 2.62 363.11 93.14)"/>
+<use xlink:href="#c22" fill="#5586ff" transform="matrix(1 0 0.60 2.57 365.29 93.66)"/>
+<use xlink:href="#c22" fill="#5586ff" transform="matrix(1 0 0.58 2.53 367.49 94.18)"/>
+<use xlink:href="#c22" fill="#5687ff" transform="matrix(1 0 0.56 2.49 369.70 94.71)"/>
+<use xlink:href="#c22" fill="#5687ff" transform="matrix(1 0 0.54 2.45 371.92 95.25)"/>
+<use xlink:href="#c22" fill="#5687ff" transform="matrix(1 0 0.52 2.41 374.15 95.78)"/>
+<use xlink:href="#c22" fill="#5788ff" transform="matrix(1 0 0.50 2.37 376.39 96.31)"/>
+<use xlink:href="#c22" fill="#5788ff" transform="matrix(1 0 0.48 2.33 378.64 96.84)"/>
+<use xlink:href="#c22" fill="#5789ff" transform="matrix(1 0 0.45 2.29 380.91 97.36)"/>
+<use xlink:href="#c22" fill="#5889ff" transform="matrix(1 0 0.43 2.26 383.18 97.87)"/>
+<use xlink:href="#c22" fill="#588aff" transform="matrix(1 0 0.40 2.23 385.46 98.36)"/>
+<use xlink:href="#c22" fill="#598aff" transform="matrix(1 0 0.38 2.20 387.75 98.84)"/>
+<use xlink:href="#c22" fill="#598aff" transform="matrix(1 0 0.35 2.18 390.05 99.30)"/>
+<use xlink:href="#c22" fill="#598bff" transform="matrix(1 0 0.32 2.16 392.36 99.73)"/>
+<use xlink:href="#c22" fill="#5a8bff" transform="matrix(1 0 0.29 2.14 394.67 100.15)"/>
+<use xlink:href="#c22" fill="#5a8cff" transform="matrix(1 0 0.26 2.12 396.99 100.54)"/>
+<use xlink:href="#c22" fill="#5a8cff" transform="matrix(1 0 0.23 2.11 399.31 100.90)"/>
+<use xlink:href="#c22" fill="#5b8cff" transform="matrix(1 0 0.20 2.10 401.64 101.23)"/>
+<use xlink:href="#c22" fill="#5b8dff" transform="matrix(1 0 0.17 2.09 403.97 101.54)"/>
+<use xlink:href="#c22" fill="#5b8dff" transform="matrix(1 0 0.14 2.09 406.31 101.81)"/>
+<use xlink:href="#c22" fill="#5c8eff" transform="matrix(1 0 0.11 2.09 408.65 102.06)"/>
+<use xlink:href="#c22" fill="#5c8eff" transform="matrix(1 0 0.08 2.09 410.99 102.27)"/>
+<use xlink:href="#c22" fill="#5d8fff" transform="matrix(1 0 0.05 2.10 413.34 102.46)"/>
+<use xlink:href="#c22" fill="#5d8fff" transform="matrix(1 0 0.01 2.11 415.68 102.61)"/>
+<use xlink:href="#c22" fill="#5d8fff" transform="matrix(1 0 -0.02 2.13 418.02 102.73)"/>
+<use xlink:href="#c22" fill="#5e90ff" transform="matrix(1 0 -0.05 2.14 420.37 102.83)"/>
+<use xlink:href="#c22" fill="#5e90ff" transform="matrix(1 0 -0.08 2.16 422.71 102.89)"/>
+<use xlink:href="#c22" fill="#5e91ff" transform="matrix(1 0 -0.11 2.18 425.05 102.93)"/>
+<use xlink:href="#c22" fill="#5f91ff" transform="matrix(1 0 -0.14 2.21 427.39 102.94)"/>
+<use xlink:href="#c22" fill="#5f92ff" transform="matrix(1 0 -0.17 2.24 429.73 102.92)"/>
+<use xlink:href="#c22" fill="#5f92ff" transform="matrix(1 0 -0.21 2.27 432.06 102.88)"/>
+<use xlink:href="#c22" fill="#6092ff" transform="matrix(1 0 -0.24 2.30 434.39 102.82)"/>
+<use xlink:href="#c22" fill="#6093ff" transform="matrix(1 0 -0.27 2.34 436.71 102.74)"/>
+<use xlink:href="#c22" fill="#6193ff" transform="matrix(1 0 -0.29 2.37 439.03 102.64)"/>
+<use xlink:href="#c22" fill="#6194ff" transform="matrix(1 0 -0.32 2.41 441.34 102.52)"/>
+<use xlink:href="#c22" fill="#6194ff" transform="matrix(1 0 -0.35 2.45 443.65 102.40)"/>
+<use xlink:href="#c22" fill="#6294ff" transform="matrix(1 0 -0.38 2.50 445.95 102.26)"/>
+<use xlink:href="#c22" fill="#6295ff" transform="matrix(1 0 -0.40 2.54 448.23 102.11)"/>
+<use xlink:href="#c22" fill="#6295ff" transform="matrix(1 0 -0.43 2.58 450.52 101.95)"/>
+<use xlink:href="#c22" fill="#6396ff" transform="matrix(1 0 -0.46 2.63 452.79 101.80)"/>
+<use xlink:href="#c22" fill="#6396ff" transform="matrix(1 0 -0.48 2.67 455.05 101.64)"/>
+<use xlink:href="#c22" fill="#6397ff" transform="matrix(1 0 -0.50 2.72 457.30 101.48)"/>
+<use xlink:href="#c22" fill="#6497ff" transform="matrix(1 0 -0.52 2.76 459.54 101.33)"/>
+<use xlink:href="#c22" fill="#6497ff" transform="matrix(1 0 -0.55 2.80 461.77 101.19)"/>
+<use xlink:href="#c22" fill="#6498ff" transform="matrix(1 0 -0.56 2.85 463.99 101.05)"/>
+<use xlink:href="#c22" fill="#6598ff" transform="matrix(1 0 -0.58 2.89 466.20 100.93)"/>
+<use xlink:href="#c22" fill="#6599ff" transform="matrix(1 0 -0.60 2.93 468.40 100.82)"/>
+<use xlink:href="#c22" fill="#6699ff" transform="matrix(1 0 -0.62 2.97 470.58 100.73)"/>
+<use xlink:href="#c22" fill="#6699ff" transform="matrix(1 0 -0.63 3.01 472.75 100.66)"/>
+<use xlink:href="#c22" fill="#669aff" transform="matrix(1 0 -0.65 3.04 474.90 100.61)"/>
+<use xlink:href="#c22" fill="#679aff" transform="matrix(1 0 -0.66 3.08 477.05 100.58)"/>
+<use xlink:href="#c22" fill="#679bff" transform="matrix(1 0 -0.67 3.11 479.17 100.58)"/>
+<use xlink:href="#c22" fill="#679bff" transform="matrix(1 0 -0.68 3.14 481.29 100.60)"/>
+<use xlink:href="#c22" fill="#689cff" transform="matrix(1 0 -0.69 3.17 483.39 100.65)"/>
+<use xlink:href="#c22" fill="#689cff" transform="matrix(1 0 -0.70 3.19 485.47 100.73)"/>
+<use xlink:href="#c22" fill="#689cff" transform="matrix(1 0 -0.70 3.21 487.55 100.84)"/>
+<use xlink:href="#c22" fill="#699dff" transform="matrix(1 0 -0.71 3.23 489.60 100.99)"/>
+<use xlink:href="#c22" fill="#6a9eff" transform="matrix(1 0 -0.71 3.24 491.64 101.16)"/>
+<use xlink:href="#c22" fill="#6a9fff" transform="matrix(1 0 -0.71 3.25 493.67 101.36)"/>
+<use xlink:href="#c22" fill="#6ba0ff" transform="matrix(1 0 -0.71 3.26 495.68 101.60)"/>
+<use xlink:href="#c22" fill="#6ca1ff" transform="matrix(1 0 -0.71 3.27 497.68 101.86)"/>
+<use xlink:href="#c22" fill="#6da2ff" transform="matrix(1 0 -0.71 3.27 499.66 102.16)"/>
+<use xlink:href="#c22" fill="#6ea3ff" transform="matrix(1 0 -0.70 3.27 501.63 102.48)"/>
+<use xlink:href="#c22" fill="#6fa4ff" transform="matrix(1 0 -0.70 3.26 503.58 102.84)"/>
+<use xlink:href="#c22" fill="#70a5ff" transform="matrix(1 0 -0.69 3.26 505.52 103.22)"/>
+<use xlink:href="#c22" fill="#71a6ff" transform="matrix(1 0 -0.68 3.24 507.44 103.63)"/>
+<use xlink:href="#c22" fill="#72a7ff" transform="matrix(1 0 -0.67 3.23 509.35 104.07)"/>
+<use xlink:href="#c22" fill="#73a8ff" transform="matrix(1 0 -0.66 3.21 511.25 104.53)"/>
+<use xlink:href="#c22" fill="#74a9ff" transform="matrix(1 0 -0.65 3.19 513.13 105.00)"/>
+<use xlink:href="#c22" fill="#75aaff" transform="matrix(1 0 -0.63 3.17 514.99 105.50)"/>
+<use xlink:href="#c22" fill="#76abff" transform="matrix(1 0 -0.62 3.14 516.85 106.01)"/>
+<use xlink:href="#c22" fill="#77acff" transform="matrix(1 0 -0.60 3.11 518.69 106.54)"/>
+<use xlink:href="#c22" fill="#78aeff" transform="matrix(1 0 -0.59 3.08 520.52 107.08)"/>
+<use xlink:href="#c22" fill="#79afff" transform="matrix(1 0 -0.57 3.04 522.33 107.63)"/>
+<use xlink:href="#c22" fill="#79b0ff" transform="matrix(1 0 -0.55 3.01 524.14 108.18)"/>
+<use xlink:href="#c22" fill="#7ab1ff" transform="matrix(1 0 -0.53 2.97 525.93 108.73)"/>
+<use xlink:href="#c22" fill="#7bb2ff" transform="matrix(1 0 -0.50 2.93 527.71 109.28)"/>
+<use xlink:href="#c22" fill="#7cb3ff" transform="matrix(1 0 -0.48 2.89 529.48 109.82)"/>
+<use xlink:href="#c22" fill="#7db4ff" transform="matrix(1 0 -0.46 2.85 531.24 110.36)"/>
+<use xlink:href="#c22" fill="#7eb5ff" transform="matrix(1 0 -0.43 2.81 532.99 110.89)"/>
+<use xlink:href="#c22" fill="#7fb6ff" transform="matrix(1 0 -0.41 2.76 534.74 111.40)"/>
+<use xlink:href="#c22" fill="#80b7ff" transform="matrix(1 0 -0.38 2.72 536.47 111.89)"/>
+<use xlink:href="#c22" fill="#81b8ff" transform="matrix(1 0 -0.35 2.67 538.20 112.36)"/>
+<use xlink:href="#c22" fill="#82b9ff" transform="matrix(1 0 -0.33 2.63 539.91 112.80)"/>
+<use xlink:href="#c22" fill="#83baff" transform="matrix(1 0 -0.30 2.58 541.63 113.22)"/>
+<use xlink:href="#c22" fill="#84bbff" transform="matrix(1 0 -0.27 2.54 543.33 113.60)"/>
+<use xlink:href="#c22" fill="#85bcff" transform="matrix(1 0 -0.24 2.50 545.03 113.94)"/>
+<use xlink:href="#c22" fill="#86bdff" transform="matrix(1 0 -0.21 2.46 546.72 114.25)"/>
+<use xlink:href="#c22" fill="#87bfff" transform="matrix(1 0 -0.18 2.42 548.41 114.52)"/>
+<use xlink:href="#c22" fill="#88c0ff" transform="matrix(1 0 -0.15 2.38 550.10 114.74)"/>
+<use xlink:href="#c22" fill="#88c1ff" transform="matrix(1 0 -0.12 2.34 551.78 114.92)"/>
+<use xlink:href="#c22" fill="#89c2ff" transform="matrix(1 0 -0.08 2.30 553.46 115.05)"/>
+<use xlink:href="#c22" fill="#8ac3ff" transform="matrix(1 0 -0.05 2.27 555.14 115.12)"/>
+<use xlink:href="#c22" fill="#8bc4ff" transform="matrix(1 0 -0.02 2.24 556.82 115.14)"/>
+<use xlink:href="#c22" fill="#8cc5ff" transform="matrix(1 0 0.01 2.21 558.50 115.11)"/>
+<use xlink:href="#c22" fill="#8dc6ff" transform="matrix(1 0 0.04 2.19 560.18 115.03)"/>
+<use xlink:href="#c22" fill="#8ec7ff" transform="matrix(1 0 0.07 2.16 561.86 114.88)"/>
+<use xlink:href="#c22" fill="#8fc8ff" transform="matrix(1 0 0.11 2.14 563.54 114.68)"/>
+<use xlink:href="#c22" fill="#90c9ff" transform="matrix(1 0 0.14 2.13 565.22 114.42)"/>
+<use xlink:href="#c22" fill="#91caff" transform="matrix(1 0 0.17 2.11 566.90 114.10)"/>
+<use xlink:href="#c22" fill="#92cbff" transform="matrix(1 0 0.20 2.10 568.59 113.72)"/>
+<use xlink:href="#c22" fill="#93ccff" transform="matrix(1 0 0.23 2.09 570.29 113.28)"/>
+<use xlink:href="#c22" fill="#94cdff" transform="matrix(1 0 0.26 2.09 571.98 112.79)"/>
+<use xlink:href="#c22" fill="#95ceff" transform="matrix(1 0 0.29 2.09 573.69 112.23)"/>
+<use xlink:href="#c22" fill="#96d0ff" transform="matrix(1 0 0.32 2.09 575.40 111.63)"/>
+<use xlink:href="#c22" fill="#96d1ff" transform="matrix(1 0 0.35 2.10 577.11 110.96)"/>
+<use xlink:href="#c22" fill="#97d2ff" transform="matrix(1 0 0.37 2.11 578.84 110.25)"/>
+<use xlink:href="#c22" fill="#98d3ff" transform="matrix(1 0 0.40 2.12 580.57 109.48)"/>
+<use xlink:href="#c22" fill="#99d4ff" transform="matrix(1 0 0.43 2.14 582.31 108.67)"/>
+<use xlink:href="#c22" fill="#9ad5ff" transform="matrix(1 0 0.45 2.16 584.06 107.81)"/>
+<use xlink:href="#c22" fill="#9bd6ff" transform="matrix(1 0 0.47 2.18 585.81 106.91)"/>
+<use xlink:href="#c22" fill="#9cd7ff" transform="matrix(1 0 0.50 2.20 587.58 105.97)"/>
+<use xlink:href="#c22" fill="#9dd8ff" transform="matrix(1 0 0.52 2.23 589.36 105.00)"/>
+<use xlink:href="#c22" fill="#9ed9ff" transform="matrix(1 0 0.54 2.26 591.15 103.99)"/>
+<use xlink:href="#c22" fill="#9fdaff" transform="matrix(1 0 0.56 2.29 592.95 102.96)"/>
+<use xlink:href="#c22" fill="#a0dbff" transform="matrix(1 0 0.58 2.33 594.76 101.90)"/>
+<use xlink:href="#c22" fill="#a1dcff" transform="matrix(1 0 0.60 2.37 596.59 100.82)"/>
+<use xlink:href="#c22" fill="#a2ddff" transform="matrix(1 0 0.61 2.40 598.43 99.73)"/>
+<use xlink:href="#c22" fill="#a3deff" transform="matrix(1 0 0.63 2.44 600.28 98.62)"/>
+<use xlink:href="#c22" fill="#a4dfff" transform="matrix(1 0 0.64 2.49 602.14 97.51)"/>
+<use xlink:href="#c22" fill="#a5e1ff" transform="matrix(1 0 0.66 2.53 604.02 96.40)"/>
+<use xlink:href="#c22" fill="#a5e2ff" transform="matrix(1 0 0.67 2.57 605.91 95.29)"/>
+<use xlink:href="#c22" fill="#a6e3ff" transform="matrix(1 0 0.68 2.62 607.81 94.19)"/>
+<use xlink:href="#c22" fill="#a7e4ff" transform="matrix(1 0 0.69 2.66 609.73 93.11)"/>
+<use xlink:href="#c22" fill="#a8e5ff" transform="matrix(1 0 0.69 2.70 611.67 92.04)"/>
+<use xlink:href="#c22" fill="#a9e6ff" transform="matrix(1 0 0.70 2.75 613.62 90.99)"/>
+<use xlink:href="#c22" fill="#aae7ff" transform="matrix(1 0 0.70 2.79 615.58 89.97)"/>
+<use xlink:href="#c22" fill="#abe8ff" transform="matrix(1 0 0.71 2.84 617.56 88.99)"/>
+<use xlink:href="#c11" fill="#ace9ff" transform="matrix(1 0 0.71 2.88 623.45 103.87)"/>
 </g>
-<g><title>2024-05 · 0 recorded commits</title>
-<rect x="106.18" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="108.53" y="134.84" width="8.35" height="1.48" fill="#70839a"/>
-<rect x="109.13" y="139.24" width="7.15" height="1.48" fill="#70839a"/>
-<rect x="109.62" y="143.63" width="6.16" height="1.48" fill="#70839a"/>
-<rect x="106.18" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
+<path d="M29 130a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" fill="#08142D" stroke="#92BEFF" stroke-width="2.5"/>
+<path d="M36 140V172" stroke="#455D88" stroke-width="1.4" opacity="1" fill="none"/>
 </g>
-<g><title>2024-06 · 0 recorded commits</title>
-<rect x="122.13" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="125.41" y="134.84" width="6.47" height="1.48" fill="#70839a"/>
-<rect x="126.35" y="139.24" width="4.59" height="1.48" fill="#70839a"/>
-<rect x="126.05" y="143.63" width="5.19" height="1.48" fill="#70839a"/>
-<rect x="122.13" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2024-07 · 0 recorded commits</title>
-<rect x="138.07" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="142.78" y="134.84" width="3.63" height="1.48" fill="#70839a"/>
-<rect x="142.60" y="139.24" width="3.99" height="1.48" fill="#70839a"/>
-<rect x="143.26" y="143.63" width="2.66" height="1.48" fill="#70839a"/>
-<rect x="138.07" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2024-08 · 0 recorded commits</title>
-<rect x="154.02" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="157.87" y="134.84" width="5.35" height="1.48" fill="#70839a"/>
-<rect x="158.65" y="139.24" width="3.78" height="1.48" fill="#70839a"/>
-<rect x="156.73" y="143.63" width="7.62" height="1.48" fill="#70839a"/>
-<rect x="154.02" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2024-09 · 0 recorded commits</title>
-<rect x="169.96" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="172.69" y="134.84" width="7.59" height="1.48" fill="#70839a"/>
-<rect x="174.89" y="139.24" width="3.18" height="1.48" fill="#70839a"/>
-<rect x="172.98" y="143.63" width="7.02" height="1.48" fill="#70839a"/>
-<rect x="169.96" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2024-10 · 0 recorded commits</title>
-<rect x="185.91" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="188.08" y="134.84" width="8.71" height="1.48" fill="#70839a"/>
-<rect x="189.77" y="139.24" width="5.32" height="1.48" fill="#70839a"/>
-<rect x="190.65" y="143.63" width="3.57" height="1.48" fill="#70839a"/>
-<rect x="185.91" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2024-11 · 0 recorded commits</title>
-<rect x="201.86" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="205.48" y="134.84" width="5.79" height="1.48" fill="#70839a"/>
-<rect x="205.00" y="139.24" width="6.76" height="1.48" fill="#70839a"/>
-<rect x="205.69" y="143.63" width="5.37" height="1.48" fill="#70839a"/>
-<rect x="201.86" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2024-12 · 0 recorded commits</title>
-<rect x="217.80" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="222.84" y="134.84" width="2.97" height="1.48" fill="#70839a"/>
-<rect x="222.12" y="139.24" width="4.41" height="1.48" fill="#70839a"/>
-<rect x="222.15" y="143.63" width="4.36" height="1.48" fill="#70839a"/>
-<rect x="217.80" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2025-01 · 0 recorded commits</title>
-<rect x="233.75" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="238.27" y="134.84" width="3.99" height="1.48" fill="#70839a"/>
-<rect x="237.65" y="139.24" width="5.24" height="1.48" fill="#70839a"/>
-<rect x="236.45" y="143.63" width="7.64" height="1.48" fill="#70839a"/>
-<rect x="233.75" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2025-02 · 0 recorded commits</title>
-<rect x="249.69" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="252.37" y="134.84" width="7.70" height="1.48" fill="#70839a"/>
-<rect x="253.12" y="139.24" width="6.18" height="1.48" fill="#70839a"/>
-<rect x="253.32" y="143.63" width="5.79" height="1.48" fill="#70839a"/>
-<rect x="249.69" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2025-03 · 0 recorded commits</title>
-<rect x="265.64" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="268.30" y="134.84" width="7.72" height="1.48" fill="#70839a"/>
-<rect x="267.99" y="139.24" width="8.35" height="1.48" fill="#70839a"/>
-<rect x="270.62" y="143.63" width="3.08" height="1.48" fill="#70839a"/>
-<rect x="265.64" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2025-04 · 0 recorded commits</title>
-<rect x="281.59" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="285.42" y="134.84" width="5.37" height="1.48" fill="#70839a"/>
-<rect x="285.53" y="139.24" width="5.17" height="1.48" fill="#70839a"/>
-<rect x="284.72" y="143.63" width="6.78" height="1.48" fill="#70839a"/>
-<rect x="281.59" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2025-05 · 55 recorded commits</title>
-<rect x="297.53" y="118.98" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="299.74" y="121.42" width="8.64" height="1.48" fill="#70839a"/>
-<rect x="302.66" y="125.82" width="2.79" height="1.48" fill="#70839a"/>
-<rect x="301.14" y="130.21" width="5.82" height="1.48" fill="#70839a"/>
-<rect x="297.53" y="145.58" width="13.05" height="13.42" fill="#086352"/>
-</g>
-<g><title>2025-06 · 14 recorded commits</title>
-<rect x="313.48" y="128.99" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="317.31" y="131.43" width="5.37" height="1.48" fill="#70839a"/>
-<rect x="315.51" y="135.82" width="8.98" height="1.48" fill="#70839a"/>
-<rect x="317.64" y="140.21" width="4.72" height="1.48" fill="#70839a"/>
-<rect x="313.48" y="155.58" width="13.05" height="3.42" fill="#086352"/>
-</g>
-<g><title>2025-07 · 92 recorded commits</title>
-<rect x="329.42" y="109.96" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="332.07" y="112.40" width="7.75" height="1.48" fill="#70839a"/>
-<rect x="333.09" y="116.79" width="5.71" height="1.48" fill="#70839a"/>
-<rect x="334.54" y="121.18" width="2.82" height="1.48" fill="#70839a"/>
-<rect x="329.42" y="136.55" width="13.05" height="22.45" fill="#086352"/>
-</g>
-<g><title>2025-08 · 109 recorded commits</title>
-<rect x="345.37" y="105.81" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="350.09" y="108.25" width="3.60" height="1.48" fill="#70839a"/>
-<rect x="349.74" y="112.64" width="4.31" height="1.48" fill="#70839a"/>
-<rect x="349.20" y="117.03" width="5.37" height="1.48" fill="#70839a"/>
-<rect x="345.37" y="132.40" width="13.05" height="26.60" fill="#086352"/>
-</g>
-<g><title>2025-09 · 13 recorded commits</title>
-<rect x="361.31" y="129.23" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="365.85" y="131.67" width="3.97" height="1.48" fill="#70839a"/>
-<rect x="364.18" y="136.06" width="7.31" height="1.48" fill="#70839a"/>
-<rect x="364.21" y="140.46" width="7.25" height="1.48" fill="#70839a"/>
-<rect x="361.31" y="155.83" width="13.05" height="3.17" fill="#086352"/>
-</g>
-<g><title>2025-10 · 14 recorded commits</title>
-<rect x="377.26" y="128.99" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="381.97" y="131.43" width="3.63" height="1.48" fill="#70839a"/>
-<rect x="381.19" y="135.82" width="5.19" height="1.48" fill="#70839a"/>
-<rect x="379.71" y="140.21" width="8.14" height="1.48" fill="#70839a"/>
-<rect x="377.26" y="155.58" width="13.05" height="3.42" fill="#086352"/>
-</g>
-<g><title>2025-11 · 0 recorded commits</title>
-<rect x="393.21" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="397.60" y="134.84" width="4.25" height="1.48" fill="#70839a"/>
-<rect x="397.84" y="139.24" width="3.78" height="1.48" fill="#70839a"/>
-<rect x="395.52" y="143.63" width="8.43" height="1.48" fill="#70839a"/>
-<rect x="393.21" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2025-12 · 0 recorded commits</title>
-<rect x="409.15" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="413.56" y="134.84" width="4.23" height="1.48" fill="#70839a"/>
-<rect x="412.39" y="139.24" width="6.58" height="1.48" fill="#70839a"/>
-<rect x="412.10" y="143.63" width="7.15" height="1.48" fill="#70839a"/>
-<rect x="409.15" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-01 · 0 recorded commits</title>
-<rect x="425.10" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="430.07" y="134.84" width="3.10" height="1.48" fill="#70839a"/>
-<rect x="429.98" y="139.24" width="3.29" height="1.48" fill="#70839a"/>
-<rect x="428.56" y="143.63" width="6.13" height="1.48" fill="#70839a"/>
-<rect x="425.10" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-02 · 0 recorded commits</title>
-<rect x="441.04" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="444.45" y="134.84" width="6.24" height="1.48" fill="#70839a"/>
-<rect x="445.34" y="139.24" width="4.46" height="1.48" fill="#70839a"/>
-<rect x="444.42" y="143.63" width="6.29" height="1.48" fill="#70839a"/>
-<rect x="441.04" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-03 · 0 recorded commits</title>
-<rect x="456.99" y="132.40" width="13.05" height="14.40" fill="url(#band)"/>
-<rect x="460.38" y="134.84" width="6.26" height="1.48" fill="#70839a"/>
-<rect x="459.76" y="139.24" width="7.51" height="1.48" fill="#70839a"/>
-<rect x="459.70" y="143.63" width="7.62" height="1.48" fill="#70839a"/>
-<rect x="456.99" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-04 · 0 recorded commits</title>
-<rect x="472.94" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-05 · 0 recorded commits</title>
-<rect x="488.88" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-06 · 0 recorded commits</title>
-<rect x="504.83" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-07 · 0 recorded commits</title>
-<rect x="520.77" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-08 · 0 recorded commits</title>
-<rect x="536.72" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-09 · 0 recorded commits</title>
-<rect x="552.67" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-10 · 0 recorded commits</title>
-<rect x="568.61" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-11 · 0 recorded commits</title>
-<rect x="584.56" y="156.40" width="13.05" height="2.60" fill="#c4d1d1"/>
-</g>
-<g><title>2026-12 · 350 recorded commits</title>
-<rect x="600.50" y="90.44" width="13.05" height="68.56" fill="#086352"/>
-<rect x="600.50" y="73.60" width="13.05" height="16.84" fill="#163FFF"/>
-</g>
-<text x="590.05" y="82.60000000000001" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#0E142A">350</text>
-<text x="351.89" y="99.80799999999999" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="600" fill="#086352">109</text>
-<rect x="25.00" y="208.00" width="13.00" height="13.00" fill="url(#band)"/>
-<text x="45.00" y="220" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#46555e">Estimate outside the archive · 50–109 more per month</text>
+<text x="27" y="207" fill="#CAD9F4" font-family="Consolas,Liberation Mono,monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start">2023–24</text>
+<text x="27" y="239" fill="#F9FBFF" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" letter-spacing="-0.4" text-anchor="start">Early projects</text>
+<text x="217" y="207" fill="#CAD9F4" font-family="Consolas,Liberation Mono,monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start">2025</text>
+<text x="217" y="239" fill="#F9FBFF" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" letter-spacing="-0.4" text-anchor="start">258</text>
+<text x="454" y="207" fill="#CAD9F4" font-family="Consolas,Liberation Mono,monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start">2026</text>
+<text x="454" y="239" fill="#F9FBFF" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" letter-spacing="-0.4" text-anchor="start">3,949</text>
 </svg>
