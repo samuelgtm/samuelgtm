@@ -7,6 +7,10 @@
 
 **I build data pipelines, planners and execution harnesses for autonomous GTM agents.** My work connects campaign events, product usage and buyer conversations to the accounts, people and decisions they affect.
 
+**Try the systems on a file you already have.** [Prepare an inbound standup](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/standup.md) from a raw lead export, [check an opportunity report](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/pipeline-call.md) before a sales call or [compare two snapshots](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/week.md) before explaining a change to finance. Each guide includes a local example with source rows.
+
+For a deeper review, [reconcile a CRM migration](https://github.com/samuelgtm/crm-diff), [replay territory coverage](https://github.com/samuelgtm/lead-routing) or [check sales claims against revised evidence](https://github.com/samuelgtm/sales-claim-checker).
+
 I’m building [**Motive Graph**](https://motivegraph.com/) so agents can share account context, rank next best actions and keep the CRM in sync as new evidence arrives. The goal is to automate research and account planning so sellers can spend their time with buyers.
 
 <picture>
