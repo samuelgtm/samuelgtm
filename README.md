@@ -7,6 +7,14 @@
 
 **I build data pipelines, planners and execution harnesses for autonomous GTM agents.** My work connects campaign events, product usage and buyer conversations to the accounts, people and decisions they affect.
 
+**Try a decision offline.** These Python 3.12 examples use fictional records. Each guide links to the source you need.
+
+| Start with a question | Change one input |
+| --- | --- |
+| [What did each confirmed attendee cost?](https://github.com/ai-gtm-co/revenue-skills/blob/ac134d21c754b9385d2c58b3681222073fe2aa2b/docs/attendance.md) | Add spend in a month with no events. Check what happens to the cost across all months. |
+| [Which seat count could the seller rely on?](https://github.com/samuelgtm/crm-diff/blob/a974586b378e732b081a86857233e040e953a78a/docs/correction.md) | Move the cutoff past a steward’s correction. Trace the new count back to the original order. |
+| [Is it safe to retry a territory change?](https://github.com/ai-gtm-co/revenue-skills/blob/ac134d21c754b9385d2c58b3681222073fe2aa2b/docs/portable.md) | Compare withdrawn permission with a missing confirmation. Both stop the workflow, but only one case has a simulated effect. |
+
 **Try the systems on a file you already have.** [Prepare an inbound standup](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/standup.md) from a raw lead export, [check an opportunity report](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/pipeline-call.md) before a sales call or [compare two snapshots](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/week.md) before explaining a change to finance. Each guide includes a local example with source rows.
 
 For a deeper review, [reconcile a CRM migration](https://github.com/samuelgtm/crm-diff), [replay territory coverage](https://github.com/samuelgtm/lead-routing) or [check sales claims against revised evidence](https://github.com/samuelgtm/sales-claim-checker).
